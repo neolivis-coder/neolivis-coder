@@ -25,6 +25,28 @@ Le code source reste privé. Chaque produit est installé et configuré par nos 
 | [Neo Mobile](https://mob.likenic.com/) | Boutiques de téléphonie : accessoires par modèle, occasions contrôlées, réparations, reprise ; 5 langues, 4 styles | Démo (premier client : Goldphone, Lausanne) |
 | [NEO Market](https://shop.likenic.com/) | Épicerie persane en ligne, commandes B2B pour restaurants, fret Iran → Suisse | En cours |
 
+## Nouveautés (28 et 29 novembre 2026)
+
+- **NeoLivis :** une page par thème et par extension (16 pages en six langues), page des tarifs avec FAQ, résultats mesurés sur les études de cas, filtres du portfolio, vidéos de démo sur les fiches produit, contrôle gratuit de site en 14 points, rapports de suivi des sites clients (mesure toutes les 6 heures, rapport mensuel).
+- **Neo Mobile :** bandeau de confiance, tableau des réparations par modèle avec délai, garantie et devis WhatsApp, certificat de réparation, économie face au neuf, code fidélité, rappels de rendez-vous, demande d’avis ; six nouveaux guides en cinq langues.
+- **LikeServic Gift 2.1 :** packs cadeaux, barre de livraison offerte, suggestions au panier, comptes revendeurs (prix revendeur, commande rapide), paiement sur facture, catalogue imprimable, cadeaux d’entreprise, flux Google Merchant.
+- **Neo Estate :** pages de quartier en quatre langues, dossier locataire, alertes anti-arnaque, reprise de bail, total à l’emménagement, temps de trajet, vérification en 4 points, Séjours+ (réservation instantanée, réductions, dates flexibles), colocation en groupe, place de marché des travaux.
+
+## Thèmes et extensions
+
+Chaque produit se compose d’un thème (l’apparence) et d’une extension (les fonctions). Chacun a sa propre page sur NeoLivis, avec les captures de sa partie.
+
+| Produit | Thème | Extension |
+|---|---|---|
+| LikeServic Restaurant | [Thème LikeServic Restaurant](https://neo.likenic.com/product/theme-likeservic-restaurant/) · v3.0.3 | [Extension LikeServic Restaurant](https://neo.likenic.com/product/extension-likeservic-restaurant/) · v1.3.3 |
+| LikeServic Pharmacy | [Thème LikeServic Pharmacy](https://neo.likenic.com/product/theme-likeservic-pharmacy/) · v1.0.0 | [Extension LikeServic Pharmacy](https://neo.likenic.com/product/extension-likeservic-pharmacy/) · v1.5.0 |
+| LikeServic Medic | [Thème LikeServic Medic](https://neo.likenic.com/product/theme-likeservic-medic/) · v1.4.0 | [Extension LikeServic Medic](https://neo.likenic.com/product/extension-likeservic-medic/) · v1.4.0 |
+| LikeServic Medica | [Thème LikeServic Clinique](https://neo.likenic.com/product/theme-likeservic-clinique/) · v1.7.1 | [Extension LikeServic Medica](https://neo.likenic.com/product/extension-likeservic-medica/) · v1.7.1 |
+| Sense Med | [Thème Sense Med](https://neo.likenic.com/product/theme-sense-med/) · v1.0.0 | [Extension Sense Core](https://neo.likenic.com/product/extension-sense-core/) · v1.0.4 |
+| LikeServic Gift | [Thème LikeServic Gift](https://neo.likenic.com/product/theme-likeservic-gift/) · v2.0.3 | [Extension LikeServic Gift](https://neo.likenic.com/product/extension-likeservic-gift/) · v2.1.0 |
+| Neo Mobile | [Thème Neo Mobile](https://neo.likenic.com/product/theme-neo-mobile/) · v1.0.0 | [Extension Neo Mobile Core](https://neo.likenic.com/product/extension-neo-mobile-core/) · v1.0.0 |
+| Neo Estate | [Thème Neo Estate](https://neo.likenic.com/product/theme-neo-estate/) · v0.2.6 | [Modules Neo Estate](https://neo.likenic.com/product/extensions-neo-estate/) · v0.5.0 |
+
 ## Visites guidées
 
 Chaque fonctionnalité, une capture à la fois — en français, anglais et persan :
