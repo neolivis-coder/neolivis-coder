@@ -16,3 +16,6 @@ Captions: French first, one Persian line at the end. One video per day, best 18:
 - 2026-11-28 reel-neoestate | demo | posted by Morteza
 - 2026-11-29 reel-karun.mp4 | real project | posted by Morteza
 - 2026-11-30 reel-goldgym.mp4 | real project | posted by Morteza
+
+## NeoLivis TikTok (manual, posted by Morteza; separate caption each day)
+- 2026-12-01 reel-pharm.mp4 | caption sent in chat
