@@ -4,7 +4,8 @@ One line per reel: file | account to publish | collaborator | label. Move a line
 **Music rule (Morteza, 28 Nov 2026):** every reel must have background music. All files in this folder now carry original synthesized music (social/music/synth.py, no copyright). For any NEW reel: generate with `python3 social/music/synth.py track.wav <seconds>` and mux with ffmpeg (`-map 0:v -map 1:a -c:v copy -c:a aac -shortest`) before publishing. Never use copyrighted songs.
 
 Last language day: FR 2026-12-01
-Last feed account: both 2026-12-01 (like.servic carousel FR + neolivis reel FA, at Morteza's request)
+Instagram cadence (Morteza, 1 Dec 2026): BOTH accounts every day, formats swap daily.
+Last feed: 2026-12-01 like.servic=carousel, neolivis=reel → 2026-12-02 like.servic=reel, neolivis=carousel. Was: both 2026-12-01 (like.servic carousel FR + neolivis reel FA, at Morteza's request)
 Note: Trial Reels refused on neolivis (too few followers) → publish normal reels there for now.
 
 ## Queue
@@ -26,3 +27,5 @@ Note: Trial Reels refused on neolivis (too few followers) → publish normal ree
 
 ## Stories
 - 2026-12-01 neolivis | story-neolivis.jpg (renvoi vers le carrousel @like.servic) | media 17971947519248601
+
+## LinkedIn (Buffer channel 6b0f0f3b8541f09ecb0d32ca, Mon/Wed/Fri, French)
