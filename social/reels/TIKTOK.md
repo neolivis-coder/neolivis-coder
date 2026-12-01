@@ -4,6 +4,7 @@ Posted AUTOMATICALLY via Buffer (Zapier Buffer connection 0276362b-5900-8f69-b14
 Captions: French first, one Persian line at the end. One video per day, best 18:00–19:30 Zurich.
 
 ## Queue
+- ../fun/fun-petit-changement.mp4 | FUN (humour web design, 9 s) — next
 - reel-clinic.mp4 | demo
 - reel-shop.mp4 | demo
 - reel-beauty.mp4 | demo
@@ -19,3 +20,6 @@ Captions: French first, one Persian line at the end. One video per day, best 18:
 
 ## NeoLivis TikTok (manual, posted by Morteza; separate caption each day)
 - 2026-12-01 reel-pharm.mp4 | caption sent in chat
+
+## Fun videos
+Folder social/fun/: short humour videos about computers / web design (original, HTML animation + synth music). Mix ~1 fun video for every 1–2 portfolio videos.
