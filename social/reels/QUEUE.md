@@ -10,7 +10,7 @@ Last feed: 2026-12-01 like.servic=carousel, neolivis=reel → 2026-12-02 like.se
 Note: Trial Reels refused on neolivis (too few followers) → publish normal reels there for now.
 
 ## Queue
-- ../fun/fun-petit-changement.mp4 | like.servic | - | fun (humour)
+- ../fun/toon-imprimante.mp4 | like.servic | - | fun cartoon (FR+EN)
 - reel-pharm.mp4 | like.servic | neolivis.ch | demo
 - reel-clinic.mp4 | like.servic | neolivis.ch | demo
 - reel-shop.mp4 | neolivis.ch | - | demo
