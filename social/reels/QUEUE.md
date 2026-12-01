@@ -3,7 +3,8 @@ One line per reel: file | account to publish | collaborator | label. Move a line
 
 **Music rule (Morteza, 28 Nov 2026):** every reel must have background music. All files in this folder now carry original synthesized music (social/music/synth.py, no copyright). For any NEW reel: generate with `python3 social/music/synth.py track.wav <seconds>` and mux with ffmpeg (`-map 0:v -map 1:a -c:v copy -c:a aac -shortest`) before publishing. Never use copyrighted songs.
 
-Last language day: FR 2026-12-01
+LANGUAGE PLAN (Morteza, 1 Dec 2026 — replaces FR/FA day alternation): all VIDEOS on-screen French + English. neolivis = French first + English. like.servic Instagram = Persian first + short English/French. TikTok/YouTube/LinkedIn = French + English (foreign clients).
+(old) Last language day: FR 2026-12-01
 Instagram cadence (Morteza, 1 Dec 2026): BOTH accounts every day, formats swap daily.
 Last feed: 2026-12-01 like.servic=carousel, neolivis=reel → 2026-12-02 like.servic=reel, neolivis=carousel. Was: both 2026-12-01 (like.servic carousel FR + neolivis reel FA, at Morteza's request)
 Note: Trial Reels refused on neolivis (too few followers) → publish normal reels there for now.

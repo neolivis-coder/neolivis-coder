@@ -9,7 +9,7 @@ html="""<!doctype html><html><head><meta charset=utf-8><style>"""+fonts+"""
 .hook{position:absolute;left:70px;right:70px;top:130px;font-weight:900;font-size:88px;line-height:1.05;letter-spacing:-2px}
 .hook span{background:#F5A623;color:#1d1a16;padding:0 14px}
 .bubble{position:absolute;left:70px;right:150px;top:520px;background:#fff;color:#1d1a16;border-radius:44px 44px 44px 8px;padding:40px 46px;font-size:56px;font-weight:800;line-height:1.2}
-.who{position:absolute;left:70px;top:470px;font-size:34px;color:#F5A623;font-weight:800}
+.who{position:absolute;left:70px;top:480px;font-size:34px;color:#F5A623;font-weight:800}
 .site{position:absolute;left:110px;right:110px;top:840px;height:680px;background:#FBF6EC;border-radius:30px;overflow:hidden}
 .bar{height:70px;background:#e9e1cf;display:flex;align-items:center;gap:14px;padding-left:26px}.dot{width:22px;height:22px;border-radius:50%;background:#ccc}
 .el{position:absolute;border-radius:16px}
@@ -23,10 +23,13 @@ html="""<!doctype html><html><head><meta charset=utf-8><style>"""+fonts+"""
 .end{position:absolute;left:70px;right:70px;top:560px;text-align:center;font-weight:900;font-size:100px;line-height:1.1}
 .end small{display:block;font-size:52px;font-weight:800;color:#F5A623;margin-top:40px}
 .fa{position:absolute;left:70px;right:70px;bottom:250px;text-align:center;font-family:Vaz;font-weight:700;font-size:50px;direction:rtl;color:#e9e1cf}
+.en{position:absolute;left:70px;right:70px;bottom:250px;text-align:center;font-weight:800;font-size:48px;color:#e9e1cf}
+.sub{position:absolute;left:70px;right:70px;top:405px;font-size:36px;font-weight:400;color:#cfc6b5;font-style:italic}
 .brand{position:absolute;left:0;right:0;bottom:120px;text-align:center;font-weight:900;font-size:42px;color:#F5A623}
 </style></head><body>
 <div id=s1>
 <div class=hook>Quand le client dit :<br><span>«&nbsp;juste un petit truc&nbsp;»</span></div>
+<div class=sub>When the client says “just a tiny thing”</div>
 <div class=who>Client · 23:47</div>
 <div class=bubble id=bub>Tu peux bouger le logo de 2&nbsp;px&nbsp;?&nbsp;🙏</div>
 <div class=site id=site><div class=bar><div class=dot></div><div class=dot></div><div class=dot></div></div>
@@ -35,7 +38,7 @@ html="""<!doctype html><html><head><meta charset=utf-8><style>"""+fonts+"""
 <div class=deploy id=dep><span id=deptxt>Mise en ligne…</span><div class=track><div class=fill id=fill></div></div></div>
 </div>
 <div id=s2 style="display:none"><div class=end><div style="font-size:200px">🫠</div>Moi, 3&nbsp;heures plus tard :<small>✅ Logo déplacé de 2 px</small></div>
-<div class=fa>وقتی مشتری می‌گوید «فقط یک تغییر کوچیک» 😅</div></div>
+<div class=en>Me, 3 hours later: logo moved 2 px ✅</div></div>
 <div class=brand>@like.servic</div>
 <script>
 const E=id=>document.getElementById(id);
