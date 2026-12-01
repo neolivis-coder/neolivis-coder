@@ -21,4 +21,7 @@ Last feed account: like.servic 2026-12-01 (carousel) → next: neolivis, REEL, F
 - 2026-11-28 reel-karun.mp4 | neolivis.ch | tag like.servic | media 18126049490516398
 
 ## Carousels
-- 2026-12-01 « Instagram ne suffit pas » (4 raisons d'avoir un site) | like.servic + collab neolivis.ch | FR day | social/2026-12-01/carousel-1..6.jpg
+- 2026-12-01 « Instagram ne suffit pas » (4 raisons d'avoir un site) | like.servic + collab neolivis.ch | FR day | social/2026-12-01/carousel-1..6.jpg | media 18048302594837156 https://www.instagram.com/p/DgagJ1RDjk7/
+
+## Stories
+- 2026-12-01 neolivis | story-neolivis.jpg (renvoi vers le carrousel @like.servic) | media 17971947519248601

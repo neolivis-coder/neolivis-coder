@@ -11,6 +11,9 @@ Captions: French first, one Persian line at the end. One video per day, best 18:
 - reel-med.mp4 | demo
 - reel-neolivis.mp4 | own site
 
+## Sent to Morteza (waiting to appear on TikTok)
+- 2026-12-01 reel-pharm.mp4 | demo
+
 ## Published
 - 2026-11-28 reel-neoestate | demo | posted by Morteza
 - 2026-11-29 reel-karun.mp4 | real project | posted by Morteza
