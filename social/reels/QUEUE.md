@@ -3,6 +3,9 @@ One line per reel: file | account to publish | collaborator | label. Move a line
 
 **Music rule (Morteza, 28 Nov 2026):** every reel must have background music. All files in this folder now carry original synthesized music (social/music/synth.py, no copyright). For any NEW reel: generate with `python3 social/music/synth.py track.wav <seconds>` and mux with ffmpeg (`-map 0:v -map 1:a -c:v copy -c:a aac -shortest`) before publishing. Never use copyrighted songs.
 
+Last language day: FR 2026-12-01
+Last feed account: like.servic 2026-12-01 (carousel) → next: neolivis, REEL, FA day
+
 ## Queue
 - reel-pharm.mp4 | like.servic | neolivis.ch | demo
 - reel-goldgym.mp4 | neolivis.ch | like.servic | real project
@@ -16,3 +19,6 @@ One line per reel: file | account to publish | collaborator | label. Move a line
 ## Published
 - 2026-11-28 reel-neoestate.mp4 | like.servic | tag neolivis.ch (video posts cannot be Collab via API) | media 17985394704067505
 - 2026-11-28 reel-karun.mp4 | neolivis.ch | tag like.servic | media 18126049490516398
+
+## Carousels
+- 2026-12-01 « Instagram ne suffit pas » (4 raisons d'avoir un site) | like.servic + collab neolivis.ch | FR day | social/2026-12-01/carousel-1..6.jpg
