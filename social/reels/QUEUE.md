@@ -4,11 +4,11 @@ One line per reel: file | account to publish | collaborator | label. Move a line
 **Music rule (Morteza, 28 Nov 2026):** every reel must have background music. All files in this folder now carry original synthesized music (social/music/synth.py, no copyright). For any NEW reel: generate with `python3 social/music/synth.py track.wav <seconds>` and mux with ffmpeg (`-map 0:v -map 1:a -c:v copy -c:a aac -shortest`) before publishing. Never use copyrighted songs.
 
 Last language day: FR 2026-12-01
-Last feed account: like.servic 2026-12-01 (carousel) → next: neolivis, REEL, FA day
+Last feed account: both 2026-12-01 (like.servic carousel FR + neolivis reel FA, at Morteza's request)
+Note: Trial Reels refused on neolivis (too few followers) → publish normal reels there for now.
 
 ## Queue
 - reel-pharm.mp4 | like.servic | neolivis.ch | demo
-- reel-goldgym.mp4 | neolivis.ch | like.servic | real project
 - reel-clinic.mp4 | like.servic | neolivis.ch | demo
 - reel-shop.mp4 | neolivis.ch | - | demo
 - reel-beauty.mp4 | like.servic | neolivis.ch | demo
@@ -17,6 +17,7 @@ Last feed account: like.servic 2026-12-01 (carousel) → next: neolivis, REEL, F
 - reel-neolivis.mp4 | neolivis.ch | like.servic | own site
 
 ## Published
+- 2026-12-01 reel-goldgym.mp4 | neolivis.ch | FA caption, tag like.servic (normal reel; trial refused) | media 18660463588058401 https://www.instagram.com/reel/Dgak4A0B_FU/
 - 2026-11-28 reel-neoestate.mp4 | like.servic | tag neolivis.ch (video posts cannot be Collab via API) | media 17985394704067505
 - 2026-11-28 reel-karun.mp4 | neolivis.ch | tag like.servic | media 18126049490516398
 

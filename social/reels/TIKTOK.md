@@ -1,5 +1,5 @@
 # TikTok queue (LikeServic · Sites web)
-Posted manually by Morteza for now (Windsor cannot fetch videos from GitHub — support ticket 59815376).
+Posted manually by Morteza for now (Windsor cannot fetch videos from GitHub — support tickets 59815376, follow-up 61481447 on 2026-12-01; create_video_post retried 2026-12-01, still refused).
 Captions: French first, one Persian line at the end. One video per day, best 18:00–19:30 Zurich.
 
 ## Queue
