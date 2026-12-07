@@ -23,7 +23,12 @@ Le code source reste privé. Chaque produit est installé et configuré par nos 
 | [LikeServic Salon](https://neo.likenic.com/product/likeservic-salon/) | Coiffeurs et barbiers : réservation, file d’attente en direct, liste d’attente, agenda | En développement |
 | [LikeServic Gift](https://gif.likenic.com/) | Boutiques de souvenirs : dix destinations suisses, idée cadeau, coffret sur mesure, articles sourcés, espace pros ; 5 langues dont l’arabe | Démo v2 « Swiss Premium » (préparée pour Euro Mega Mart, Romanel-sur-Morges) |
 | [Neo Mobile](https://mob.likenic.com/) | Boutiques de téléphonie : accessoires par modèle, occasions contrôlées, réparations, reprise ; 5 langues, 4 styles | Démo (premier client : Goldphone, Lausanne) |
+| [NeoLivis Gym](portfolio/gym-saas.fr.md) | Logiciel de gestion pour salles de sport et studios : accueil, fiche membre 360°, cours, paiements, rapports, application membre ; 5 langues dont le persan | En développement (pilote prévu) |
 | [NEO Market](https://shop.likenic.com/) | Épicerie persane en ligne, commandes B2B pour restaurants, fret Iran → Suisse | En cours |
+
+## Nouveauté (6 décembre 2026)
+
+- **NeoLivis Gym :** nouveau produit, logiciel de gestion pour salles de sport et studios (accueil, fiche membre 360°, cours, paiements, rapports, application membre), deux apparences (tuiles ou ruban), cinq langues ; 21 écrans présentés dans la [visite guidée](portfolio/gym-saas.fr.md).
 
 ## Nouveautés (28 et 29 novembre 2026)
 
@@ -63,6 +68,7 @@ Chaque fonctionnalité, une capture à la fois — en français, anglais et pers
 | LikeServic Salon | [FR](portfolio/barbershop.fr.md) · [EN](portfolio/barbershop.md) · [FA](portfolio/barbershop.fa.md) |
 | LikeServic Gift (souvenirs suisses) | [FR](portfolio/gift-shop.fr.md) · [EN](portfolio/gift-shop.md) · [FA](portfolio/gift-shop.fa.md) |
 | Neo Mobile (téléphonie) | [FR](portfolio/mobile-store.fr.md) · [EN](portfolio/mobile-store.md) · [FA](portfolio/mobile-store.fa.md) |
+| NeoLivis Gym (gestion de salles) | [FR](portfolio/gym-saas.fr.md) · [EN](portfolio/gym-saas.md) · [FA](portfolio/gym-saas.fa.md) |
 
 ## Réalisations
 
@@ -75,6 +81,7 @@ Chaque fonctionnalité, une capture à la fois — en français, anglais et pers
 <a href="https://med.likenic.com/"><img src="images/med-desktop.webp" width="260" alt="Chirurgie Lumen (démo)"></a>
 <a href="https://mob.likenic.com/"><img src="images/mob-desktop.webp" width="260" alt="Neo Mobile (démo)"></a>
 <a href="https://gif.likenic.com/"><img src="images/gift-desktop.webp" width="260" alt="LikeServic Gift – Euro Mega Mart (démo)"></a>
+<a href="portfolio/gym-saas.fr.md"><img src="images/neogym-desktop.webp" width="260" alt="NeoLivis Gym (démo)"></a>
 <a href="https://shop.likenic.com/"><img src="images/store-desktop.webp" width="260" alt="NEO Market (démo)"></a>
 <a href="https://neo.likenic.com/"><img src="images/neolivis-desktop.webp" width="260" alt="NeoLivis"></a>
 <a href="https://likeservic.com/"><img src="images/likeservic-desktop.webp" width="260" alt="LikeServic"></a>
