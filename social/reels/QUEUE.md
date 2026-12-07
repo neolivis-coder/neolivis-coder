@@ -44,3 +44,4 @@ Note: Trial Reels refused on neolivis (too few followers) → publish normal ree
 ## NeoLivis TikTok (manual, posted by Morteza)
 - 2026-12-07 | NeoLivis Gym « Le membre arrive. Il scanne. C'est tout. » (5 photos 1080x1920, QR démo flouté) | social/2026-12-07/tiktok-neolivis/slide-1..5.jpg
 - 2026-12-07 | VIDEO (asked by Morteza) neolivis-gym-tour.mp4, 91 s, 13 scenes, English voice (Piper en-us-lessac, open source), FR titles + EN captions, original music | social/2026-12-07/tiktok-neolivis/neolivis-gym-tour.mp4
+- 2026-12-07 | VIDEO FR (asked by Morteza) neolivis-gym-visite-fr.mp4, 4 min 10 s, 25 scenes, French voice (Piper fr-siwis, open source), full tour + security + status | social/2026-12-07/tiktok-neolivis/neolivis-gym-visite-fr.mp4
