@@ -40,3 +40,6 @@ Note: Trial Reels refused on neolivis (too few followers) → publish normal ree
 
 ## TikTok photo posts (Buffer)
 - 2026-12-07 | neolivis-gym.jpg | Buffer 6b16fe69df91c1f5a404c6ba (type picture)
+
+## NeoLivis TikTok (manual, posted by Morteza)
+- 2026-12-07 | NeoLivis Gym « Le membre arrive. Il scanne. C'est tout. » (5 photos 1080x1920, QR démo flouté) | social/2026-12-07/tiktok-neolivis/slide-1..5.jpg
