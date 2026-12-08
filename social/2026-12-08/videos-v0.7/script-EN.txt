@@ -1,0 +1,159 @@
+01 · WHAT’S NEW · Version 0.7 Dec 8, 2026 update
+NeoLivis Gym, version 0.7, update of December 8, 2026. In this video we walk through every new feature, step by step, in the real app, using a fictional demo club called Aurora Fitness.
+
+02 · WHAT’S NEW · 12 chapters of new features
+What is new: tiles or ribbon layout, dashboard version two, internal announcements, the new check-in desk, the Member 360 profile with progress and internal notes, smart insights, modules per club, club rules with instalments, and payer organisations.
+
+03 · 1 · LAYOUT · Tiles or ribbon
+Step one: choose your look. At the top right, click Appearance. Pick Tiles with side menu, or Ribbon, office style. The choice is saved for each staff member.
+
+04 · 1 · LAYOUT · The ribbon office style
+This is the ribbon layout. Tabs at the top group every module: Members, Planning, Finances, Reports and more. Under My tools you get your quick actions, your most used pages and your workspace.
+
+05 · 1 · LAYOUT · Responsive on tablets
+The ribbon is responsive. On a smaller screen or a tablet it adapts, and your favourite shortcuts stay one tap away.
+
+06 · 1 · LAYOUT · My workspace
+In My workspace, under Pinned tools, choose your shortcuts, then set the appearance and your language. It is personal: a colleague can keep a different setup.
+
+07 · 1 · LAYOUT · Choose your dashboard blocks
+Still in My workspace, tick the blocks shown on your dashboard, choose your default site, then click Save my workspace.
+
+08 · 1 · LAYOUT · Drag & drop quick actions
+On the dashboard, click Reorganise to move the quick actions. Drag the tiles or use the arrows, then click Done. The order is saved automatically.
+
+09 · 2 · DASHBOARD V2 · Key figures at a glance
+Dashboard version two. At the top, switch between the Management view and the Front desk view. The tiles show active members, people inside now against capacity, today’s entries, renewals, open receivables and monthly revenue, with fourteen day sparklines.
+
+10 · 2 · DASHBOARD V2 · Actions for your role
+Quick actions are suggested for your role. Reception sees the desk and new member; a manager sees reports and the weekly calendar. Your most used tools appear below automatically.
+
+11 · 2 · DASHBOARD V2 · Your to-do list
+The To do list gathers what needs attention: overdue invoices, memberships awaiting payment or ending within seven days, refused entries, trials to follow up, low stock and maintenance. Open balances have a Collect button right there.
+
+12 · 2 · DASHBOARD V2 · This month vs last month
+This month versus last month compares cumulative revenue day by day, so you see at once whether you are ahead or behind.
+
+13 · 2 · DASHBOARD V2 · Revenue over 6 months
+Revenue and collections over six months: invoiced in purple, collected in green.
+
+14 · 2 · DASHBOARD V2 · Sites & peak hours
+Site comparison shows revenue, active members and visits per branch. Peak hours show entries per hour over thirty days, to plan staff and classes.
+
+15 · 2 · DASHBOARD V2 · Renewal rate
+The renewal rate shows how many memberships that ended in the last ninety days were renewed.
+
+16 · 3 · ANNOUNCEMENTS · Write an announcement
+Internal announcements. Go to Team, Internal announcements, New announcement. Enter a title and message, choose the type, information, good news, important or urgent, the site or whole club, the dates, and pin it if needed. Click Submit.
+
+17 · 3 · ANNOUNCEMENTS · Seen by the whole team
+The announcement appears at once on every colleague’s dashboard, under Club news, with its colour and date.
+
+18 · 4 · CHECK-IN DESK V2 · The new check-in desk
+The new check-in desk. Open Front desk, Check-in. The scanner types into the QR field, so keep it selected. A large result panel appears, and the speaker button mutes this desk only.
+
+19 · 4 · CHECK-IN DESK V2 · Search by name
+No QR code? Search by name, member number or email. Here we type Lina and select her.
+
+20 · 4 · CHECK-IN DESK V2 · The big member card
+The large card shows photo or initials, status, days left, sessions left, balance due and previous visit. Buttons: check in, check out, renew, and the 360 profile.
+
+21 · 4 · CHECK-IN DESK V2 · Entry allowed
+Click Check in. The band turns green, Entry allowed, with a clear sound. The capacity gauge goes up and the entry appears in recent passages.
+
+22 · 4 · CHECK-IN DESK V2 · Entry refused
+Now Mia, with no valid membership and an overdue invoice. Entry refused, in red, with the reason and a low sound. The Collect and Sell a membership buttons appear.
+
+23 · 4 · CHECK-IN DESK V2 · Collect on the spot
+Click Collect. The invoice is locked when the window opens. Enter the amount, choose the method, for example cash, add a reference, and confirm.
+
+24 · 4 · CHECK-IN DESK V2 · Payment recorded
+Payment recorded, and the balance updates at once. If the invoice was paid elsewhere in the meantime, the desk warns you and records nothing.
+
+25 · 4 · CHECK-IN DESK V2 · Branch capacity
+The Present gauge shows how many people are inside, against the maximum occupancy of the selected branch.
+
+26 · 5 · MEMBER 360° · Open a profile
+Member 360. Go to Members, search for a name, and open the profile.
+
+27 · 5 · MEMBER 360° · Everything on one page
+The header shows identity, status and contact. Below are the key figures: membership, valid until, open balance, last visit, visits this month, next booking and contract.
+
+28 · 5 · MEMBER 360° · To-dos & pinned notes
+To do for this member lists what is missing, like a photo. Pinned notes sit right at the top: one for management only, the others for the team.
+
+29 · 5 · MEMBER 360° · Attendance calendar
+Attendance: a calendar of the last sixteen weeks, with total visits, visits per week, and the streak in weeks.
+
+30 · 5 · MEMBER 360° · Payment timeline
+Payments: a timeline of invoices and payments, the most recent first.
+
+31 · 5 · MEMBER 360° · The More menu
+The More menu holds less frequent actions: athlete benefit request, member app access, assign a card or terminal ID, and suspend.
+
+32 · 5 · MEMBER 360° · Tabs below
+At the bottom, the tabs: Memberships, Bookings, Invoices, Entries, Progress, Internal notes and Payer. Each tab loads only when you open it.
+
+33 · 5 · MEMBER 360° · Every passage
+The Entries tab lists every passage with time, direction, result, method and site.
+
+34 · 6 · PROGRESS · Add a measurement
+Progress. Open the Progress tab and click Add a measurement. Enter the date, weight, height, body fat and a note, then click Submit. Coaches, managers and owners can do this; reception and accountants cannot.
+
+35 · 6 · PROGRESS · Trends & BMI
+The profile updates: weight, body fat and BMI, with the change since the first measurement, and two trend charts.
+
+36 · 7 · INTERNAL NOTES · Add a private note
+Internal notes. Open Internal notes and click Add a note. Members never see these notes. Choose who can read it, the team or management only, and pin it to the profile if needed.
+
+37 · 7 · INTERNAL NOTES · Who sees what
+Management-only notes are filtered on the server for everyone else. Notes cannot be edited; the author can delete within twenty-four hours, or a manager later, and every creation and deletion goes to the audit log.
+
+38 · 8 · SMART INSIGHTS · Members at risk
+Smart insights. Members at risk ranks active members who may not renew, with a clear score and the reason: no visit for weeks, never came, visits dropping, membership ending without renewal, or an overdue invoice. Call them this week.
+
+39 · 8 · SMART INSIGHTS · Attendance forecast
+Expected attendance today: a forecast per hour, based on the same weekday over the last eight weeks, next to today’s real entries.
+
+40 · 8 · SMART INSIGHTS · End-of-shift report
+End of shift report. Choose the day and colleague. It shows payments and refunds by method, expected versus counted cash with the difference, shop sales, and entries recorded or refused. Print and sign it. Each person sees only their own shift.
+
+41 · 9 · MODULES PER CLUB · Pay only for what you use
+Modules per club. Each club has a package, Starter, Standard or Professional, plus add-ons. In Club rules the owner can hide modules the club does not use. Only purchased modules are listed, and access is checked on the server, not just hidden.
+
+42 · 9 · MODULES PER CLUB · The NeoLivis platform panel
+Behind the scenes, the NeoLivis platform panel lets the operator set each club’s package, add-on modules, discount and price. Every change is logged by the database, and two-factor login is always required.
+
+43 · 10 · CLUB RULES · Connected services
+Club rules, Connected services: online payment provider, SMS, emails and the AI assistant. A service that is not connected yet is never replaced by another: nothing is sent or charged until NeoLivis connects it.
+
+44 · 10 · CLUB RULES · Pay in instalments
+Instalments. In Contracts and instalments, turn on Allow payment in instalments. Then, in each membership plan, choose paid at once, or 2, 3, 4, 6 or 12 monthly instalments, and save. One invoice per instalment, one month apart.
+
+45 · 10 · CLUB RULES · Swiss QR-bill
+The Swiss QR-bill: enter the IBAN or QR-IBAN and the address, and the payment part is printed on every invoice.
+
+46 · 11 · PAYER ORGANISATIONS · Create a payer organisation
+Payer organisations: social services, an employer or a health insurer. Go to Payer organisations, New. Enter name, type, billing address, email and cost centre. Turn on written payment guarantee if the membership should start as soon as the invoice is issued.
+
+47 · 11 · PAYER ORGANISATIONS · Set the member’s payer
+On the member’s profile, open the Payer tab and click Set the payer. Choose the organisation and the mode: pays everything, a percentage, a fixed amount, or reimburses the member. Here, sixty percent, with a case reference and a start date.
+
+48 · 11 · PAYER ORGANISATIONS · Sell a membership
+Now sell a membership: Memberships tab, Sell a membership, choose the annual plan at 890 francs, the start date and the site, and submit.
+
+49 · 11 · PAYER ORGANISATIONS · Automatic split
+The sale is split automatically: one invoice of 534 francs for the organisation, sixty percent, and the member’s forty percent in twelve monthly instalments of about 29 francs 66. The total is exactly the original price.
+
+50 · 11 · PAYER ORGANISATIONS · All in the timeline
+Everything appears in the member’s payment timeline. The member cannot pay the organisation’s invoice online, and future instalments do not trigger debt alerts.
+
+51 · 12 · SECURITY · Secure by design
+Under the hood: each club’s data is isolated in the database, administrators must use two-factor login, the audit log is append-only, and these features went through two security reviews, with every finding fixed and tested. The French wording was reviewed too.
+
+52 · 12 · SECURITY · Coming next
+To be transparent: online payment with TWINT or cards, qualified electronic signature, SMS and the AI assistant have their switches ready, but are not connected yet. NeoLivis Gym is in development, with a pilot planned.
+
+53 · NEOLIVIS GYM · Want a guided demo?
+Want a guided demo for your club? Write to us. Follow NeoLivis on TikTok, and see you soon.
+

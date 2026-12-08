@@ -1,0 +1,159 @@
+01 · NOUVEAUTÉS · Version 0.7 mise à jour du 8.12.2026
+NeoLivis Gym, version 0.7, mise à jour du 8 décembre 2026. Dans cette vidéo, nous passons en revue chaque nouveauté, étape par étape, dans la vraie application, avec un club de démonstration fictif : Aurora Fitness.
+
+02 · NOUVEAUTÉS · 12 chapitres de nouveautés
+Au programme : apparence tuiles ou ruban, tableau de bord version deux, annonces internes, nouvel accueil, fiche membre 360 avec progression et notes internes, analyses intelligentes, modules par club, règles du club avec mensualités, et organisations payeuses.
+
+03 · 1 · APPARENCE · Tuiles ou ruban
+Première étape : choisissez votre apparence. En haut à droite, cliquez sur Apparence. Choisissez Tuiles et menu latéral, ou Ruban, style Office. Le choix est enregistré pour chaque collaborateur.
+
+04 · 1 · APPARENCE · Le ruban style Office
+Voici le ruban. Les onglets du haut regroupent tous les modules : Membres, Planning, Finances, Rapports, et plus. Sous Mes outils : vos actions rapides, vos pages les plus utilisées et votre espace de travail.
+
+05 · 1 · APPARENCE · Adaptatif sur tablette
+Le ruban est adaptatif : sur un petit écran ou une tablette, il se réorganise, et vos raccourcis favoris restent à portée de doigt.
+
+06 · 1 · APPARENCE · Mon espace
+Dans Mon espace, sous Outils épinglés, choisissez vos raccourcis, puis l’apparence et votre langue. C’est personnel : un collègue peut garder un autre réglage.
+
+07 · 1 · APPARENCE · Choisissez vos blocs
+Toujours dans Mon espace, cochez les blocs affichés sur votre tableau de bord, choisissez votre site par défaut, puis cliquez sur Enregistrer mon espace.
+
+08 · 1 · APPARENCE · Glisser-déposer les actions
+Sur le tableau de bord, cliquez sur Réorganiser pour déplacer les actions rapides. Glissez les tuiles ou utilisez les flèches, puis cliquez sur Terminé. L’ordre est enregistré automatiquement.
+
+09 · 2 · TABLEAU DE BORD V2 · Les chiffres clés d’un coup d’œil
+Tableau de bord version deux. En haut, basculez entre la vue Direction et la vue Accueil. Les tuiles montrent les membres actifs, les présents face à la capacité, les entrées du jour, les renouvellements, les créances ouvertes et le chiffre du mois, avec des mini-courbes sur quatorze jours.
+
+10 · 2 · TABLEAU DE BORD V2 · Des actions selon votre rôle
+Les actions rapides sont suggérées selon votre rôle : l’accueil voit les entrées et le nouveau membre, la direction voit les rapports et le calendrier. Vos outils les plus utilisés s’ajoutent automatiquement.
+
+11 · 2 · TABLEAU DE BORD V2 · La liste À traiter
+La liste À traiter rassemble ce qui demande votre attention : factures en retard, abonnements en attente de paiement ou se terminant sous sept jours, entrées refusées, essais à relancer, stock bas et entretien. Les soldes ouverts ont un bouton Encaisser directement.
+
+12 · 2 · TABLEAU DE BORD V2 · Ce mois-ci vs le mois dernier
+Ce mois-ci contre le mois dernier compare le chiffre d’affaires cumulé jour après jour : vous voyez tout de suite si vous êtes en avance ou en retard.
+
+13 · 2 · TABLEAU DE BORD V2 · Revenus sur 6 mois
+Revenus et encaissements sur six mois : le facturé en violet, l’encaissé en vert.
+
+14 · 2 · TABLEAU DE BORD V2 · Sites & heures de pointe
+La comparaison des sites montre revenus, membres actifs et visites par site. Les heures de pointe montrent les entrées par heure sur trente jours, pour planifier personnel et cours.
+
+15 · 2 · TABLEAU DE BORD V2 · Taux de renouvellement
+Le taux de renouvellement indique combien d’abonnements terminés ces quatre-vingt-dix derniers jours ont été renouvelés.
+
+16 · 3 · ANNONCES INTERNES · Écrire une annonce
+Annonces internes. Allez dans Équipe, Annonces internes, Nouvelle annonce. Saisissez un titre et un message, choisissez le type : information, bonne nouvelle, important ou urgent, le site ou tout le club, les dates, et épinglez si besoin. Cliquez sur Soumettre.
+
+17 · 3 · ANNONCES INTERNES · Vue par toute l’équipe
+L’annonce apparaît aussitôt sur le tableau de bord de chaque collègue, sous Actualités du club, avec sa couleur et sa date.
+
+18 · 4 · ACCUEIL / ENTRÉES V2 · Le nouvel accueil
+Le nouvel accueil. Ouvrez Accueil, Entrées. Le lecteur écrit dans le champ QR : gardez-le sélectionné. Un grand panneau affiche le résultat, et le haut-parleur coupe le son de ce poste seulement.
+
+19 · 4 · ACCUEIL / ENTRÉES V2 · Chercher par nom
+Pas de code QR ? Cherchez par nom, numéro de membre ou e-mail. Ici, on tape Lina et on la sélectionne.
+
+20 · 4 · ACCUEIL / ENTRÉES V2 · La grande carte membre
+La grande carte affiche photo ou initiales, statut, jours restants, séances restantes, solde dû et visite précédente. Boutons : entrée, sortie, renouveler, et fiche 360.
+
+21 · 4 · ACCUEIL / ENTRÉES V2 · Entrée autorisée
+Cliquez sur Entrée. Le bandeau devient vert : Entrée autorisée, avec un son clair. La jauge de capacité monte et le passage apparaît dans la liste.
+
+22 · 4 · ACCUEIL / ENTRÉES V2 · Entrée refusée
+Maintenant Mia, sans abonnement valable et avec une facture en retard. Entrée refusée, en rouge, avec la raison et un son grave. Les boutons Encaisser et Vendre un abonnement apparaissent.
+
+23 · 4 · ACCUEIL / ENTRÉES V2 · Encaisser sur place
+Cliquez sur Encaisser. La facture est verrouillée à l’ouverture de la fenêtre. Saisissez le montant, choisissez le moyen, par exemple espèces, ajoutez une référence et confirmez.
+
+24 · 4 · ACCUEIL / ENTRÉES V2 · Paiement enregistré
+Paiement enregistré : le solde se met à jour aussitôt. Si la facture a été payée ailleurs entre-temps, l’accueil vous avertit et n’enregistre rien.
+
+25 · 4 · ACCUEIL / ENTRÉES V2 · Capacité du site
+La jauge Présents indique combien de personnes sont dans le club, face à la capacité maximale du site choisi.
+
+26 · 5 · FICHE MEMBRE 360° · Ouvrir une fiche
+Fiche membre 360. Allez dans Membres, cherchez un nom et ouvrez la fiche.
+
+27 · 5 · FICHE MEMBRE 360° · Tout sur une page
+L’en-tête montre identité, statut et contact. Dessous, les chiffres clés : abonnement, validité, solde ouvert, dernière visite, visites du mois, prochaine réservation et contrat.
+
+28 · 5 · FICHE MEMBRE 360° · À faire & notes épinglées
+À faire pour ce membre liste ce qui manque, comme une photo. Les notes épinglées sont tout en haut : une pour la direction seulement, les autres pour l’équipe.
+
+29 · 5 · FICHE MEMBRE 360° · Calendrier de fréquentation
+Fréquentation : un calendrier des seize dernières semaines, avec le total des visites, la moyenne par semaine et les semaines d’affilée.
+
+30 · 5 · FICHE MEMBRE 360° · Historique des paiements
+Paiements : une chronologie des factures et des paiements, les plus récents d’abord.
+
+31 · 5 · FICHE MEMBRE 360° · Le menu Plus
+Le menu Plus regroupe les actions moins fréquentes : demander un avantage athlète, accès à l’app membre, attribuer une carte ou un ID terminal, et suspendre.
+
+32 · 5 · FICHE MEMBRE 360° · Les onglets du bas
+En bas, les onglets : Abonnements, Réservations, Factures, Entrées, Progression, Notes internes et Payeur. Chaque onglet se charge seulement quand vous l’ouvrez.
+
+33 · 5 · FICHE MEMBRE 360° · Chaque passage
+L’onglet Entrées liste chaque passage avec l’heure, le sens, le résultat, le moyen et le site.
+
+34 · 6 · PROGRESSION · Ajouter une mesure
+Progression. Ouvrez l’onglet Progression et cliquez sur Ajouter une mesure. Saisissez la date, le poids, la taille, la masse grasse et une note, puis Soumettre. Coachs, direction et propriétaire peuvent le faire ; pas l’accueil ni la comptabilité.
+
+35 · 6 · PROGRESSION · Tendances & IMC
+La fiche se met à jour : poids, masse grasse et IMC, avec l’évolution depuis la première mesure, et deux courbes de tendance.
+
+36 · 7 · NOTES INTERNES · Ajouter une note
+Notes internes. Ouvrez Notes internes et cliquez sur Ajouter une note. Le membre ne voit jamais ces notes. Choisissez qui peut la lire : l’équipe ou la direction seulement, et épinglez-la si besoin.
+
+37 · 7 · NOTES INTERNES · Qui voit quoi
+Les notes direction seulement sont filtrées sur le serveur pour les autres. Une note ne se modifie pas ; son auteur peut la supprimer sous vingt-quatre heures, ou un responsable ensuite, et chaque création ou suppression est inscrite au journal d’audit.
+
+38 · 8 · ANALYSES INTELLIGENTES · Membres à risque
+Analyses intelligentes. Membres à risque classe les membres actifs qui risquent de ne pas renouveler, avec un score clair et la raison : aucune visite depuis des semaines, jamais venu, visites en baisse, abonnement qui se termine sans renouvellement, ou facture en retard. Appelez-les cette semaine.
+
+39 · 8 · ANALYSES INTELLIGENTES · Affluence prévue
+Affluence prévue aujourd’hui : une prévision par heure, basée sur le même jour de la semaine des huit dernières semaines, à côté des entrées réelles du jour.
+
+40 · 8 · ANALYSES INTELLIGENTES · Rapport de fin de service
+Rapport de fin de service. Choisissez le jour et le collaborateur. Il montre paiements et remboursements par moyen, espèces attendues contre comptées avec l’écart, ventes boutique, entrées enregistrées ou refusées. Imprimez-le et signez. Chacun ne voit que son propre service.
+
+41 · 9 · MODULES PAR CLUB · Ne payez que ce que vous utilisez
+Modules par club. Chaque club a un forfait, Starter, Standard ou Professional, plus des options. Dans Règles du club, le propriétaire masque les modules inutilisés. Seuls les modules achetés sont listés, et l’accès est vérifié sur le serveur, pas seulement masqué.
+
+42 · 9 · MODULES PAR CLUB · Le panneau plateforme
+En coulisses, le panneau plateforme NeoLivis permet à l’opérateur de fixer le forfait, les modules en option, la remise et le prix de chaque club. Chaque changement est journalisé par la base de données, et la double authentification est toujours obligatoire.
+
+43 · 10 · RÈGLES DU CLUB · Services connectés
+Règles du club, Services connectés : prestataire de paiement en ligne, SMS, e-mails et assistant IA. Un service pas encore connecté n’est jamais remplacé par un autre : rien n’est envoyé ni encaissé tant que NeoLivis ne l’a pas connecté.
+
+44 · 10 · RÈGLES DU CLUB · Payer en mensualités
+Mensualités. Dans Contrats et mensualités, activez Autoriser le paiement en mensualités. Puis, dans chaque formule, choisissez payé en une fois, ou 2, 3, 4, 6 ou 12 mensualités, et sauvegardez. Une facture par mensualité, à un mois d’intervalle.
+
+45 · 10 · RÈGLES DU CLUB · QR-facture suisse
+La QR-facture suisse : saisissez l’IBAN ou le QR-IBAN et l’adresse, et la section paiement est imprimée sur chaque facture.
+
+46 · 11 · ORGANISATIONS PAYEUSES · Créer une organisation payeuse
+Organisations payeuses : service social, employeur ou assurance maladie. Allez dans Organisations payeuses, Nouvelle. Saisissez nom, type, adresse de facturation, e-mail et centre de coûts. Activez la garantie de paiement écrite si l’abonnement doit commencer dès l’émission de la facture.
+
+47 · 11 · ORGANISATIONS PAYEUSES · Définir le payeur
+Sur la fiche du membre, ouvrez l’onglet Payeur et cliquez sur Définir le payeur. Choisissez l’organisation et la modalité : paie la totalité, un pourcentage, un montant fixe, ou rembourse le membre. Ici, soixante pour cent, avec une référence de dossier et une date de début.
+
+48 · 11 · ORGANISATIONS PAYEUSES · Vendre un abonnement
+Vendons un abonnement : onglet Abonnements, Vendre un abonnement, choisissez la formule annuelle à 890 francs, la date de début et le site, puis Soumettre.
+
+49 · 11 · ORGANISATIONS PAYEUSES · Répartition automatique
+La vente est répartie automatiquement : une facture de 534 francs pour l’organisation, soixante pour cent, et les quarante pour cent du membre en douze mensualités d’environ 29 francs 66. Le total correspond exactement au prix de départ.
+
+50 · 11 · ORGANISATIONS PAYEUSES · Tout dans l’historique
+Tout apparaît dans l’historique de paiements du membre. Le membre ne peut pas payer en ligne la facture de l’organisation, et les mensualités futures ne déclenchent pas d’alerte de dette.
+
+51 · 12 · SÉCURITÉ · Sécurisé dès la conception
+Sous le capot : les données de chaque club sont isolées dans la base de données, la double authentification est obligatoire pour les administrateurs, le journal d’audit ne peut qu’être complété, et ces fonctions ont passé deux revues de sécurité, chaque point corrigé et testé. Les textes français ont aussi été relus.
+
+52 · 12 · SÉCURITÉ · Prochaines étapes
+En toute transparence : le paiement en ligne TWINT ou carte, la signature électronique qualifiée, les SMS et l’assistant IA ont leurs réglages prêts, mais ne sont pas encore connectés. NeoLivis Gym est en développement, avec un pilote prévu.
+
+53 · NEOLIVIS GYM · Une démo guidée ?
+Vous voulez une démo guidée pour votre club ? Écrivez-nous. Suivez NeoLivis sur TikTok, et à bientôt.
+
