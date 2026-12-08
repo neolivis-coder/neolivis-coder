@@ -51,3 +51,4 @@ Note: Trial Reels refused on neolivis (too few followers) → publish normal ree
 - 2026-12-07 | VIDEO FR (asked by Morteza) neolivis-gym-visite-fr.mp4, 4 min 10 s, 25 scenes, French voice (Piper fr-siwis, open source), full tour + security + status | social/2026-12-07/tiktok-neolivis/neolivis-gym-visite-fr.mp4
 - 2026-12-07 | VIDEO FA (asked by Morteza) neolivis-gym-fa-matn.mp4, 5 min 25 s, 28 scenes incl. 6-step workflow, Persian on-screen text + music, NO voice (Persian TTS run blocked in this environment); script: matn-farsi-narration.txt | social/2026-12-07/tiktok-neolivis/
 - 2026-12-08 · NeoLivis TikTok (manual) · v0.7 what's new — 3 tutorial videos FR/EN/FA: social/2026-12-08/videos-v0.7/ (captions in CAPTIONS.md)
+- 2026-12-08 | VIDEO 57 s FR voice (asked by Morteza) v0.7 teaser + bio | social/2026-12-08/tiktok-neolivis/neolivis-gym-v0.7-tiktok-1min-FR.mp4, POST.md
