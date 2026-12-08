@@ -6,7 +6,7 @@ One line per reel: file | account to publish | collaborator | label. Move a line
 LANGUAGE PLAN (Morteza, 1 Dec 2026 — replaces FR/FA day alternation): all VIDEOS on-screen French + English. neolivis = French first + English. like.servic Instagram = Persian first + short English/French. TikTok/YouTube/LinkedIn = French + English (foreign clients).
 (old) Last language day: FR 2026-12-01
 Instagram cadence (Morteza, 1 Dec 2026): BOTH accounts every day, formats swap daily.
-Last feed: 2026-12-07 both single images → 2026-12-08 both carousels. Older: 2026-12-01 like.servic=carousel, neolivis=reel → 2026-12-02 like.servic=reel, neolivis=carousel. Was: both 2026-12-01 (like.servic carousel FR + neolivis reel FA, at Morteza's request)
+Last feed: 2026-12-08 both carousels → 2026-12-09 both single images. Before: 2026-12-07 both single images. Older: 2026-12-01 like.servic=carousel, neolivis=reel → 2026-12-02 like.servic=reel, neolivis=carousel. Was: both 2026-12-01 (like.servic carousel FR + neolivis reel FA, at Morteza's request)
 Note: Trial Reels refused on neolivis (too few followers) → publish normal reels there for now.
 
 ## Queue
@@ -29,9 +29,12 @@ Note: Trial Reels refused on neolivis (too few followers) → publish normal ree
 - 2026-12-07 like.servic | « سایت حرفه‌ای در ۳ قدم، از راه دور » (processus à distance) | social/2026-12-07/likeservic-3-etapes.jpg | media 18140217913746902
 
 ## Carousels
+- 2026-12-08 neolivis.ch | « NeoLivis Gym v0.7 : 5 nouveautés » (accueil v2, 360°, membres à risque, mensualités, payeurs; captures démo fictive) | social/2026-12-08/neolivis-v07-1..6.jpg | media 18146279509617794
+- 2026-12-08 like.servic + collab neolivis.ch | « ۴ سؤالی که همه قبل از سفارش سایت می‌پرسند » (FAQ) | social/2026-12-08/likeservic-faq-1..6.jpg | media 18173599531477365
 - 2026-12-01 « Instagram ne suffit pas » (4 raisons d'avoir un site) | like.servic + collab neolivis.ch | FR day | social/2026-12-01/carousel-1..6.jpg | media 18048302594837156 https://www.instagram.com/p/DgagJ1RDjk7/
 
 ## Stories
+- 2026-12-08 neolivis | social/2026-12-08/story-neolivis.jpg (v0.7, renvoi vers le carrousel) | media 17953008387362600 → next: like.servic
 - 2026-12-07 like.servic | social/2026-12-07/story-likeservic.jpg (NeoLivis Gym, renvoi vers @neolivis.ch) | media 17929881585201317
 - 2026-12-01 neolivis | story-neolivis.jpg (renvoi vers le carrousel @like.servic) | media 17971947519248601
 
@@ -39,6 +42,7 @@ Note: Trial Reels refused on neolivis (too few followers) → publish normal ree
 - 2026-12-07 | NeoLivis Gym (présentation) | Buffer 6b16fe53fcd998d702020825 | https://www.linkedin.com/feed/update/urn:li:share:7535776021787205632 | NOTE: Buffer returned type "text" → images probably not attached
 
 ## TikTok photo posts (Buffer)
+- 2026-12-08 | neolivis-v07-1.jpg | Buffer 6b183d7d3f7ac3353f0d3f63 (type picture, sent)
 - 2026-12-07 | neolivis-gym.jpg | Buffer 6b16fe69df91c1f5a404c6ba (type picture)
 
 ## NeoLivis TikTok (manual, posted by Morteza)
