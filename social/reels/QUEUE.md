@@ -62,3 +62,4 @@ Note: Trial Reels refused on neolivis (too few followers) → publish normal ree
 - 2026-12-08 · NeoLivis TikTok (manual) · v0.7 what's new — 3 tutorial videos FR/EN/FA: social/2026-12-08/videos-v0.7/ (captions in CAPTIONS.md)
 - 2026-12-08 | VIDEO 57 s FR voice (asked by Morteza) v0.7 teaser + bio | social/2026-12-08/tiktok-neolivis/neolivis-gym-v0.7-tiktok-1min-FR.mp4, POST.md
 - 2026-12-09 | VIDEO 53 s FR voice (asked by Morteza) « Une journée à l'accueil » (entrée, refus, vente, encaissement, fin de service) | social/2026-12-09/tiktok-neolivis/neolivis-gym-journee-accueil-FR.mp4, POST.md
+- 2026-12-10 | PHOTOS (asked by Morteza) « Qui va partir ce mois-ci ? » 5 slides 1080x1920 (membres à risque, fréquentation, À traiter) | social/2026-12-10/tiktok-neolivis/slide-1..5.jpg, POST.md
