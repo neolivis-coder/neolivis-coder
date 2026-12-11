@@ -6,7 +6,7 @@ One line per reel: file | account to publish | collaborator | label. Move a line
 LANGUAGE PLAN (Morteza, 1 Dec 2026 — replaces FR/FA day alternation): all VIDEOS on-screen French + English. neolivis = French first + English. like.servic Instagram = Persian first + short English/French. TikTok/YouTube/LinkedIn = French + English (foreign clients).
 (old) Last language day: FR 2026-12-01
 Instagram cadence (Morteza, 1 Dec 2026): BOTH accounts every day, formats swap daily.
-Last feed: 2026-12-10 both carousels → 2026-12-11 both single images. Before: 2026-12-09 both single images. Before: 2026-12-07 both single images. Older: 2026-12-01 like.servic=carousel, neolivis=reel → 2026-12-02 like.servic=reel, neolivis=carousel. Was: both 2026-12-01 (like.servic carousel FR + neolivis reel FA, at Morteza's request)
+Last feed: 2026-12-11 both single images → 2026-12-12 both carousels. Before: 2026-12-10 both carousels. Before: 2026-12-07 both single images. Older: 2026-12-01 like.servic=carousel, neolivis=reel → 2026-12-02 like.servic=reel, neolivis=carousel. Was: both 2026-12-01 (like.servic carousel FR + neolivis reel FA, at Morteza's request)
 Note: Trial Reels refused on neolivis (too few followers) → publish normal reels there for now.
 
 ## Queue
@@ -25,6 +25,8 @@ Note: Trial Reels refused on neolivis (too few followers) → publish normal ree
 - 2026-11-28 reel-karun.mp4 | neolivis.ch | tag like.servic | media 18126049490516398
 
 ## Images (single posts)
+- 2026-12-11 neolivis.ch + collab like.servic | « Votre équipe parle 5 langues ? Le logiciel aussi. » (NeoLivis Gym multilingue, FR+EN) | social/2026-12-11/neolivis-multilingue.jpg | media 18102031892115449
+- 2026-12-11 like.servic | « دامنهٔ سایتت: .ch یا .com؟ » (domain tip, FA+EN) | social/2026-12-11/likeservic-domaine-ch-com.jpg | media 18232831000335354
 - 2026-12-09 neolivis | social/2026-12-09/neolivis-shift-report.jpg (rapport de fin de service, FR+EN, no collab) | media 18002089581056981
 - 2026-12-09 like.servic | social/2026-12-09/likeservic-karun.jpg (real project Restaurant Karun, FA+EN, collab neolivis.ch) | media 18113882527915691
 - 2026-12-07 neolivis.ch + collab like.servic | « NeoLivis Gym : votre salle, en un écran » (lancement logiciel, en développement) | social/2026-12-07/neolivis-gym.jpg | media 18076711253786422
@@ -38,6 +40,7 @@ Note: Trial Reels refused on neolivis (too few followers) → publish normal ree
 - 2026-12-01 « Instagram ne suffit pas » (4 raisons d'avoir un site) | like.servic + collab neolivis.ch | FR day | social/2026-12-01/carousel-1..6.jpg | media 18048302594837156 https://www.instagram.com/p/DgagJ1RDjk7/
 
 ## Stories
+- 2026-12-11 like.servic | social/2026-12-11/story-likeservic.jpg (.ch vs .com) | media 18034265675923748 → next: neolivis
 - 2026-12-10 neolivis | social/2026-12-10/story-neolivis.jpg (WordPress carousel) | media 18167291848497717 → next: like.servic
 - 2026-12-09 like.servic | social/2026-12-09/story-likeservic.jpg (Karun, points to new post) | media 18502962235110869 → next: neolivis
 - 2026-12-08 neolivis | social/2026-12-08/story-neolivis.jpg (v0.7, renvoi vers le carrousel) | media 17953008387362600 → next: like.servic
@@ -45,10 +48,12 @@ Note: Trial Reels refused on neolivis (too few followers) → publish normal ree
 - 2026-12-01 neolivis | story-neolivis.jpg (renvoi vers le carrousel @like.servic) | media 17971947519248601
 
 ## LinkedIn (Buffer channel 6b0f0f3b8541f09ecb0d32ca, Mon/Wed/Fri, French)
+- 2026-12-11 Fri | NeoLivis Gym multilingue (FR+EN) | image neolivis-multilingue.jpg | Buffer 6b1c31195a8f2d12c7024476, type picture, sent → next: Mon 2026-12-14
 - 2026-12-09 Wed | rapport de fin de service v0.7 (FR+EN) | image neolivis-shift-report.jpg | Buffer 6b198efd411db57b270ec84f, type picture, sent → next: Fri 2026-12-11
 - 2026-12-07 | NeoLivis Gym (présentation) | Buffer 6b16fe53fcd998d702020825 | https://www.linkedin.com/feed/update/urn:li:share:7535776021787205632 | NOTE: Buffer returned type "text" → images probably not attached
 
 ## TikTok photo posts (Buffer)
+- 2026-12-11 | neolivis-multilingue.jpg (FR+EN) | Buffer 6b1c30ff69f5e3822f0d54d7, type picture, sent
 - 2026-12-10 | likeservic-goldgym-1.jpg (Gold Gym real project, FR+EN) | Buffer 6b1adfcced521b767f070aea, type picture, sent
 - 2026-12-09 | neolivis-shift-report.jpg (FR+EN) | Buffer 6b198ee47fe45df8a70cdbb7, type picture, sent
 - 2026-12-08 | neolivis-v07-1.jpg | Buffer 6b183d7d3f7ac3353f0d3f63 (type picture, sent)
