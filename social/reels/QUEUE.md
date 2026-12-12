@@ -73,3 +73,12 @@ Note: Trial Reels refused on neolivis (too few followers) → publish normal ree
 - 2026-12-09 | VIDEO 53 s FR voice (asked by Morteza) « Une journée à l'accueil » (entrée, refus, vente, encaissement, fin de service) | social/2026-12-09/tiktok-neolivis/neolivis-gym-journee-accueil-FR.mp4, POST.md
 - 2026-12-10 | PHOTOS (asked by Morteza) « Qui va partir ce mois-ci ? » 5 slides 1080x1920 (membres à risque, fréquentation, À traiter) | social/2026-12-10/tiktok-neolivis/slide-1..5.jpg, POST.md
 - 2026-12-11 | VIDEO 49 s FR voice (asked by Morteza) « Qui paie l'abonnement ? » (organisations payeuses, mensualités) | social/2026-12-11/tiktok-neolivis/neolivis-gym-qui-paie-FR.mp4, POST.md
+
+
+## Project rotation (rules of 12 Dec 2026: one project per post, image language = caption language; feed Mon/Wed/Fri)
+like.servic order FA → FR → EN · neolivis FR → EN · next like.servic language: FR · next neolivis language: EN
+- like.servic already featured: karun (2026-12-09 FA single), goldgym (2026-12-10 FA carousel), estate (2026-11-28 reel), store (2026-12-02 reel), clinic (2026-12-03 reel)
+- like.servic never featured yet: med, pharm, beauty, salon, mob, gift → start with these
+- neolivis already featured: NeoLivis Gym launch, v0.7, shift report, multilingual, one screen per role; WordPress custom theme tips (2026-12-10)
+- neolivis next ideas: member 360 + members at risk, billing/payers + instalments, timetable/booking, reports/POS, Neo Estate platform, WordPress plugins
+- @neolivis TikTok (manual): QR check-in, tours, v0.7, day at front desk, members at risk, payers
