@@ -202,13 +202,13 @@ _همهٔ تصویرها از دمو (باشگاه ساختگی «Aurora Fitness
 
 ## ویدیوی آموزشی: از عضو جدید تا پرداخت
 
-یک راهنمای صوتی (فارسی، فرانسوی، انگلیسی) کل کار پذیرش را نشان می‌دهد: ثبت عضو، فروش عضویت، ثبت پرداخت، ورود عضو، و بعد معرفی همهٔ بخش‌ها. همراه با دموی راهنما ارائه می‌شود.
+یک راهنمای صوتی با صدای طبیعی (فارسی، فرانسوی، انگلیسی؛ هر نسخه با رابطِ همان زبان) کل کار پذیرش را نشان می‌دهد: ثبت عضو، فروش عضویت، ثبت پرداخت، ورود عضو، و بعد معرفی همهٔ بخش‌ها. همراه با دموی راهنما ارائه می‌شود.
 
 | ثبت عضو | فروش عضویت |
 |---|---|
-| <img src="images/neogym-t-newmember.webp" width="360" alt="فرم عضو جدید"> | <img src="images/neogym-t-sell.webp" width="360" alt="فروش عضویت"> |
+| <img src="images/neogym-t-newmember-fa.webp" width="360" alt="فرم عضو جدید"> | <img src="images/neogym-t-sell-fa.webp" width="360" alt="فروش عضویت"> |
 | **ثبت پرداخت** | **ورود مجاز در پذیرش** |
-| <img src="images/neogym-t-payment.webp" width="360" alt="ثبت پرداخت"> | <img src="images/neogym-t-checkin.webp" width="360" alt="میز پذیرش"> |
+| <img src="images/neogym-t-payment-fa.webp" width="360" alt="ثبت پرداخت"> | <img src="images/neogym-t-checkin-fa.webp" width="360" alt="میز پذیرش"> |
 
 ---
 

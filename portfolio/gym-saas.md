@@ -199,7 +199,7 @@ Source code: private repository `neolivis-gym` (Laravel 12, Filament 4, PostgreS
 
 ## Video tutorial: from new member to payment
 
-A narrated walkthrough (English, French, Persian) shows the whole front-desk flow: register the member, sell the membership, record the payment, let the member in, then a tour of every section. Available with the guided demo.
+A narrated walkthrough with a natural voice (English, French, Persian, each filmed in its own interface language) shows the whole front-desk flow: register the member, sell the membership, record the payment, let the member in, then a tour of every section. Available with the guided demo.
 
 | Register the member | Sell the membership |
 |---|---|
