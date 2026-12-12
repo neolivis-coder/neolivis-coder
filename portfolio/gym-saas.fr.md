@@ -196,6 +196,17 @@ Code source : dépôt privé `neolivis-gym` (Laravel 12, Filament 4, PostgreSQL 
 
 [← Tous les produits](../README.md)
 
+
+## Tutoriel vidéo : du nouveau membre à l’encaissement
+
+Une visite commentée (français, anglais, persan) montre tout le parcours à l’accueil : inscrire le membre, vendre l’abonnement, encaisser le paiement, faire entrer le membre, puis un tour de chaque section. Disponible avec la démonstration guidée.
+
+| Inscrire le membre | Vendre l’abonnement |
+|---|---|
+| <img src="images/neogym-t-newmember.webp" width="360" alt="Nouveau membre"> | <img src="images/neogym-t-sell.webp" width="360" alt="Vendre un abonnement"> |
+| **Encaisser le paiement** | **Entrée autorisée à l’accueil** |
+| <img src="images/neogym-t-payment.webp" width="360" alt="Enregistrer un paiement"> | <img src="images/neogym-t-checkin.webp" width="360" alt="Accueil"> |
+
 ---
 
 Le code source est privé ; démonstration guidée sur demande.

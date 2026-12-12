@@ -196,6 +196,17 @@ Source code: private repository `neolivis-gym` (Laravel 12, Filament 4, PostgreS
 
 [← All products](../README.md)
 
+
+## Video tutorial: from new member to payment
+
+A narrated walkthrough (English, French, Persian) shows the whole front-desk flow: register the member, sell the membership, record the payment, let the member in, then a tour of every section. Available with the guided demo.
+
+| Register the member | Sell the membership |
+|---|---|
+| <img src="images/neogym-t-newmember.webp" width="360" alt="New member form"> | <img src="images/neogym-t-sell.webp" width="360" alt="Sell membership"> |
+| **Record the payment** | **Entry allowed at the desk** |
+| <img src="images/neogym-t-payment.webp" width="360" alt="Record payment"> | <img src="images/neogym-t-checkin.webp" width="360" alt="Check-in desk"> |
+
 ---
 
 Source code is private; guided demo on request.
