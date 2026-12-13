@@ -14,6 +14,16 @@ Chaque collaborateur voit l’écran de son métier : la direction voit le chiff
 |---|---|
 | <img src="images/neogym-desktop.webp" width="560" alt=""> | <img src="images/neogym-mobile.webp" width="180" alt=""> |
 
+## Nouveautés de la version 0.11 (décembre 2026)
+
+- **Un produit, plusieurs métiers :** salles de sport, studios de massage et bien-être, piscines. Les mots suivent le métier (membres, clients, baigneurs) et chaque club ne voit que les outils de son forfait : les métiers ne se mélangent pas.
+- **Journal de l’eau pour piscines :** mesures avec les limites suisses (pH, chlore libre et combiné, turbidité) ; une valeur hors limites exige une action notée, et les saisies ne sont plus modifiables.
+- **Règles suisses et européennes de protection des données intégrées :** demandes des personnes avec délai de 30 jours, copie des données d’une personne, anonymisation avec factures conservées les 10 ans légaux, conservation automatique et registre des incidents de sécurité.
+- **Gestion d’équipe plus sûre :** le personnel est invité par e-mail et ne rejoint le club qu’après avoir accepté ; les changements sensibles redemandent le mot de passe ; un club suspendu est en lecture seule pour son propriétaire.
+- **Factures et contrats :** numéro TVA du club et TVA par taux, conditions de contrat claires (durée minimale, renouvellement automatique, délai de résiliation).
+
+<img src="images/neogym-f-privacy.fr.webp" width="720" alt="Outils membre avec les actions de protection des données">
+
 ## Nouveautés de la version 0.10 (décembre 2026)
 
 - **Téléphone et tablette :** sur petit écran, le menu devient une barre en bas (Accueil, Membres, Planning, Check-in, Menu). Le Menu affiche tous les outils en grandes tuiles, avec une recherche.

@@ -14,6 +14,16 @@ Each member of staff sees the screen that fits their job: the manager sees reven
 |---|---|
 | <img src="images/neogym-desktop.webp" width="560" alt=""> | <img src="images/neogym-mobile.webp" width="180" alt=""> |
 
+## New in version 0.11 (December 2026)
+
+- **One product, several trades:** gyms, massage & wellness studios and swimming pools. The words follow the trade (members, clients, guests) and each club only sees the tools of its package, so trades never mix.
+- **Pool water log:** measurements with the Swiss limits (pH, free and combined chlorine, turbidity); a value outside the limits needs a written action, and entries cannot be changed afterwards.
+- **Swiss and EU privacy rules built in:** requests of people with a 30-day due date, a copy of a person's data, making a person anonymous while invoices stay for the legal 10 years, automatic retention, and a register of security incidents.
+- **Safer team management:** staff are invited by email and join only after accepting; sensitive changes ask for the password again; a suspended club is read-only for its owner.
+- **Invoices and contracts:** the club's VAT number and VAT per rate, and clear contract terms (minimum term, automatic renewal, notice period).
+
+<img src="images/neogym-f-privacy.webp" width="720" alt="Member tools with privacy actions">
+
 ## New in version 0.10 (December 2026)
 
 - **Phone and tablet:** on smaller screens the menu becomes a bar at the bottom (Home, Members, Calendar, Check-in, Menu). Menu opens every tool as large tiles with a search box.
