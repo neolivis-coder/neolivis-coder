@@ -14,6 +14,17 @@ Each member of staff sees the screen that fits their job: the manager sees reven
 |---|---|
 | <img src="images/neogym-desktop.webp" width="560" alt=""> | <img src="images/neogym-mobile.webp" width="180" alt=""> |
 
+## New in version 0.10 (December 2026)
+
+- **Phone and tablet:** on smaller screens the menu becomes a bar at the bottom (Home, Members, Calendar, Check-in, Menu). Menu opens every tool as large tiles with a search box.
+- **Roles and permissions:** the club owner decides, role by role, what each person may see and do: 77 permissions in 11 plain groups, saved per club and recorded in the audit trail. A massage therapist can be limited to their own section.
+- **Forgot password by email:** staff get a reset link by email; the owner can send a test email to check delivery.
+- **Calmer, more polished look:** softer cards, clearer tables and buttons, visible keyboard focus.
+
+<img src="images/neogym-f-roles.webp" width="720" alt="Roles and permissions">
+
+<img src="images/neogym-f-mobilemenu.webp" width="400" alt="Bottom bar and menu on the phone">
+
 ## Features, screen by screen
 
 _Every screenshot below comes from the demo (fictitious club “Aurora Fitness”); names and people are fictitious._

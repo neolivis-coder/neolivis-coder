@@ -14,6 +14,17 @@ Chaque collaborateur voit l’écran de son métier : la direction voit le chiff
 |---|---|
 | <img src="images/neogym-desktop.webp" width="560" alt=""> | <img src="images/neogym-mobile.webp" width="180" alt=""> |
 
+## Nouveautés de la version 0.10 (décembre 2026)
+
+- **Téléphone et tablette :** sur petit écran, le menu devient une barre en bas (Accueil, Membres, Planning, Check-in, Menu). Le Menu affiche tous les outils en grandes tuiles, avec une recherche.
+- **Rôles et permissions :** le propriétaire décide, rôle par rôle, ce que chacun peut voir et faire : 77 permissions en 11 groupes simples, enregistrées par club et inscrites dans la piste d’audit. Un massothérapeute peut être limité à sa propre partie.
+- **Mot de passe oublié par e-mail :** le personnel reçoit un lien de réinitialisation par e-mail ; le propriétaire peut envoyer un e-mail de test pour vérifier l’envoi.
+- **Apparence plus soignée :** cartes plus douces, tableaux et boutons plus clairs, focus clavier visible.
+
+<img src="images/neogym-f-roles.fr.webp" width="720" alt="Rôles et permissions">
+
+<img src="images/neogym-f-mobilemenu.fr.webp" width="400" alt="Barre en bas et menu sur le téléphone">
+
 ## Les fonctionnalités, écran par écran
 
 _Chaque capture provient de la démo (club fictif « Aurora Fitness ») ; noms et personnes sont fictifs._
