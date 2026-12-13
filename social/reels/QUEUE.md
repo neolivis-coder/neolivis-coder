@@ -6,7 +6,7 @@ One line per reel: file | account to publish | collaborator | label. Move a line
 LANGUAGE PLAN (Morteza, 1 Dec 2026 — replaces FR/FA day alternation): all VIDEOS on-screen French + English. neolivis = French first + English. like.servic Instagram = Persian first + short English/French. TikTok/YouTube/LinkedIn = French + English (foreign clients).
 (old) Last language day: FR 2026-12-01
 Instagram cadence (Morteza, 1 Dec 2026): BOTH accounts every day, formats swap daily.
-Last feed: 2026-12-12 both carousels. Before: 2026-12-11 both single images. Before: 2026-12-07 both single images. Older: 2026-12-01 like.servic=carousel, neolivis=reel → 2026-12-02 like.servic=reel, neolivis=carousel. Was: both 2026-12-01 (like.servic carousel FR + neolivis reel FA, at Morteza's request)
+Last feed: 2026-12-13 showreel reel (12 products, FR) on both accounts — from now on DAILY video reels with music (rule 13 Dec).
 Note: Trial Reels refused on neolivis (too few followers) → publish normal reels there for now.
 
 ## Queue
@@ -88,3 +88,11 @@ like.servic order FA → FR → EN · neolivis FR → EN · next like.servic lan
 
 ## Weekly reach notes (to judge the Mon/Wed/Fri cadence)
 - Baseline, daily posting 7–12 Dec 2026 (Windsor reach on 13 Dec): like.servic 55, 36, 41, 31, 48, 25 → avg ≈39/post. neolivis 32, 1, 1, 14, 27, 15 → avg ≈15; with collab like.servic (7, 10, 11, 12 Dec) avg ≈22, without collab (8, 9 Dec) 1.
+
+## Reels (video, from 13 Dec — daily, with music)
+- 2026-12-13 like.servic — Showreel « 12 produits web » FR, 53 s, music, social/2026-12-13/reel/showreel-12-produits-FR.mp4 (create_video_post OK; call timed out but action history shows succeeded).
+- 2026-12-13 neolivis — same showreel, FR caption, user_tag like.servic — media 18028881734949844.
+- 2026-12-13 Story neolivis — showreel video — media 18120140384120027. Next story: like.servic.
+- 2026-12-13 TikTok LikeServic (Buffer) — showreel VIDEO, attachment "video" → type video, status sent (first verified Buffer TikTok video).
+- 2026-12-13 @neolivis TikTok (manual) — same showreel file sent to Morteza.
+- Rotation note: showreel covers all projects; next single-project reels — like.servic: med / pharm / beauty / salon / mob / gift (lang EN next? rotation FA→FR→EN: last FR → next EN); neolivis: a WordPress theme+extension pair (EN).
