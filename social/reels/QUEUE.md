@@ -42,6 +42,7 @@ Note: Trial Reels refused on neolivis (too few followers) → publish normal ree
 - 2026-12-01 « Instagram ne suffit pas » (4 raisons d'avoir un site) | like.servic + collab neolivis.ch | FR day | social/2026-12-01/carousel-1..6.jpg | media 18048302594837156 https://www.instagram.com/p/DgagJ1RDjk7/
 
 ## Stories
+- 2026-12-13 like.servic | social/2026-12-13/story-likeservic-goldgym-mobile.jpg (Gold Gym on mobile, FA only) | media 18181713520455103 → next: neolivis
 - 2026-12-12 neolivis | social/2026-12-12/story-neolivis.jpg (un écran pour chacun) | media 18113512694258147 → next: like.servic
 - 2026-12-11 like.servic | social/2026-12-11/story-likeservic.jpg (.ch vs .com) | media 18034265675923748 → next: neolivis
 - 2026-12-10 neolivis | social/2026-12-10/story-neolivis.jpg (WordPress carousel) | media 18167291848497717 → next: like.servic
@@ -82,3 +83,7 @@ like.servic order FA → FR → EN · neolivis FR → EN · next like.servic lan
 - neolivis already featured: NeoLivis Gym launch, v0.7, shift report, multilingual, one screen per role; WordPress custom theme tips (2026-12-10)
 - neolivis next ideas: member 360 + members at risk, billing/payers + instalments, timetable/booking, reports/POS, Neo Estate platform, WordPress plugins
 - @neolivis TikTok (manual): QR check-in, tours, v0.7, day at front desk, members at risk, payers
+
+
+## Weekly reach notes (to judge the Mon/Wed/Fri cadence)
+- Baseline, daily posting 7–12 Dec 2026 (Windsor reach on 13 Dec): like.servic 55, 36, 41, 31, 48, 25 → avg ≈39/post. neolivis 32, 1, 1, 14, 27, 15 → avg ≈15; with collab like.servic (7, 10, 11, 12 Dec) avg ≈22, without collab (8, 9 Dec) 1.
