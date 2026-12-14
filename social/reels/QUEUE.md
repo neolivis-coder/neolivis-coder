@@ -6,7 +6,7 @@ One line per reel: file | account to publish | collaborator | label. Move a line
 LANGUAGE PLAN (Morteza, 1 Dec 2026 — replaces FR/FA day alternation): all VIDEOS on-screen French + English. neolivis = French first + English. like.servic Instagram = Persian first + short English/French. TikTok/YouTube/LinkedIn = French + English (foreign clients).
 (old) Last language day: FR 2026-12-01
 Instagram cadence (Morteza, 1 Dec 2026): BOTH accounts every day, formats swap daily.
-Last feed: 2026-12-13 showreel reel (12 products, FR) on both accounts — from now on DAILY video reels with music (rule 13 Dec).
+Last feed: 2026-12-14 reels: like.servic Pharmacy EN, neolivis Neo Mobile EN (daily video rule).
 Note: Trial Reels refused on neolivis (too few followers) → publish normal reels there for now.
 
 ## Queue
@@ -78,9 +78,9 @@ Note: Trial Reels refused on neolivis (too few followers) → publish normal ree
 
 
 ## Project rotation (rules of 12 Dec 2026: one project per post, image language = caption language; feed Mon/Wed/Fri)
-like.servic order FA → FR → EN · neolivis FR → EN · next like.servic language: FR · next neolivis language: EN
+like.servic order FA → FR → EN · neolivis FR → EN · next like.servic language: FA · next neolivis language: FR (after 14 Dec)
 - like.servic already featured: karun (2026-12-09 FA single), goldgym (2026-12-10 FA carousel), estate (2026-11-28 reel), store (2026-12-02 reel), clinic (2026-12-03 reel)
-- like.servic never featured yet: med, pharm, beauty, salon, mob, gift → start with these
+- like.servic never featured yet: med, beauty, salon, mob, gift (pharm done 14 Dec reel EN)
 - neolivis already featured: NeoLivis Gym launch, v0.7, shift report, multilingual, one screen per role; WordPress custom theme tips (2026-12-10)
 - neolivis next ideas: member 360 + members at risk, billing/payers + instalments, timetable/booking, reports/POS, Neo Estate platform, WordPress plugins
 - @neolivis TikTok (manual): QR check-in, tours, v0.7, day at front desk, members at risk, payers
@@ -96,3 +96,11 @@ like.servic order FA → FR → EN · neolivis FR → EN · next like.servic lan
 - 2026-12-13 TikTok LikeServic (Buffer) — showreel VIDEO, attachment "video" → type video, status sent (first verified Buffer TikTok video).
 - 2026-12-13 @neolivis TikTok (manual) — same showreel file sent to Morteza.
 - Rotation note: showreel covers all projects; next single-project reels — like.servic: med / pharm / beauty / salon / mob / gift (lang EN next? rotation FA→FR→EN: last FR → next EN); neolivis: a WordPress theme+extension pair (EN).
+- 2026-12-14 like.servic — Reel LikeServic Pharmacy EN, 26 s, music (social/2026-12-14/likeservic-pharmacy-EN.mp4); create_video_post timed out, action history = succeeded.
+- 2026-12-14 neolivis — Reel Neo Mobile theme + Neo Mobile Core EN, 26 s — media 18128040358917606.
+- 2026-12-14 Story like.servic — Pharmacy EN video — media 18112209734361591. Next story: neolivis.
+- 2026-12-14 TikTok LikeServic (Buffer) — Pharmacy FR video → type video, sent.
+- 2026-12-14 LinkedIn (Buffer) — Pharmacy FR video + FR text → type video, sent.
+- 2026-12-14 @neolivis TikTok (manual) — Neo Mobile EN video, POST.md in social/2026-12-14/tiktok-neolivis/.
+- Reach 13 Dec reels (day after): like.servic 20, neolivis 7 (neolivis non-collab images were 1–2).
+- Note: synth.py uses a fixed seed → every video has the same music; vary it (seed/tempo) in coming runs.
