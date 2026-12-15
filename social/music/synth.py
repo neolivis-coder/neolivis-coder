@@ -1,13 +1,15 @@
 """Original royalty-free background track (synthesized): warm pads, pluck arpeggio, soft kick/hat. 110 BPM."""
 import numpy as np, sys, wave
-SR=44100; BPM=110; beat=60/BPM; dur=float(sys.argv[2]) if len(sys.argv)>2 else 28
+VAR=int(sys.argv[3]) if len(sys.argv)>3 else 0  # optional variant: changes key, tempo and chords
+VARS=[(110,0,[[57,60,64],[53,57,60],[48,52,55],[55,59,62]]),(96,2,[[50,53,57],[46,50,53],[53,57,60],[48,52,55]]),(122,-3,[[48,52,55],[55,59,62],[57,60,64],[53,57,60]]),(104,5,[[52,55,59],[48,52,55],[55,59,62],[50,54,57]]),(116,-1,[[53,57,60],[50,53,57],[46,50,53],[48,52,55]])]
+SR=44100; BPM=VARS[VAR%5][0]; beat=60/BPM; dur=float(sys.argv[2]) if len(sys.argv)>2 else 28
 n=int(SR*dur); out=np.zeros((n,2))
 def hz(m): return 440*2**((m-69)/12)
 def env(L,a=0.01,r=0.3):
     t=np.arange(L)/SR; e=np.minimum(1,t/a)*np.exp(-t/r); return e
-prog=[[57,60,64],[53,57,60],[48,52,55],[55,59,62]]  # Am F C G
+prog=[[m+VARS[VAR%5][1] for m in c] for c in VARS[VAR%5][2]]  # variant 0 = Am F C G
 bar=4*beat
-rng=np.random.default_rng(7)
+rng=np.random.default_rng(7+VAR)
 t_all=np.arange(n)/SR
 for b in range(int(dur/bar)+1):
     ch=prog[b%4]; s=int(b*bar*SR); L=min(int(bar*SR),n-s)
