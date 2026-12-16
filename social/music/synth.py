@@ -2,7 +2,8 @@
 import numpy as np, sys, wave
 VAR=int(sys.argv[3]) if len(sys.argv)>3 else 0  # optional variant: changes key, tempo and chords
 VARS=[(110,0,[[57,60,64],[53,57,60],[48,52,55],[55,59,62]]),(96,2,[[50,53,57],[46,50,53],[53,57,60],[48,52,55]]),(122,-3,[[48,52,55],[55,59,62],[57,60,64],[53,57,60]]),(104,5,[[52,55,59],[48,52,55],[55,59,62],[50,54,57]]),(116,-1,[[53,57,60],[50,53,57],[46,50,53],[48,52,55]])]
-SR=44100; BPM=VARS[VAR%5][0]; beat=60/BPM; dur=float(sys.argv[2]) if len(sys.argv)>2 else 28
+SR=44100; BPM=float(sys.argv[4]) if len(sys.argv)>4 else VARS[VAR%5][0];  # optional 4th arg: exact BPM (to sync bars to scene cuts)
+beat=60/BPM; dur=float(sys.argv[2]) if len(sys.argv)>2 else 28
 n=int(SR*dur); out=np.zeros((n,2))
 def hz(m): return 440*2**((m-69)/12)
 def env(L,a=0.01,r=0.3):
