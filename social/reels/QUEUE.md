@@ -6,7 +6,7 @@ One line per reel: file | account to publish | collaborator | label. Move a line
 LANGUAGE PLAN (Morteza, 1 Dec 2026 — replaces FR/FA day alternation): all VIDEOS on-screen French + English. neolivis = French first + English. like.servic Instagram = Persian first + short English/French. TikTok/YouTube/LinkedIn = French + English (foreign clients).
 (old) Last language day: FR 2026-12-01
 Instagram cadence (Morteza, 1 Dec 2026): BOTH accounts every day, formats swap daily.
-Last feed: 2026-12-16 reels: like.servic Medica FR, neolivis Neo Estate EN.
+Last feed: 2026-12-17 reels: like.servic Gift EN, neolivis Medic FR.
 Note: Trial Reels refused on neolivis (too few followers) → publish normal reels there for now.
 
 ## Queue
@@ -78,9 +78,9 @@ Note: Trial Reels refused on neolivis (too few followers) → publish normal ree
 
 
 ## Project rotation (rules of 12 Dec 2026: one project per post, image language = caption language; feed Mon/Wed/Fri)
-like.servic order FA → FR → EN · neolivis FR → EN · next like.servic language: EN · next neolivis language: FR (after 16 Dec)
+like.servic order FA → FR → EN · neolivis FR → EN · next like.servic language: FA · next neolivis language: EN (after 17 Dec)
 - like.servic already featured: karun (2026-12-09 FA single), goldgym (2026-12-10 FA carousel), estate (2026-11-28 reel), store (2026-12-02 reel), clinic (2026-12-03 reel)
-- like.servic never featured yet: med, mob, gift (pharm 14 Dec EN, salon 15 Dec FA, beauty 16 Dec FR)
+- like.servic never featured yet: med (Sense Med), mob (pharm 14 Dec EN, salon 15 Dec FA, beauty 16 Dec FR, gift 17 Dec EN)
 - neolivis already featured: NeoLivis Gym launch, v0.7, shift report, multilingual, one screen per role; WordPress custom theme tips (2026-12-10)
 - neolivis next ideas: member 360 + members at risk, billing/payers + instalments, timetable/booking, reports/POS, Neo Estate platform, WordPress plugins
 - @neolivis TikTok (manual): QR check-in, tours, v0.7, day at front desk, members at risk, payers
@@ -120,3 +120,11 @@ like.servic order FA → FR → EN · neolivis FR → EN · next like.servic lan
 - 2026-12-16 @neolivis TikTok (manual) — Neo Estate EN video.
 - Reach 15 Dec reels: like.servic Salon FA = 118 (best post so far), neolivis Gift FR = 6. Earlier reels: like.servic 26 / 16; neolivis 7 / 6.
 - neolivis themes featured: Neo Mobile 14, Gift 15, Neo Estate 16. Next: Medic, Pharmacy, Restaurant, Sense Med, or a NeoLivis Gym feature (max 1 in 3).
+- 2026-12-17 like.servic — Reel LikeServic Gift EN (demo, theme v2.0.3 + ext v2.1.0), 26.3 s, music variant 2 @126.3 BPM, cuts on the beat — media 18141387112732648.
+- 2026-12-17 neolivis — Reel LikeServic Medic FR (demo, theme + ext v1.4.0), calm music variant 0 @63.2 BPM, beat-synced — media 18116015429621236.
+- 2026-12-17 Story neolivis — Medic FR video — media 18116061779224511. Next story: like.servic.
+- 2026-12-17 TikTok LikeServic (Buffer) — Gift EN video → type video, sent. (Thu: no LinkedIn.)
+- 2026-12-17 @neolivis TikTok (manual) — Medic FR, with music + silent version (for a trending sound).
+- 2026-12-17 Spam hidden: neolivis comment from ig.indiagrowthco ("send us this post on whatsapp").
+- Reach 16 Dec reels: like.servic Medica FR 17, neolivis Neo Estate EN 4. 15 Dec Salon FA now 127.
+- neolivis themes featured: Neo Mobile 14, Gift 15, Neo Estate 16, Medic 17. Next: Pharmacy, Restaurant, Sense Med or a NeoLivis Gym feature.
