@@ -1,9 +1,10 @@
 """Original festive arrangement (synthesized) of the 'Jingle Bells' chorus (J. L. Pierpont, 1857, public domain):
-sleigh bells, celesta melody, warm chords, bass, soft kick. usage: xmas.py out.wav seconds [bpm]"""
+sleigh bells, celesta melody, warm chords, bass, soft kick. usage: xmas.py out.wav seconds [bpm] [transpose semitones]"""
 import numpy as np, sys, wave
 SR=44100; dur=float(sys.argv[2]); BPM=float(sys.argv[3]) if len(sys.argv)>3 else 126.3158
-b=60/BPM; n=int(SR*dur); out=np.zeros((n,2)); rng=np.random.default_rng(25)
-hz=lambda m:440*2**((m-69)/12)
+b=60/BPM; n=int(SR*dur); out=np.zeros((n,2)); rng=np.random.default_rng(25+(int(sys.argv[4]) if len(sys.argv)>4 else 0))
+TR=int(sys.argv[4]) if len(sys.argv)>4 else 0
+hz=lambda m:440*2**((m+TR-69)/12)
 E,F,G,C,D,G4=76,77,79,72,74,67
 # (note, beats) per phrase; chorus twice
 A=[(E,1),(E,1),(E,2),(E,1),(E,1),(E,2),(E,1),(G,1),(C,1.5),(D,.5),(E,4),
