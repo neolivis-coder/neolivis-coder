@@ -1,4 +1,4 @@
-# Épisode 1 — « La résolution de Léo » (Gold Gym × MortezaLivis) — Noël 2026
+# Épisode 1 — « La résolution de Léo » (Gold Gym × NeoLivis) — Noël 2026
 
 Format : Reel / TikTok vertical 1080×1920, ~50 s, style film d’animation 3D, personnages humains aux proportions naturelles.
 Langue : tout en français (bulles de dialogue + sous-titres). Musique : arrangement original de Noël (domaine public), coupes sur le temps.
@@ -6,7 +6,7 @@ Mention à l’écran (fin) : « Histoire fictive · personnages imaginaires · 
 
 ## Personnages
 - **Omid** (45 ans) — gérant de la salle Gold Gym, cheveux bruns courts, barbe taillée, polo noir à bandes jaunes.
-- **Morteza** — designer et créateur de MortezaLivis, sweat violet, ordinateur portable.
+- **Morteza** — designer et créateur de NeoLivis, sweat violet, ordinateur portable.
 - **Léo** (28 ans) — en surpoids, timide, lunettes rondes, cheveux bruns bouclés, sweat gris.
 - **Amin** (32 ans) — coach Gold Gym, cheveux noirs courts, barbe légère, athlétique, polo coach noir et jaune, sifflet.
 
@@ -24,7 +24,7 @@ Mention à l’écran (fin) : « Histoire fictive · personnages imaginaires · 
 | 9 | 33–36 s | Montage 2 — printemps : Léo plus mince, fentes avec haltères légers, Amin l’encourage. | « Mois 4 » |
 | 10 | 36–39 s | Montage 3 — été : Léo athlétique, abdos visibles, tractions. | « Mois 10 » |
 | 11 | 39–45 s | Léo, en forme, part à la fête de Noël avec son coach Amin ; confiant, on le remarque, une jeune femme vient lui parler en souriant. | **Léo :** « Je me sens enfin bien dans mon corps. Merci Gold Gym ! » |
-| 12 | 45–50 s | Omid, Amin, Léo et Morteza devant le sapin, salle pleine. Carte finale. | « Votre salle mérite un site qui attire. » · MortezaLivis · Écrivez-nous en DM · @neolivis.ch · @like.servic |
+| 12 | 45–50 s | Omid, Amin, Léo et Morteza devant le sapin, salle pleine. Carte finale. | « Votre salle mérite un site qui attire. » · NeoLivis · Audit gratuit de votre site · Écrivez-nous en DM · @neolivis.ch · @like.servic |
 
 ## Règles respectées
 - Gold Gym = projet réel ; aucune statistique, aucun « avant / après » chiffré, aucune promesse de résultat.
