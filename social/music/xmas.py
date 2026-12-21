@@ -10,10 +10,12 @@ E,F,G,C,D,G4=76,77,79,72,74,67
 A=[(E,1),(E,1),(E,2),(E,1),(E,1),(E,2),(E,1),(G,1),(C,1.5),(D,.5),(E,4),
    (F,1),(F,1),(F,1.5),(F,.5),(F,1),(E,1),(E,1),(E,.5),(E,.5)]
 mel=A+[(E,1),(D,1),(D,1),(E,1),(D,2),(G,2)]+A+[(G,1),(G,1),(F,1),(D,1),(C,4)]
+REP=3
 chords=[[60,64,67]]*4+[[53,57,60],[60,64,67],[62,66,69],[55,59,62]]+[[60,64,67]]*4+[[53,57,60],[60,64,67],[55,59,62],[60,64,67]]
 def add(st,sig,l=1.0,r=1.0):
     st=int(st);L=min(len(sig),n-st)
     if L>0: out[st:st+L,0]+=sig[:L]*l; out[st:st+L,1]+=sig[:L]*r
+mel=mel*REP; chords=chords*REP
 t0=0
 for m,d in mel:  # celesta-like melody
     L=int(min(d*b,1.2)*SR); t=np.arange(L)/SR

@@ -1,0 +1,14 @@
+[
+{"img":"s01","lines":[["Omid","Janvier arrive… Comment faire venir plus de nouveaux membres&nbsp;?"]]},
+{"img":"s02","lines":[["NeoLivis","Tes futurs membres te cherchent sur leur téléphone. Il te faut un vrai site."]]},
+{"img":"s02","blur":1,"phone":"goldgym-mobile","lines":[["NeoLivis","Un site par club, les abonnements et la séance d’essai en un clic."],["Omid","On y va&nbsp;!"]]},
+{"img":"s04","lines":[["Léo","Cette année, je change… mais je ne sais pas par où commencer."]]},
+{"img":"s04","blur":1,"browser":"goldgym-f-trial","ok":"Séance d’essai réservée ✅"},
+{"img":"s06","lines":[["Léo","Je n’ai jamais fait de sport…"],["Amin","Parfait. On commence doucement."]]},
+{"img":"s07","lines":[["Amin","3 séances par semaine. De la marche, un peu de renforcement, et on augmente petit à petit."]]},
+{"img":"s08","label":"Mois 1"},
+{"img":"s09","label":"Mois 4","lines":[["Amin","Bravo Léo, continue&nbsp;!"]]},
+{"img":"s10","label":"Mois 10"},
+{"img":"s11","lines":[["Léo","Je me sens enfin bien dans mon corps. Merci Gold Gym&nbsp;!"]]},
+{"img":"s12","end":{"t":"Votre salle mérite un site qui attire.","a":"Audit gratuit de votre site","h":"Écrivez-nous en DM · @neolivis.ch · @like.servic","f":"Joyeux Noël 🎄 · Histoire fictive · site réel réalisé pour Gold Gym"}}
+]
