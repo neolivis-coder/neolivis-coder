@@ -35,7 +35,7 @@ Logiciel pour salles de sport et studios : accueil avec entrée par QR, fiche me
 Un moteur de recherche pour les entreprises, services et contenus iraniens, conçu pour tourner sur un serveur en Iran et continuer à fonctionner si l’internet international est coupé : **robot d’exploration, index Tantivy (BM25) et classement propres**, module de langue persane dédié, fiches d’entreprises gérées par leurs propriétaires, outils pour webmasters, connexion par SMS et panneau d’administration.
 - Python 3.12, FastAPI + Jinja2 (rendu serveur, RTL, PWA), PostgreSQL 16, Docker.
 - Robot d’exploration renforcé (protection SSRF et « XML bomb », limites par domaine). Interface en 13 langues.
-- Statut : **v0.5.0** en ligne sur kaavoosh.ir (fusionnée et déployée le 26 déc. 2026) : responsive, inscription e-mail/téléphone, archive des catégories, recherche images/vidéos, panneau admin avec validation des entreprises, tickets et CRM ; robot actif, index en croissance depuis zéro, aucune entreprise ni statistique fictive. Embellissement visuel en cours. [Historique](history/README.fr.md#kaavoosh)
+- Statut : **v0.5.0** en ligne sur kaavoosh.ir (fusionnée et déployée le 26 déc. 2026) : responsive, inscription e-mail/téléphone, archive des catégories, recherche images/vidéos, panneau admin avec validation des entreprises, tickets et CRM ; robot actif, index en croissance depuis zéro, aucune entreprise ni statistique fictive. Embellissement v0.6.0 fusionné ; le déploiement en ligne est une étape séparée. [Historique](history/README.fr.md#kaavoosh)
 
 ### Femme · Vie · Liberté — actualité, mémorial et archive des droits humains
 <a href="https://freedomwoman.neocities.org/fr/index.html"><img src="images/freedomwoman-banner.svg" width="420" alt="Femme, Vie, Liberté"></a>
