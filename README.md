@@ -23,6 +23,14 @@ IT engineer and web developer in the canton of Vaud, Switzerland. I design and b
 ### NeoLivis Gym — club management software (SaaS)
 <a href="portfolio/gym-saas.md"><img src="images/neogym-desktop.webp" width="420" alt="NeoLivis Gym"></a>
 
+**Admin Club (real screenshot, demo data):**
+
+<img src="portfolio/images/neogym-f-frontdesk.webp" width="420" alt="NeoLivis Gym — Admin Club front desk"> <img src="portfolio/images/neogym-f-member360.webp" width="420" alt="NeoLivis Gym — member 360 file">
+
+**Member Portal (real screenshot, demo data):**
+
+<img src="portfolio/images/neogym-f-memberapp.webp" width="300" alt="NeoLivis Gym — Member Portal app">
+
 Software for gyms and studios: front desk with QR check-in, member 360° file, memberships and freezes, class planning, invoices with Swiss QR-bill, accounting periods, reports, staff and rota, smart lockers, a member app (PWA), **and since December 2026 two CRMs**: a club CRM (lead board, follow-up tasks, funnel report) and the NeoLivis sales CRM.
 - Laravel 12, Filament 4, PostgreSQL with **row-level security**: every club's data is separated in the database itself.
 - 9 roles and about 90 permissions checked on the server, branch scope, two-factor sign-in for sensitive roles.
@@ -35,7 +43,7 @@ Software for gyms and studios: front desk with QR check-in, member 360° file, m
 A search engine for Iranian businesses, services and content, built to run on a server inside Iran and keep working when international connectivity is cut: **own crawler, own Tantivy (BM25) index and ranking**, a dedicated Persian language module, business listings managed by their owners, webmaster tools, SMS sign-in and an admin panel.
 - Python 3.12, FastAPI + Jinja2 (server-rendered, RTL, PWA), PostgreSQL 16, Docker.
 - Hardened crawler (SSRF and XML-bomb protection, per-domain limits). Interface in 13 languages.
-- Status: **v0.5.0** live at kaavoosh.ir (merged and deployed 26 Dec 2026): responsive layouts, e-mail/phone registration, category archive, image/video search, admin panel with business approval, tickets and CRM; crawler active and index growing from zero, no fake businesses or statistics. v0.6.0 beautification merged; live deployment is a separate step. [Version history](history/README.md#kaavoosh)
+- Status: **v0.6.0** live at kaavoosh.ir (merged and deployed 26 Dec 2026): responsive layouts, e-mail/phone registration, category archive, image/video search, admin panel with business approval, tickets and CRM; crawler active and index growing from zero, no fake businesses or statistics. Beautification, truly responsive search box and AA contrast included. [Version history](history/README.md#kaavoosh)
 
 ### Woman · Life · Freedom — news, memorial and human-rights archive
 <a href="https://freedomwoman.neocities.org/en/index.html"><img src="images/freedomwoman-banner.svg" width="420" alt="Woman, Life, Freedom"></a>
@@ -64,6 +72,187 @@ Each product is a theme (the look) plus a plugin (the features), editable in Ele
 | [LikeServic Salon](portfolio/barbershop.md) | Hair and barber shops: booking, live queue, waiting list | In development |
 | [NEO Market](https://shop.likenic.com/) | Persian grocery online, B2B orders for restaurants, freight Iran → Switzerland | In progress |
 | [NeoLivis](https://neo.likenic.com/) | Our studio site: 6 languages, live demo builder, catalogue, expert directory, job board, own chat | Live (development site) |
+
+
+## Complete WordPress catalogue — every theme and plugin
+
+Every product below is a real theme/plugin I wrote. Screenshots are real screens of the live site or demo (fictitious demo data, no personal data). Source code stays private; installations are set up per client.
+
+### LikeServic Restaurant
+
+<img src="portfolio/images/karun-desktop.webp" width="420" alt="LikeServic Restaurant — real screenshot">
+
+Restaurants: QR table ordering, takeaway, bookings, kitchen tickets. **Status:** Live — Restaurant Karun
+
+| Theme / plugin | Version |
+|---|---|
+| Theme likeservic + child | 3.0.3 |
+| Plugin likeservic-restaurant | 1.3.3 |
+
+### LikeServic Gym Network
+
+<img src="portfolio/images/goldgym-desktop.webp" width="420" alt="LikeServic Gym Network — real screenshot">
+
+Fitness chains: brand site plus one site per gym, memberships and classes. **Status:** Live — GoldGym
+
+| Theme / plugin | Version |
+|---|---|
+| Tailored network installation (WooCommerce) | — |
+
+### Goldphone / Neo Mobile
+
+<img src="portfolio/images/mob-desktop.webp" width="420" alt="Goldphone / Neo Mobile — real screenshot">
+
+Phone shops: accessories by model, checked used phones, repairs, trade-in; 5 languages. **Status:** Demo; first client Goldphone
+
+| Theme / plugin | Version |
+|---|---|
+| Theme goldphone + goldphone-child | 1.0.0 |
+| Plugin gp-core / Neo Mobile Core | 1.0.0 |
+| Mobile Retail theme + core (staging line) | — |
+
+### LikeServic Gift
+
+<img src="portfolio/images/gift-desktop.webp" width="420" alt="LikeServic Gift — real screenshot">
+
+Swiss souvenir shops: catalogue, gift finder, custom boxes, trade area; 5 languages. **Status:** Demo v2.1
+
+| Theme / plugin | Version |
+|---|---|
+| Theme likeservic-gift-child | 2.0.3 |
+| Plugin likeservic-gift | 2.1.0 |
+
+### LikeServic Pharmacy
+
+<img src="portfolio/images/pharm-desktop.webp" width="420" alt="LikeServic Pharmacy — real screenshot">
+
+Pharmacies: confirmed stock, prescription upload, delivery, professional accounts. **Status:** Demo
+
+| Theme / plugin | Version |
+|---|---|
+| Theme likeservic-pharmacy-child | 1.0.0 |
+| Plugin likeservic-pharmacy | 1.5.0 |
+
+### LikeServic Medic
+
+<img src="portfolio/images/clinic-desktop.webp" width="420" alt="LikeServic Medic — real screenshot">
+
+Medical practices: online booking, doctor directory, patient area, reminders. **Status:** Demo
+
+| Theme / plugin | Version |
+|---|---|
+| Theme likeservic-medica + child | 1.4.0 |
+| Plugin likeservic-medic | 1.4.0 |
+
+### LikeServic Medica
+
+<img src="portfolio/images/beauty-desktop.webp" width="420" alt="LikeServic Medica — real screenshot">
+
+Aesthetic clinics: treatment finder, programmes, appointment requests. **Status:** Demo
+
+| Theme / plugin | Version |
+|---|---|
+| Theme ls-clinique | 1.7.1 |
+| Plugin likeservic-medica | 1.7.1 |
+
+### Sense Med
+
+<img src="portfolio/images/med-desktop.webp" width="420" alt="Sense Med — real screenshot">
+
+Surgery practices: specialties, patient journey, appointments. **Status:** Demo
+
+| Theme / plugin | Version |
+|---|---|
+| Theme sense-med + child | 1.0.0 |
+| Plugin sense-core | 1.0.4 |
+
+### LikeServic Salon
+
+<img src="portfolio/images/salon-desktop.webp" width="420" alt="LikeServic Salon — real screenshot">
+
+Hair and barber shops: booking, live queue, waiting list, agenda. **Status:** In development (0.11.1)
+
+| Theme / plugin | Version |
+|---|---|
+| Theme ls-salon + child | 0.11.1 |
+| Plugin likeservic-salon | 0.11.1 |
+
+### NEO Market / NEO Store
+
+<img src="portfolio/images/store-desktop.webp" width="420" alt="NEO Market / NEO Store — real screenshot">
+
+Persian grocery, B2B orders, Iran→Switzerland freight. **Status:** In progress
+
+| Theme / plugin | Version |
+|---|---|
+| Theme neo-store + child | — |
+| Plugins neo-core, neo-cargo, neo-chat, neo-elementor, neo-odoo | — |
+
+### Neo Estate
+
+<img src="portfolio/images/estate-desktop.webp" width="420" alt="Neo Estate — real screenshot">
+
+Real estate: verified listings, rentals, sales, short stays, works on quote. **Status:** Demo / pilot Lausanne & Montréal
+
+| Theme / plugin | Version |
+|---|---|
+| Theme estate-theme | 0.2.6 |
+| Installer / modules | 0.5.0 |
+| Plugin estate-platform-core | 0.5.0 |
+| Plugin estate-accounts | 0.5.0 |
+| Plugin estate-areas | 0.5.0 |
+| Plugin estate-assistant | 0.5.0 |
+| Plugin estate-billing | 0.5.0 |
+| Plugin estate-chat | 0.5.0 |
+| Plugin estate-dossier | 0.5.0 |
+| Plugin estate-elementor | 0.5.0 |
+| Plugin estate-engage | 0.5.0 |
+| Plugin estate-integrations | 0.5.0 |
+| Plugin estate-jurisdictions | 0.5.0 |
+| Plugin estate-leads | 0.5.0 |
+| Plugin estate-listings | 0.5.0 |
+| Plugin estate-markets | 0.5.0 |
+| Plugin estate-notifications | 0.5.0 |
+| Plugin estate-onboarding | 0.5.0 |
+| Plugin estate-pro | 0.5.0 |
+| Plugin estate-requests | 0.5.0 |
+| Plugin estate-roommates | 0.5.0 |
+| Plugin estate-search | 0.5.0 |
+| Plugin estate-stays | 0.5.0 |
+| Plugin estate-staysplus | 0.5.0 |
+| Plugin estate-theme-core | 0.5.0 |
+| Plugin estate-trust | 0.5.0 |
+| Plugin estate-visits | 0.5.0 |
+| Plugin estate-works | 0.5.0 |
+
+### NeoLivis platform
+
+<img src="portfolio/images/neolivis-desktop.webp" width="420" alt="NeoLivis platform — real screenshot">
+
+Studio site: catalogue, demo builder, experts, jobs, chat, licensing; 6 languages. **Status:** Live development site
+
+| Theme / plugin | Version |
+|---|---|
+| Theme neolivis-child | — |
+| Plugin neolivis-core | — |
+| Plugin neolivis-elementor | — |
+| Plugin neolivis-billing | — |
+| Plugin neolivis-chat | — |
+| Plugin neolivis-experts | — |
+| Plugin neolivis-jobs | — |
+| Plugin neolivis-licensing | — |
+| Plugin neolivis-projects | — |
+| Plugin neolivis-sellers | — |
+
+### LikeServic website
+
+<img src="portfolio/images/likeservic-desktop.webp" width="420" alt="LikeServic website — real screenshot">
+
+IT and digital services brand site in Europe. **Status:** Live
+
+| Theme / plugin | Version |
+|---|---|
+| Theme likeservic-theme | 1.4.2 |
 
 ## Gallery
 

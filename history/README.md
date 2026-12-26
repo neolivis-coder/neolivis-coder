@@ -7,7 +7,7 @@ Figures come from the Git history of each repository (state 26 December 2026). D
 | Project | Repository | First commit | Commits | Merged pull requests | Current version |
 |---|---|---|---|---|---|
 | [NeoLivis Gym](#neolivis-gym) | private | 16 Nov 2026 | 359 | 22 | 0.15 + CRM |
-| [Kaavoosh](#kaavoosh) | private | 19 Nov 2026 | 14 (+22 on the 0.7 line) | 3 | 0.4 live · 0.7 in review |
+| [Kaavoosh](#kaavoosh) | private | 19 Nov 2026 | — | 4 | 0.6.0 live |
 | [Woman · Life · Freedom](#woman--life--freedom) | [public](https://github.com/neolivis-coder/freedomwoman-site) | 23 Dec 2026 | 58 | — | daily updates |
 | [NeoLivis platform](#neolivis-platform) | private | 2 Nov 2026 | 169 | — | core 0.11 |
 | [NeoLivis products](#neolivis-products) | private | 9 Nov 2026 | 14 | 1 | 16 themes and plugins |
@@ -49,6 +49,7 @@ Persian search engine (Python 3.12, FastAPI, Tantivy, PostgreSQL 16).
 | 26 Dec 2026 | **0.3.0** (PR #1) | Crawler starts and seeds itself; design upgrade |
 | 26 Dec 2026 | **0.4.0** (PR #2, #3) | Easier design, public business registration, interface in 13 languages, responsive sign-in, archive and media |
 | 24 Dec 2026 | **0.7.0** (separate line, not yet merged) | Full redesign, step-by-step listing form, owner dashboard — being reconciled with the 0.4 line |
+| 26 Dec 2026 | **0.5.0–0.6.0** (PR #3, #4) | Responsive design, e-mail/phone registration, national/postal code checks, business cards with call/directions/open-closed, category archive with custom categories, real image/video search, admin panel with approval, tickets and CRM, secure admin sign-in, creator credit; then beautification, truly responsive search box and AA contrast — merged and deployed live. Unchanged: e-mail/SMS providers still to choose, so sending stays honestly queued/disabled |
 
 **Design choices kept since 0.1:** Tantivy instead of a separate search server, server-rendered pages instead of a JavaScript framework, own Persian module instead of a heavy library — fewer moving parts and lower memory on a server in Iran.
 

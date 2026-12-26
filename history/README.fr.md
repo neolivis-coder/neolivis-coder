@@ -7,7 +7,7 @@ Les chiffres viennent de l’historique Git de chaque dépôt (état au 26 déce
 | Projet | Dépôt | Premier commit | Commits | Pull requests fusionnées | Version actuelle |
 |---|---|---|---|---|---|
 | [NeoLivis Gym](#neolivis-gym) | privé | 16 nov. 2026 | 359 | 22 | 0.15 + CRM |
-| [Kaavoosh](#kaavoosh) | privé | 19 nov. 2026 | 14 (+22 sur la ligne 0.7) | 3 | 0.4 en ligne · 0.7 en revue |
+| [Kaavoosh](#kaavoosh) | privé | 19 nov. 2026 | — | 4 | 0.6.0 en ligne |
 | [Femme · Vie · Liberté](#femme--vie--liberté) | [public](https://github.com/neolivis-coder/freedomwoman-site) | 23 déc. 2026 | 58 | — | mises à jour quotidiennes |
 | [Plateforme NeoLivis](#plateforme-neolivis) | privé | 2 nov. 2026 | 169 | — | core 0.11 |
 | [Produits NeoLivis](#produits-neolivis) | privé | 9 nov. 2026 | 14 | 1 | 16 thèmes et extensions |
@@ -49,6 +49,7 @@ Moteur de recherche persan (Python 3.12, FastAPI, Tantivy, PostgreSQL 16).
 | 26 déc. 2026 | **0.3.0** (PR #1) | Le robot démarre et s’alimente seul ; amélioration du design |
 | 26 déc. 2026 | **0.4.0** (PR #2, #3) | Design simplifié, inscription publique des entreprises, interface en 13 langues, connexion adaptée au mobile, archives et médias |
 | 24 déc. 2026 | **0.7.0** (ligne séparée, pas encore fusionnée) | Refonte complète, formulaire d’annonce par étapes, tableau de bord du propriétaire — en cours de réconciliation avec la ligne 0.4 |
+| 26 déc. 2026 | **0.5.0–0.6.0** (PR #3, #4) | Responsive, inscription e-mail/téléphone, contrôles code national/postal, cartes entreprises avec appel/itinéraire/ouvert-fermé, archive des catégories, recherche images/vidéos réelle, panneau admin avec validation, tickets et CRM, connexion admin sécurisée, crédit créateur ; puis embellissement, recherche vraiment responsive et contraste AA — fusionné et déployé. Inchangé : fournisseurs e-mail/SMS encore à choisir, envoi honnêtement en file/désactivé |
 
 **Choix gardés depuis la 0.1 :** Tantivy plutôt qu’un serveur de recherche séparé, pages rendues côté serveur plutôt qu’un framework JavaScript, module persan maison plutôt qu’une bibliothèque lourde — moins de pièces et moins de mémoire sur un serveur en Iran.
 

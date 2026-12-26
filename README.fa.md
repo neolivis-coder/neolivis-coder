@@ -25,6 +25,14 @@
 ### NeoLivis Gym — نرم‌افزار مدیریت باشگاه (SaaS)
 <a href="portfolio/gym-saas.fa.md"><img src="images/neogym-desktop.webp" width="420" alt="NeoLivis Gym"></a>
 
+**Admin Club (اسکرین‌شات واقعی، داده دمو):**
+
+<img src="portfolio/images/neogym-f-frontdesk.webp" width="420" alt="NeoLivis Gym — پذیرش Admin Club"> <img src="portfolio/images/neogym-f-member360.webp" width="420" alt="NeoLivis Gym — پرونده ۳۶۰ عضو">
+
+**Member Portal (اسکرین‌شات واقعی، داده دمو):**
+
+<img src="portfolio/images/neogym-f-memberapp.webp" width="300" alt="NeoLivis Gym — اپ Member Portal">
+
 نرم‌افزار برای باشگاه‌ها و استودیوها: پذیرش با ورود QR، پروندهٔ کامل عضو، اشتراک و تعلیق، برنامهٔ کلاس‌ها، فاکتور با QR-bill سوئیس، دوره‌های حسابداری، گزارش‌ها، کارکنان و شیفت، کمد هوشمند، اپلیکیشن عضو (PWA)، **و از دسامبر ۲۰۲۶ دو CRM**: CRM باشگاه (تابلوی مشتریان بالقوه، کارهای پیگیری، گزارش قیف) و CRM فروش NeoLivis.
 - Laravel 12، Filament 4، PostgreSQL با **جداسازی در سطح ردیف**: دادهٔ هر باشگاه در خودِ پایگاه داده جداست.
 - ۹ نقش و حدود ۹۰ دسترسی که در سرور بررسی می‌شوند، محدودیت شعبه، ورود دومرحله‌ای برای نقش‌های حساس.
@@ -35,7 +43,7 @@
 <img src="images/kaavoosh-banner.svg" width="420" alt="کاووش — موتور جستجوی فارسی">
 
 جستجوگر کسب‌وکارها، خدمات و محتوای ایرانی، ساخته‌شده برای اجرا روی سرور داخل ایران که در قطعی اینترنت بین‌الملل هم کار کند: **خزنده، ایندکس Tantivy (BM25) و رتبه‌بندیِ خودِ کاووش**، ماژول اختصاصی زبان فارسی، آگهی کسب‌وکار با مدیریت صاحب آن، ابزار صاحبان سایت، ورود پیامکی و پنل مدیریت.
-- وضعیت: **v0.5.0** زنده روی kaavoosh.ir (۲۶ دسامبر ۲۰۲۶ ادغام و مستقر شد): رسپانسیو، ثبت‌نام ایمیل و شماره، آرشیو دسته‌ها، جستجوی تصویر و ویدیو، پنل مدیریت با تأیید کسب‌وکار، تیکت و CRM؛ خزنده فعال و ایندکس از صفر در حال رشد، بدون کسب‌وکار و آمار جعلی. زیباسازی v0.6.0 ادغام شده و استقرار روی سایت زنده قدم جداگانه‌ای است. [تاریخچه نسخه‌ها](history/README.fa.md#kaavoosh)
+- وضعیت: **v0.6.0** زنده روی kaavoosh.ir (۲۶ دسامبر ۲۰۲۶ ادغام و مستقر شد): رسپانسیو، ثبت‌نام ایمیل و شماره، آرشیو دسته‌ها، جستجوی تصویر و ویدیو، پنل مدیریت با تأیید کسب‌وکار، تیکت و CRM؛ خزنده فعال و ایندکس از صفر در حال رشد، بدون کسب‌وکار و آمار جعلی. زیباسازی، قاب جستجوی واقعاً رسپانسیو و کنتراست AA هم داخل آن است. [تاریخچه نسخه‌ها](history/README.fa.md#kaavoosh)
 - Python 3.12، FastAPI + Jinja2 (رندر سمت سرور، راست‌به‌چپ، PWA)، PostgreSQL 16، Docker.
 - خزندهٔ امن‌شده (محافظت در برابر SSRF و XML bomb، سقف برای هر دامنه). رابط به ۱۳ زبان.
 - وضعیت: **نسخهٔ ۰٫۴** روی kaavoosh.ir فعال است و ایندکس در حال رشد. [تاریخچهٔ نسخه‌ها](history/README.fa.md#kaavoosh)
@@ -67,6 +75,187 @@
 | [LikeServic Salon](portfolio/barbershop.fa.md) | آرایشگاه: رزرو، صف زنده، فهرست انتظار | در حال ساخت |
 | [NEO Market](https://shop.likenic.com/) | فروشگاه آنلاین مواد غذایی ایرانی، سفارش عمده برای رستوران‌ها، بار ایران ← سوئیس | در جریان |
 | [NeoLivis](https://neo.likenic.com/) | سایت خودمان: ۶ زبان، نمایش زندهٔ طراحی، کاتالوگ، فهرست متخصصان، آگهی شغلی، چت داخلی | فعال (سایت توسعه) |
+
+
+## کاتالوگ کامل وردپرسی — تک‌تک قالب‌ها و افزونه‌ها
+
+هر محصول زیر قالب یا افزونه واقعی‌ای است که نوشته‌ام. عکس‌ها اسکرین‌شات واقعی سایت زنده یا دمو هستند (داده دمو ساختگی، بدون داده شخصی). کد خصوصی می‌ماند و راه‌اندازی برای هر مشتری انجام می‌شود.
+
+### LikeServic Restaurant
+
+<img src="portfolio/images/karun-desktop.webp" width="420" alt="LikeServic Restaurant — real screenshot">
+
+رستوران‌ها: سفارش با QR سر میز، بیرون‌بر، رزرو و فیش آشپزخانه. **وضعیت:** زنده — رستوران کارون
+
+| قالب / افزونه | نسخه |
+|---|---|
+| Theme likeservic + child | 3.0.3 |
+| Plugin likeservic-restaurant | 1.3.3 |
+
+### LikeServic Gym Network
+
+<img src="portfolio/images/goldgym-desktop.webp" width="420" alt="LikeServic Gym Network — real screenshot">
+
+زنجیره باشگاه‌ها: سایت برند و سایت جدا برای هر باشگاه، اشتراک و کلاس. **وضعیت:** زنده — GoldGym
+
+| قالب / افزونه | نسخه |
+|---|---|
+| Tailored network installation (WooCommerce) | — |
+
+### Goldphone / Neo Mobile
+
+<img src="portfolio/images/mob-desktop.webp" width="420" alt="Goldphone / Neo Mobile — real screenshot">
+
+مغازه موبایل: لوازم بر اساس مدل، گوشی کارکرده بررسی‌شده، تعمیر و معاوضه؛ ۵ زبان. **وضعیت:** دمو؛ مشتری اول Goldphone
+
+| قالب / افزونه | نسخه |
+|---|---|
+| Theme goldphone + goldphone-child | 1.0.0 |
+| Plugin gp-core / Neo Mobile Core | 1.0.0 |
+| Mobile Retail theme + core (staging line) | — |
+
+### LikeServic Gift
+
+<img src="portfolio/images/gift-desktop.webp" width="420" alt="LikeServic Gift — real screenshot">
+
+فروشگاه سوغاتی سوئیسی: کاتالوگ، پیداکننده هدیه، جعبه دلخواه و بخش تجاری؛ ۵ زبان. **وضعیت:** دمو نسخه ۲٫۱
+
+| قالب / افزونه | نسخه |
+|---|---|
+| Theme likeservic-gift-child | 2.0.3 |
+| Plugin likeservic-gift | 2.1.0 |
+
+### LikeServic Pharmacy
+
+<img src="portfolio/images/pharm-desktop.webp" width="420" alt="LikeServic Pharmacy — real screenshot">
+
+داروخانه‌ها: موجودی تأییدشده، ارسال نسخه، تحویل و حساب حرفه‌ای. **وضعیت:** دمو
+
+| قالب / افزونه | نسخه |
+|---|---|
+| Theme likeservic-pharmacy-child | 1.0.0 |
+| Plugin likeservic-pharmacy | 1.5.0 |
+
+### LikeServic Medic
+
+<img src="portfolio/images/clinic-desktop.webp" width="420" alt="LikeServic Medic — real screenshot">
+
+مطب و کلینیک: نوبت آنلاین، فهرست پزشکان، پنل بیمار و یادآور. **وضعیت:** دمو
+
+| قالب / افزونه | نسخه |
+|---|---|
+| Theme likeservic-medica + child | 1.4.0 |
+| Plugin likeservic-medic | 1.4.0 |
+
+### LikeServic Medica
+
+<img src="portfolio/images/beauty-desktop.webp" width="420" alt="LikeServic Medica — real screenshot">
+
+کلینیک زیبایی: پیداکننده درمان، برنامه‌ها و درخواست نوبت. **وضعیت:** دمو
+
+| قالب / افزونه | نسخه |
+|---|---|
+| Theme ls-clinique | 1.7.1 |
+| Plugin likeservic-medica | 1.7.1 |
+
+### Sense Med
+
+<img src="portfolio/images/med-desktop.webp" width="420" alt="Sense Med — real screenshot">
+
+مطب جراحی: تخصص‌ها، مسیر بیمار و نوبت. **وضعیت:** دمو
+
+| قالب / افزونه | نسخه |
+|---|---|
+| Theme sense-med + child | 1.0.0 |
+| Plugin sense-core | 1.0.4 |
+
+### LikeServic Salon
+
+<img src="portfolio/images/salon-desktop.webp" width="420" alt="LikeServic Salon — real screenshot">
+
+آرایشگاه و سلمانی: رزرو، صف زنده، لیست انتظار و تقویم. **وضعیت:** در حال تکمیل (۰٫۱۱٫۱)
+
+| قالب / افزونه | نسخه |
+|---|---|
+| Theme ls-salon + child | 0.11.1 |
+| Plugin likeservic-salon | 0.11.1 |
+
+### NEO Market / NEO Store
+
+<img src="portfolio/images/store-desktop.webp" width="420" alt="NEO Market / NEO Store — real screenshot">
+
+خواربار فارسی، سفارش تجاری و بار ایران به سوئیس. **وضعیت:** در حال انجام
+
+| قالب / افزونه | نسخه |
+|---|---|
+| Theme neo-store + child | — |
+| Plugins neo-core, neo-cargo, neo-chat, neo-elementor, neo-odoo | — |
+
+### Neo Estate
+
+<img src="portfolio/images/estate-desktop.webp" width="420" alt="Neo Estate — real screenshot">
+
+املاک: آگهی بررسی‌شده، اجاره، فروش، اقامت کوتاه و کارهای ساختمانی با پیش‌فاکتور. **وضعیت:** دمو / پایلوت لوزان و مونترال
+
+| قالب / افزونه | نسخه |
+|---|---|
+| Theme estate-theme | 0.2.6 |
+| Installer / modules | 0.5.0 |
+| Plugin estate-platform-core | 0.5.0 |
+| Plugin estate-accounts | 0.5.0 |
+| Plugin estate-areas | 0.5.0 |
+| Plugin estate-assistant | 0.5.0 |
+| Plugin estate-billing | 0.5.0 |
+| Plugin estate-chat | 0.5.0 |
+| Plugin estate-dossier | 0.5.0 |
+| Plugin estate-elementor | 0.5.0 |
+| Plugin estate-engage | 0.5.0 |
+| Plugin estate-integrations | 0.5.0 |
+| Plugin estate-jurisdictions | 0.5.0 |
+| Plugin estate-leads | 0.5.0 |
+| Plugin estate-listings | 0.5.0 |
+| Plugin estate-markets | 0.5.0 |
+| Plugin estate-notifications | 0.5.0 |
+| Plugin estate-onboarding | 0.5.0 |
+| Plugin estate-pro | 0.5.0 |
+| Plugin estate-requests | 0.5.0 |
+| Plugin estate-roommates | 0.5.0 |
+| Plugin estate-search | 0.5.0 |
+| Plugin estate-stays | 0.5.0 |
+| Plugin estate-staysplus | 0.5.0 |
+| Plugin estate-theme-core | 0.5.0 |
+| Plugin estate-trust | 0.5.0 |
+| Plugin estate-visits | 0.5.0 |
+| Plugin estate-works | 0.5.0 |
+
+### NeoLivis platform
+
+<img src="portfolio/images/neolivis-desktop.webp" width="420" alt="NeoLivis platform — real screenshot">
+
+سایت استودیو: کاتالوگ، سازنده دمو، متخصصان، شغل، چت و لایسنس؛ ۶ زبان. **وضعیت:** سایت توسعه زنده
+
+| قالب / افزونه | نسخه |
+|---|---|
+| Theme neolivis-child | — |
+| Plugin neolivis-core | — |
+| Plugin neolivis-elementor | — |
+| Plugin neolivis-billing | — |
+| Plugin neolivis-chat | — |
+| Plugin neolivis-experts | — |
+| Plugin neolivis-jobs | — |
+| Plugin neolivis-licensing | — |
+| Plugin neolivis-projects | — |
+| Plugin neolivis-sellers | — |
+
+### LikeServic website
+
+<img src="portfolio/images/likeservic-desktop.webp" width="420" alt="LikeServic website — real screenshot">
+
+سایت برند خدمات آی‌تی و دیجیتال در اروپا. **وضعیت:** زنده
+
+| قالب / افزونه | نسخه |
+|---|---|
+| Theme likeservic-theme | 1.4.2 |
 
 ## نمونه‌کارها
 
