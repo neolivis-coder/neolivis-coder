@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" role="img" aria-label="کاووش — جستجوگر فارسی کسب‌وکارهای ایرانی">
+<rect width="1280" height="420" fill="#fdf6e9"/>
+<g transform="translate(0,120) scale(0.889)">
+<circle cx="1120" cy="150" r="86" fill="#fbe9b7" opacity=".55"/><circle cx="1120" cy="150" r="54" fill="#f7d774"/>
+<g fill="#ffffff" opacity=".85"><ellipse cx="240" cy="78" rx="86" ry="20"/><ellipse cx="300" cy="64" rx="56" ry="17"/>
+<ellipse cx="760" cy="52" rx="70" ry="16"/><ellipse cx="1330" cy="96" rx="78" ry="18"/></g>
+<g stroke="#07333c" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7">
+<path d="M420 92 q10-10 20 0 q10-10 20 0"/><path d="M500 118 q8-8 16 0 q8-8 16 0"/></g>
+<path d="M0 360 L0 250 L170 130 L300 230 L430 120 L580 245 L720 165 L880 260 L1040 175 L1200 255 L1330 190 L1440 250 L1440 360Z" fill="#5b87a0"/>
+<g fill="#ffffff"><path d="M170 130 L205 162 L186 158 L172 172 L156 156 L138 160Z"/>
+<path d="M430 120 L466 154 L446 149 L432 164 L416 148 L398 152Z"/>
+<path d="M1040 175 L1070 202 L1052 198 L1040 210 L1028 197 L1012 200Z"/></g>
+<path d="M0 360 L0 300 Q240 225 480 292 Q720 352 960 300 Q1220 245 1440 305 L1440 360Z" fill="#2e7d8c"/>
+<path d="M0 360 L0 335 Q360 285 760 332 Q1120 368 1440 330 L1440 360Z" fill="#14586a"/>
+<circle cx="850" cy="322" r="20" fill="#0d4a3f"/><circle cx="1130" cy="326" r="17" fill="#0d4a3f"/><circle cx="1270" cy="320" r="22" fill="#0d4a3f"/><circle cx="700" cy="330" r="18" fill="#0d4a3f"/><circle cx="760" cy="336" r="14" fill="#0d4a3f"/><circle cx="90" cy="332" r="20" fill="#0d4a3f"/><circle cx="180" cy="338" r="15" fill="#0d4a3f"/><rect x="880" y="292" width="54" height="40" rx="3" fill="#fdf6e9"/><path d="M875 294 L907.0 276 L939 294Z" fill="#c0533a"/><rect x="902.0" y="304" width="10" height="12" rx="2" fill="#0b5563"/><rect x="946" y="302" width="44" height="32" rx="3" fill="#fdf6e9"/><path d="M941 304 L968.0 286 L995 304Z" fill="#c0533a"/><rect x="963.0" y="314" width="10" height="12" rx="2" fill="#0b5563"/><rect x="1002" y="288" width="60" height="46" rx="3" fill="#fdf6e9"/><path d="M997 290 L1032.0 272 L1067 290Z" fill="#c0533a"/><rect x="1027.0" y="300" width="10" height="12" rx="2" fill="#0b5563"/><rect x="1074" y="304" width="42" height="30" rx="3" fill="#fdf6e9"/><path d="M1069 306 L1095.0 288 L1121 306Z" fill="#c0533a"/><rect x="1090.0" y="316" width="10" height="12" rx="2" fill="#0b5563"/><rect x="1150" y="296" width="52" height="38" rx="3" fill="#fdf6e9"/><path d="M1145 298 L1176.0 280 L1207 298Z" fill="#c0533a"/><rect x="1171.0" y="308" width="10" height="12" rx="2" fill="#0b5563"/><rect x="1214" y="306" width="40" height="28" rx="3" fill="#fdf6e9"/><path d="M1209 308 L1234.0 290 L1259 308Z" fill="#c0533a"/><rect x="1229.0" y="318" width="10" height="12" rx="2" fill="#0b5563"/>
+<g><rect x="1096" y="232" width="34" height="104" rx="4" fill="#e3c491"/>
+<path d="M1090 234 Q1113 196 1136 234Z" fill="#17a8bc"/>
+<rect x="1107" y="252" width="12" height="18" rx="6" fill="#0b5563"/>
+<rect x="1107" y="286" width="12" height="18" rx="6" fill="#0b5563"/></g>
+</g>
+<g transform="translate(560,52) scale(2.4)">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f8d26a"/><stop offset=".55" stop-color="#f2c14e"/><stop offset="1" stop-color="#e3a41c"/>
+</linearGradient></defs>
+<path d="M32 2 L40.79 10.79 L53.21 10.79 L53.21 23.21 L62 32 L53.21 40.79 L53.21 53.21 L40.79 53.21 L32 62 L23.21 53.21 L10.79 53.21 L10.79 40.79 L2 32 L10.79 23.21 L10.79 10.79 L23.21 10.79Z" fill="url(#g)"/>
+<circle cx="30" cy="30" r="13.5" fill="#fffdf6"/>
+<circle cx="30" cy="30" r="8.6" fill="none" stroke="#0b5563" stroke-width="3.8"/>
+<path d="M36.4 36.4 L51.5 51.5" stroke="#0b5563" stroke-width="6.4" stroke-linecap="round"/>
+<circle cx="26.4" cy="26.4" r="2.2" fill="#17a8bc"/>
+</g>
+<text x="640" y="252" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="64" font-weight="bold" fill="#07333c">کاووش</text>
+<text x="640" y="300" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="26" fill="#0b5563">جستجوگر فارسیِ کسب‌وکارها و خدمات ایرانی</text>
+<text x="640" y="338" text-anchor="middle" font-family="sans-serif" font-size="17" letter-spacing="4" fill="#2e7d8c">KAAVOOSH</text>
+</svg>

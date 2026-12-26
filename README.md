@@ -1,109 +1,91 @@
-# Bonjour, je suis Morteza Delavar 👋
+<p align="center"><b>English</b> · <a href="README.fr.md">Français</a> · <a href="README.fa.md">فارسی</a></p>
 
-Ingénieur informatique et développeur web dans le canton de Vaud, en Suisse.
-Je conçois et développe des **thèmes, extensions et plateformes WordPress** pour l’immobilier, les cabinets médicaux, les pharmacies, les restaurants, les salles de sport, les salons et les magasins — multilingues, rapides, et modifiables par le client dans Elementor.
+# Morteza Delavar — software engineer & web developer
 
-**NeoLivis** · produits et projets web — [neo.likenic.com](https://neo.likenic.com/)
-**LikeServic** · services informatiques et numériques en Europe — [likeservic.com](https://likeservic.com/)
-**LikeNic** · hébergement, domaines et serveurs — [likenic.com](https://likenic.com/)
+IT engineer and web developer in the canton of Vaud, Switzerland. I design and build **business software, a search engine and web platforms** end to end: product idea, data model, security, multilingual interface, tests, deployment and support.
 
-## Produits
+**NeoLivis** · products and web projects — [neo.likenic.com](https://neo.likenic.com/) · **LikeServic** · IT and digital services in Europe — [likeservic.com](https://likeservic.com/) · **LikeNic** · hosting, domains and servers — [likenic.com](https://likenic.com/)
 
-Le code source reste privé. Chaque produit est installé et configuré par nos soins ; pas de téléchargement public.
+> Source code of commercial products stays private; each installation is set up for the client. The public parts (this profile, the guided tours, the Woman·Life·Freedom site) are open.
 
-| Produit | Ce qu’il fait | Statut |
-|---|---|---|
-| [Neo Estate](https://real.likenic.com/) | Immobilier : location, achat, séjours courts, travaux sur devis ; annonces vérifiées, agences multi-succursales, 4 langues | Démo (nouveau) |
-| [LikeServic Restaurant](https://neo.likenic.com/product/likeservic-restaurant/) | Commande à table par QR, à l’emporter, réservations, bons de cuisine, écran d’attente | En ligne chez Restaurant Karun |
-| [LikeServic Gym Network](https://neo.likenic.com/product/likeservic-gym-network/) | Un site de marque + un site par salle : abonnements, cours, membres | En ligne chez GoldGym |
-| [LikeServic Pharmacy](https://neo.likenic.com/product/likeservic-pharmacy/) | Recherche de médicaments avec stock confirmé, envoi d’ordonnance, livraison | Démo |
-| [LikeServic Medic](https://neo.likenic.com/product/likeservic-medic/) | Rendez-vous en ligne, annuaire des médecins, espace patient, rappels | Démo |
-| [LikeServic Medica](https://neo.likenic.com/product/likeservic-medica/) | Cliniques esthétiques : choix du soin, programmes, demandes de rendez-vous | Démo |
-| [Sense Med](https://neo.likenic.com/product/sense-med/) | Cabinets de chirurgie : spécialités, parcours patient, rendez-vous | Démo |
-| [LikeServic Salon](https://neo.likenic.com/product/likeservic-salon/) | Coiffeurs et barbiers : réservation, file d’attente en direct, liste d’attente, agenda | En développement |
-| [LikeServic Gift](https://gif.likenic.com/) | Boutiques de souvenirs : dix destinations suisses, idée cadeau, coffret sur mesure, articles sourcés, espace pros ; 5 langues dont l’arabe | Démo v2 « Swiss Premium » (préparée pour Euro Mega Mart, Romanel-sur-Morges) |
-| [Neo Mobile](https://mob.likenic.com/) | Boutiques de téléphonie : accessoires par modèle, occasions contrôlées, réparations, reprise ; 5 langues, 4 styles | Démo (premier client : Goldphone, Lausanne) |
-| [NeoLivis Gym](portfolio/gym-saas.fr.md) | Logiciel de gestion pour salles de sport et studios : accueil, fiche membre 360°, cours, paiements, rapports, application membre ; 5 langues dont le persan | En développement (pilote prévu) |
-| [NEO Market](https://shop.likenic.com/) | Épicerie persane en ligne, commandes B2B pour restaurants, fret Iran → Suisse | En cours |
+## At a glance
 
-## Nouveauté (6 décembre 2026)
-
-- **NeoLivis Gym :** nouveau produit, logiciel de gestion pour salles de sport et studios (accueil, fiche membre 360°, cours, paiements, rapports, application membre), deux apparences (tuiles ou ruban), cinq langues ; 21 écrans présentés dans la [visite guidée](portfolio/gym-saas.fr.md).
-
-## Nouveautés (28 et 29 novembre 2026)
-
-- **NeoLivis :** une page par thème et par extension (16 pages en six langues), page des tarifs avec FAQ, résultats mesurés sur les études de cas, filtres du portfolio, vidéos de démo sur les fiches produit, contrôle gratuit de site en 14 points, rapports de suivi des sites clients (mesure toutes les 6 heures, rapport mensuel).
-- **Neo Mobile :** bandeau de confiance, tableau des réparations par modèle avec délai, garantie et devis WhatsApp, certificat de réparation, économie face au neuf, code fidélité, rappels de rendez-vous, demande d’avis ; six nouveaux guides en cinq langues.
-- **LikeServic Gift 2.1 :** packs cadeaux, barre de livraison offerte, suggestions au panier, comptes revendeurs (prix revendeur, commande rapide), paiement sur facture, catalogue imprimable, cadeaux d’entreprise, flux Google Merchant.
-- **Neo Estate :** pages de quartier en quatre langues, dossier locataire, alertes anti-arnaque, reprise de bail, total à l’emménagement, temps de trajet, vérification en 4 points, Séjours+ (réservation instantanée, réductions, dates flexibles), colocation en groupe, place de marché des travaux.
-
-## Thèmes et extensions
-
-Chaque produit se compose d’un thème (l’apparence) et d’une extension (les fonctions). Chacun a sa propre page sur NeoLivis, avec les captures de sa partie.
-
-| Produit | Thème | Extension |
-|---|---|---|
-| LikeServic Restaurant | [Thème LikeServic Restaurant](https://neo.likenic.com/product/theme-likeservic-restaurant/) · v3.0.3 | [Extension LikeServic Restaurant](https://neo.likenic.com/product/extension-likeservic-restaurant/) · v1.3.3 |
-| LikeServic Pharmacy | [Thème LikeServic Pharmacy](https://neo.likenic.com/product/theme-likeservic-pharmacy/) · v1.0.0 | [Extension LikeServic Pharmacy](https://neo.likenic.com/product/extension-likeservic-pharmacy/) · v1.5.0 |
-| LikeServic Medic | [Thème LikeServic Medic](https://neo.likenic.com/product/theme-likeservic-medic/) · v1.4.0 | [Extension LikeServic Medic](https://neo.likenic.com/product/extension-likeservic-medic/) · v1.4.0 |
-| LikeServic Medica | [Thème LikeServic Clinique](https://neo.likenic.com/product/theme-likeservic-clinique/) · v1.7.1 | [Extension LikeServic Medica](https://neo.likenic.com/product/extension-likeservic-medica/) · v1.7.1 |
-| Sense Med | [Thème Sense Med](https://neo.likenic.com/product/theme-sense-med/) · v1.0.0 | [Extension Sense Core](https://neo.likenic.com/product/extension-sense-core/) · v1.0.4 |
-| LikeServic Gift | [Thème LikeServic Gift](https://neo.likenic.com/product/theme-likeservic-gift/) · v2.0.3 | [Extension LikeServic Gift](https://neo.likenic.com/product/extension-likeservic-gift/) · v2.1.0 |
-| Neo Mobile | [Thème Neo Mobile](https://neo.likenic.com/product/theme-neo-mobile/) · v1.0.0 | [Extension Neo Mobile Core](https://neo.likenic.com/product/extension-neo-mobile-core/) · v1.0.0 |
-| Neo Estate | [Thème Neo Estate](https://neo.likenic.com/product/theme-neo-estate/) · v0.2.6 | [Modules Neo Estate](https://neo.likenic.com/product/extensions-neo-estate/) · v0.5.0 |
-
-## Visites guidées
-
-Chaque fonctionnalité, une capture à la fois — en français, anglais et persan :
-
-| Produit | Visite |
+| | |
 |---|---|
-| Neo Estate (immobilier) | [FR](portfolio/real-estate.fr.md) · [EN](portfolio/real-estate.md) · [FA](portfolio/real-estate.fa.md) |
-| LikeServic Restaurant (Restaurant Karun) | [FR](portfolio/restaurant.fr.md) · [EN](portfolio/restaurant.md) · [FA](portfolio/restaurant.fa.md) |
-| LikeServic Gym Network (GoldGym) | [FR](portfolio/gym-network.fr.md) · [EN](portfolio/gym-network.md) · [FA](portfolio/gym-network.fa.md) |
-| LikeServic Pharmacy | [FR](portfolio/pharmacy.fr.md) · [EN](portfolio/pharmacy.md) · [FA](portfolio/pharmacy.fa.md) |
-| LikeServic Medic | [FR](portfolio/medical-practice.fr.md) · [EN](portfolio/medical-practice.md) · [FA](portfolio/medical-practice.fa.md) |
-| LikeServic Medica | [FR](portfolio/aesthetic-clinic.fr.md) · [EN](portfolio/aesthetic-clinic.md) · [FA](portfolio/aesthetic-clinic.fa.md) |
-| Sense Med | [FR](portfolio/surgery-practice.fr.md) · [EN](portfolio/surgery-practice.md) · [FA](portfolio/surgery-practice.fa.md) |
-| LikeServic Salon | [FR](portfolio/barbershop.fr.md) · [EN](portfolio/barbershop.md) · [FA](portfolio/barbershop.fa.md) |
-| LikeServic Gift (souvenirs suisses) | [FR](portfolio/gift-shop.fr.md) · [EN](portfolio/gift-shop.md) · [FA](portfolio/gift-shop.fa.md) |
-| Neo Mobile (téléphonie) | [FR](portfolio/mobile-store.fr.md) · [EN](portfolio/mobile-store.md) · [FA](portfolio/mobile-store.fa.md) |
-| NeoLivis Gym (gestion de salles) | [FR](portfolio/gym-saas.fr.md) · [EN](portfolio/gym-saas.md) · [FA](portfolio/gym-saas.fa.md) |
+| **Products** | 8 active projects: club management SaaS, Persian search engine, real-estate platform, retail and health websites, a human-rights archive |
+| **Languages delivered** | French, German, English, Italian, Persian (right-to-left), Arabic, Turkish — each written for its readers |
+| **Stack** | PHP 8 / Laravel 12 / Filament 4 · Python 3.12 / FastAPI · PostgreSQL 16 (row-level security) · WordPress / WooCommerce / Elementor · Playwright · Docker |
+| **Way of working** | Every change has an automated test or a browser check; security review before each release; Swiss nLPD and EU GDPR in mind |
+| **History** | Every project's versions and merges, from the first commit to today: [history/](history/README.md) |
 
-## Réalisations
+## Flagship projects
 
-<a href="https://real.likenic.com/"><img src="images/estate-desktop.webp" width="260" alt="Neo Estate (démo)"></a>
-<a href="https://restaurant-karun.ch/"><img src="images/karun-desktop.webp" width="260" alt="Restaurant Karun"></a>
-<a href="https://goldgym.ch/"><img src="images/goldgym-desktop.webp" width="260" alt="GoldGym"></a>
-<a href="https://pharm.likenic.com/"><img src="images/pharm-desktop.webp" width="260" alt="Pharmacie des Tilleuls (démo)"></a>
-<a href="https://clinic.likenic.com/"><img src="images/clinic-desktop.webp" width="260" alt="Clinique Horizon (démo)"></a>
-<a href="https://beuti.likenic.com/"><img src="images/beauty-desktop.webp" width="260" alt="Clinique Aurore (démo)"></a>
-<a href="https://med.likenic.com/"><img src="images/med-desktop.webp" width="260" alt="Chirurgie Lumen (démo)"></a>
-<a href="https://mob.likenic.com/"><img src="images/mob-desktop.webp" width="260" alt="Neo Mobile (démo)"></a>
-<a href="https://gif.likenic.com/"><img src="images/gift-desktop.webp" width="260" alt="LikeServic Gift – Euro Mega Mart (démo)"></a>
-<a href="portfolio/gym-saas.fr.md"><img src="images/neogym-desktop.webp" width="260" alt="NeoLivis Gym (démo)"></a>
-<a href="https://shop.likenic.com/"><img src="images/store-desktop.webp" width="260" alt="NEO Market (démo)"></a>
-<a href="https://neo.likenic.com/"><img src="images/neolivis-desktop.webp" width="260" alt="NeoLivis"></a>
-<a href="https://likeservic.com/"><img src="images/likeservic-desktop.webp" width="260" alt="LikeServic"></a>
-<a href="https://likenic.com/"><img src="images/likenic-desktop.webp" width="260" alt="LikeNic"></a>
+### NeoLivis Gym — club management software (SaaS)
+<a href="portfolio/gym-saas.md"><img src="images/neogym-desktop.webp" width="420" alt="NeoLivis Gym"></a>
 
-Restaurant Karun et GoldGym sont des sites clients en ligne. LikeServic Gift reprend le vrai catalogue d’Euro Mega Mart sur un site de démonstration. LikeServic (services informatiques), LikeNic (hébergement, en préparation) et NeoLivis sont nos propres sites. Les autres sont des démos aux noms, adresses et personnes fictifs.
+Software for gyms and studios: front desk with QR check-in, member 360° file, memberships and freezes, class planning, invoices with Swiss QR-bill, accounting periods, reports, staff and rota, smart lockers, a member app (PWA), **and since December 2026 two CRMs**: a club CRM (lead board, follow-up tasks, funnel report) and the NeoLivis sales CRM.
+- Laravel 12, Filament 4, PostgreSQL with **row-level security**: every club's data is separated in the database itself.
+- 9 roles and about 90 permissions checked on the server, branch scope, two-factor sign-in for sensitive roles.
+- 5 languages (FR, DE, IT, EN, FA). **784 automated tests**, browser checks with accessibility audits.
+- Status: **v0.15 + CRM**, pilot with a Swiss club in preparation. [Guided tour](portfolio/gym-saas.md) · [version history](history/README.md#neolivis-gym)
 
-## Ma façon de travailler
-- WordPress + Elementor, une extension sur mesure par produit, thèmes enfants, Polylang pour les langues
-- Jusqu’à six langues par site (FR, DE, EN, IT, FA, AR …), compatibles droite-à-gauche
-- PWA, données structurées pour Google, protection des données suisse (nLPD) et européenne (RGPD) prise en compte
-- Hébergement sur serveurs européens (Allemagne) via LikeNic
-- Travail à distance possible ; contact : [likeservic.com](https://likeservic.com/)
+### Kaavoosh — Persian search engine
+<img src="images/kaavoosh-banner.svg" width="420" alt="Kaavoosh — Persian search engine">
 
----
+A search engine for Iranian businesses, services and content, built to run on a server inside Iran and keep working when international connectivity is cut: **own crawler, own Tantivy (BM25) index and ranking**, a dedicated Persian language module, business listings managed by their owners, webmaster tools, SMS sign-in and an admin panel.
+- Python 3.12, FastAPI + Jinja2 (server-rendered, RTL, PWA), PostgreSQL 16, Docker.
+- Hardened crawler (SSRF and XML-bomb protection, per-domain limits). Interface in 13 languages.
+- Status: **v0.4** live at kaavoosh.ir, index still growing. [Version history](history/README.md#kaavoosh)
 
-**In English** — IT engineer and web developer in the canton of Vaud, Switzerland. I build WordPress themes, plugins and platforms for real estate, medical practices, pharmacies, restaurants, gyms, salons and shops. Products are on [NeoLivis](https://neo.likenic.com/en/); each feature is shown in the [portfolio](portfolio/real-estate.md). The code stays private; every installation is tailored.
+### Woman · Life · Freedom — news, memorial and human-rights archive
+<a href="https://freedomwoman.neocities.org/en/index.html"><img src="images/freedomwoman-banner.svg" width="420" alt="Woman, Life, Freedom"></a>
 
-**Auf Deutsch** — Informatik-Ingenieur und Webentwickler im Kanton Waadt. Ich entwickle WordPress-Themes, -Plugins und -Plattformen für Arztpraxen, Apotheken, Restaurants und Fitnessstudios. Die Produkte finden Sie auf [NeoLivis](https://neo.likenic.com/de/); der Code bleibt privat, jede Installation wird individuell eingerichtet.
+A non-commercial, multilingual site (Persian, Arabic, English, French, German) that remembers the people killed since September 2022 and documents human-rights cases in Iran — verified, respectful of families. Designed, written and compiled with **Robabeh Kamali Ardakani**. Public repository: [freedomwoman-site](https://github.com/neolivis-coder/freedomwoman-site) · [Visit the site](https://freedomwoman.neocities.org/en/index.html)
 
-<div dir="rtl">
+### Neo Estate — real-estate platform
+<a href="https://real.likenic.com/"><img src="images/estate-desktop.webp" width="420" alt="Neo Estate"></a>
 
-**به فارسی** — مهندس فناوری اطلاعات و توسعه‌دهندهٔ وب در کانتون وو سوئیس. برای مطب‌ها، داروخانه‌ها، رستوران‌ها، باشگاه‌های ورزشی و فروشگاه‌های موبایل قالب، افزونه و پلتفرم وردپرسی می‌سازم: چندزبانه، سریع و قابل ویرایش در المنتور. محصولات در [NeoLivis](https://neo.likenic.com/fa/) معرفی شده‌اند و همهٔ امکانات هر محصول با تصویر در [بخش نمونه‌کارها](portfolio/restaurant.fa.md) آمده است؛ کد خصوصی است و هر نصب برای همان مشتری انجام می‌شود.
+Rentals, sales, short stays and building works on quote; verified listings, multi-branch agencies, a sign-up path per account type, 4 languages, two pilot markets (Lausanne CHF, Montréal CAD). [Guided tour](portfolio/real-estate.md) · [Demo](https://real.likenic.com/)
 
-</div>
+## Websites and WordPress products
+
+Each product is a theme (the look) plus a plugin (the features), editable in Elementor, multilingual and installable as an app.
+
+| Product | What it does | Status |
+|---|---|---|
+| [LikeServic Restaurant](portfolio/restaurant.md) | QR table ordering, takeaway, bookings, kitchen tickets, waiting screen | Live at [Restaurant Karun](https://restaurant-karun.ch/) |
+| [LikeServic Gym Network](portfolio/gym-network.md) | A brand site plus one site per gym: memberships, classes, members | Live at [GoldGym](https://goldgym.ch/) |
+| [Goldphone / Neo Mobile](portfolio/mobile-store.md) | Phone shop: accessories by model, checked second-hand phones, repairs, trade-in; 5 languages | Demo ([mob.likenic.com](https://mob.likenic.com/)), first client Goldphone, Lausanne |
+| [LikeServic Gift](portfolio/gift-shop.md) | Swiss souvenir shop: gift ideas, custom boxes, trade accounts, printable catalogue; 5 languages incl. Arabic | Demo v2.1 |
+| [LikeServic Pharmacy](portfolio/pharmacy.md) | Medicine search with confirmed stock, prescription upload, delivery | Demo |
+| [LikeServic Medic](portfolio/medical-practice.md) | Online booking, doctor directory, patient area, reminders | Demo |
+| [LikeServic Medica](portfolio/aesthetic-clinic.md) | Aesthetic clinics: treatments, programmes, appointment requests | Demo |
+| [Sense Med](portfolio/surgery-practice.md) | Surgery practices: specialties, patient journey, appointments | Demo |
+| [LikeServic Salon](portfolio/barbershop.md) | Hair and barber shops: booking, live queue, waiting list | In development |
+| [NEO Market](https://shop.likenic.com/) | Persian grocery online, B2B orders for restaurants, freight Iran → Switzerland | In progress |
+| [NeoLivis](https://neo.likenic.com/) | Our studio site: 6 languages, live demo builder, catalogue, expert directory, job board, own chat | Live (development site) |
+
+## Gallery
+
+<a href="https://real.likenic.com/"><img src="images/estate-desktop.webp" width="250" alt="Neo Estate (demo)"></a>
+<a href="https://restaurant-karun.ch/"><img src="images/karun-desktop.webp" width="250" alt="Restaurant Karun"></a>
+<a href="https://goldgym.ch/"><img src="images/goldgym-desktop.webp" width="250" alt="GoldGym"></a>
+<a href="https://mob.likenic.com/"><img src="images/mob-desktop.webp" width="250" alt="Neo Mobile (demo)"></a>
+<a href="https://gif.likenic.com/"><img src="images/gift-desktop.webp" width="250" alt="LikeServic Gift (demo)"></a>
+<a href="https://pharm.likenic.com/"><img src="images/pharm-desktop.webp" width="250" alt="Pharmacy (demo)"></a>
+<a href="https://clinic.likenic.com/"><img src="images/clinic-desktop.webp" width="250" alt="Medical practice (demo)"></a>
+<a href="https://beuti.likenic.com/"><img src="images/beauty-desktop.webp" width="250" alt="Aesthetic clinic (demo)"></a>
+<a href="https://med.likenic.com/"><img src="images/med-desktop.webp" width="250" alt="Surgery practice (demo)"></a>
+<a href="https://shop.likenic.com/"><img src="images/store-desktop.webp" width="250" alt="NEO Market (demo)"></a>
+<a href="https://neo.likenic.com/"><img src="images/neolivis-desktop.webp" width="250" alt="NeoLivis"></a>
+<a href="https://likeservic.com/"><img src="images/likeservic-desktop.webp" width="250" alt="LikeServic"></a>
+
+Restaurant Karun and GoldGym are live client sites. The other sites are demos with fictitious names, addresses and people.
+
+## How I work
+
+- **Security by design:** server-side permissions, database-level separation between clients, two-factor sign-in for administrators, security review before every release, no secrets in code.
+- **Tested:** an automated test for every fix, browser checks on desktop and phone, accessibility audits (WCAG A/AA).
+- **Multilingual for real:** right-to-left (Persian, Arabic) everywhere; each language written for its readers.
+- **Privacy:** Swiss nLPD and EU GDPR in mind — data minimisation, retention periods, consent recorded per channel.
+- **Hosting:** European servers via LikeNic. Remote work possible. Contact: [likeservic.com](https://likeservic.com/)
