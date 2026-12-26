@@ -38,12 +38,13 @@ Software for gyms and studios: front desk with QR check-in, member 360° file, m
 - Status: **v0.15 + CRM**, pilot with a Swiss club in preparation. [Guided tour](portfolio/gym-saas.md) · [version history](history/README.md#neolivis-gym)
 
 ### Kaavoosh — Persian search engine
-<img src="images/kaavoosh-banner.svg" width="420" alt="Kaavoosh — Persian search engine">
+<img src="images/kaavoosh-home.svg" width="640" alt="Kaavoosh — Iranian theme home (real screenshot)">
+<img src="images/kaavoosh-home-mobile.svg" width="300" alt="Kaavoosh — Iranian theme mobile (real screenshot)">
 
 A search engine for Iranian businesses, services and content, built to run on a server inside Iran and keep working when international connectivity is cut: **own crawler, own Tantivy (BM25) index and ranking**, a dedicated Persian language module, business listings managed by their owners, webmaster tools, SMS sign-in and an admin panel.
 - Python 3.12, FastAPI + Jinja2 (server-rendered, RTL, PWA), PostgreSQL 16, Docker.
 - Hardened crawler (SSRF and XML-bomb protection, per-domain limits). Interface in 13 languages.
-- Status: **v0.6.0** live at kaavoosh.ir (merged and deployed 26 Dec 2026): responsive layouts, e-mail/phone registration, category archive, image/video search, admin panel with business approval, tickets and CRM; crawler active and index growing from zero, no fake businesses or statistics. Beautification, truly responsive search box and AA contrast included. [Version history](history/README.md#kaavoosh)
+- Status: **v0.7.0** live at kaavoosh.ir (merged and deployed 26 Dec 2026): responsive layouts, e-mail/phone registration, category archive, image/video search, admin panel with business approval, tickets and CRM; crawler active and index growing from zero, no fake businesses or statistics. Beautification, truly responsive search box and AA contrast included. [Version history](history/README.md#kaavoosh)
 
 ### Woman · Life · Freedom — news, memorial and human-rights archive
 <a href="https://freedomwoman.neocities.org/en/index.html"><img src="images/freedomwoman-banner.svg" width="420" alt="Woman, Life, Freedom"></a>
