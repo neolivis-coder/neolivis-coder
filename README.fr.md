@@ -44,15 +44,15 @@ Logiciel pour salles de sport et studios : accueil avec entrée par QR, fiche me
 Un moteur de recherche pour les entreprises, services et contenus iraniens, conçu pour tourner sur un serveur en Iran et continuer à fonctionner si l’internet international est coupé : **robot d’exploration, index Tantivy (BM25) et classement propres**, module de langue persane dédié, fiches d’entreprises gérées par leurs propriétaires, outils pour webmasters, connexion par SMS et panneau d’administration.
 - Python 3.12, FastAPI + Jinja2 (rendu serveur, RTL, PWA), PostgreSQL 16, Docker.
 - Robot d’exploration renforcé (protection SSRF et « XML bomb », limites par domaine). Interface en 13 langues.
-- Statut : **v0.7.1 EN LIGNE sur kaavoosh.ir** (déployée le 26 déc. 2026) : thème iranien approuvé par Morteza avec photos réelles de l’Iran et correction du cache photo v0.7.1 — les 9 photos de l’Iran vérifiées dans la page. Responsive, inscription d’entreprise sans compte, inscription e-mail/téléphone, archive des catégories, recherche images/vidéos/actualités, panneau admin avec validation des entreprises, tickets et CRM ; robot en auto-amorçage et index en croissance (26 déc. 2026, 19 h 03 CET : 1 325 pages, 4 718 images, 55 vidéos, 11 actualités, 0 entreprise), aucune entreprise ni statistique fictive. Fournisseurs e-mail/SMS/messageries pas encore connectés, affiché honnêtement. [Historique](history/README.fr.md#kaavoosh) La v0.8.0 (responsive, hero, lightbox galerie) est fusionnée (PR #12) mais pas encore déployée ; la version en ligne reste v0.7.1.
+- Statut : **v0.8.0 EN LIGNE sur kaavoosh.ir** (déployée le 26 déc. 2026) : thème iranien approuvé par Morteza avec photos réelles de l’Iran, hero responsive (recherche d’abord sur mobile/tablette) et galerie en plein écran — les 9 photos de l’Iran vérifiées dans la page. Responsive, inscription d’entreprise sans compte, inscription e-mail/téléphone, archive des catégories, recherche images/vidéos/actualités, panneau admin avec validation des entreprises, tickets et CRM ; robot en auto-amorçage et index en croissance (26 déc. 2026, 19 h 03 CET : 1 325 pages, 4 718 images, 55 vidéos, 11 actualités, 0 entreprise), aucune entreprise ni statistique fictive. Fournisseurs e-mail/SMS/messageries pas encore connectés, affiché honnêtement. [Historique](history/README.fr.md#kaavoosh) La v0.9.0 recherche intelligente (compréhension de l’intention et classement, PR #14) est fusionnée ; le déploiement est la prochaine étape, la version en ligne reste v0.8.0.
 
 ![Kaavoosh mobile v0.8.0](images/kaavoosh-home-390-v080.svg)
 
-*Accueil mobile Kaavoosh, capture v0.8.0 avant déploiement.*
+*Accueil mobile Kaavoosh, v0.8.0 en ligne.*
 
 ![Kaavoosh tablette v0.8.0](images/kaavoosh-home-768-v080.svg)
 
-*Accueil tablette Kaavoosh, capture v0.8.0 avant déploiement.*
+*Accueil tablette Kaavoosh, v0.8.0 en ligne.*
 
 ### Femme · Vie · Liberté — actualité, mémorial et archive des droits humains
 <a href="https://freedomwoman.neocities.org/fr/index.html"><img src="images/freedomwoman-banner.svg" width="420" alt="Femme, Vie, Liberté"></a>

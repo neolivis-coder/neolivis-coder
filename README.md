@@ -44,15 +44,15 @@ Software for gyms and studios: front desk with QR check-in, member 360° file, m
 A search engine for Iranian businesses, services and content, built to run on a server inside Iran and keep working when international connectivity is cut: **own crawler, own Tantivy (BM25) index and ranking**, a dedicated Persian language module, business listings managed by their owners, webmaster tools, SMS sign-in and an admin panel.
 - Python 3.12, FastAPI + Jinja2 (server-rendered, RTL, PWA), PostgreSQL 16, Docker.
 - Hardened crawler (SSRF and XML-bomb protection, per-domain limits). Interface in 13 languages.
-- Status: **v0.7.1 LIVE at kaavoosh.ir** (deployed 26 Dec 2026): Morteza's approved Iranian theme with real Iran photos and the v0.7.1 photo/cache fix — all 9 Iran photos verified loading in-page. Responsive layouts, business registration without login, e-mail/phone registration, category archive, image/video/news search, admin panel with business approval, tickets and CRM; crawler self-seeding and index growing (26 Dec 2026, 19:03 CET: 1,325 pages, 4,718 images, 55 videos, 11 news items, 0 businesses), no fake businesses or statistics. E-mail/SMS/messenger providers not yet connected, shown honestly. [Version history](history/README.md#kaavoosh) v0.8.0 (responsive hero, gallery lightbox) is merged (PR #12) but not yet deployed; live remains v0.7.1.
+- Status: **v0.8.0 LIVE at kaavoosh.ir** (deployed 26 Dec 2026): Morteza's approved Iranian theme with real Iran photos, responsive hero (search first on mobile/tablet) and gallery lightbox — all 9 Iran photos verified loading in-page. Responsive layouts, business registration without login, e-mail/phone registration, category archive, image/video/news search, admin panel with business approval, tickets and CRM; crawler self-seeding and index growing (26 Dec 2026, 19:03 CET: 1,325 pages, 4,718 images, 55 videos, 11 news items, 0 businesses), no fake businesses or statistics. E-mail/SMS/messenger providers not yet connected, shown honestly. [Version history](history/README.md#kaavoosh) v0.9.0 smart search (query-intent understanding and ranking, PR #14) is merged; deployment is the next step, live remains v0.8.0.
 
 ![Kaavoosh mobile v0.8.0](images/kaavoosh-home-390-v080.svg)
 
-*Kaavoosh mobile home, v0.8.0 screenshot before deployment.*
+*Kaavoosh mobile home, v0.8.0 live.*
 
 ![Kaavoosh tablet v0.8.0](images/kaavoosh-home-768-v080.svg)
 
-*Kaavoosh tablet home, v0.8.0 screenshot before deployment.*
+*Kaavoosh tablet home, v0.8.0 live.*
 
 ### Woman · Life · Freedom — news, memorial and human-rights archive
 <a href="https://freedomwoman.neocities.org/en/index.html"><img src="images/freedomwoman-banner.svg" width="420" alt="Woman, Life, Freedom"></a>
