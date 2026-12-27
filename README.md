@@ -44,11 +44,11 @@ Software for gyms and studios: front desk with QR check-in, member 360° file, m
 A search engine for Iranian businesses, services and content, built to run on a server inside Iran and keep working when international connectivity is cut: **own crawler, own Tantivy (BM25) index and ranking**, a dedicated Persian language module, business listings managed by their owners, webmaster tools, SMS sign-in and an admin panel.
 - Python 3.12, FastAPI + Jinja2 (server-rendered, RTL, PWA), PostgreSQL 16, Docker.
 - Hardened crawler (SSRF and XML-bomb protection, per-domain limits). Interface in 13 languages.
-- Status: **v0.9.2 LIVE at kaavoosh.ir** (deployed 27 Dec 2026; v0.9.3 live-ranking fix merged, deployment next): Morteza's approved Iranian theme with real Iran photos, responsive hero (search first on mobile/tablet) and gallery lightbox — all 9 Iran photos verified loading in-page. Responsive layouts, business registration without login, e-mail/phone registration, category archive, image/video/news search, admin panel with business approval, tickets and CRM; crawler self-seeding and index growing (26 Dec 2026, 19:03 CET: 1,325 pages, 4,718 images, 55 videos, 11 news items, 0 businesses), no fake businesses or statistics. E-mail/SMS/messenger providers not yet connected, shown honestly. [Version history](history/README.md#kaavoosh) v0.9.0 smart search (query-intent understanding and ranking, PR #14) is merged; deployment is the next step, live remains v0.8.0.
+- Status: **v0.9.6 LIVE at kaavoosh.ir** (deployed 27 Dec 2026): Iranian lapis/turquoise/gold theme, responsive low-literacy-friendly interface in 13 languages, business registration without login pending moderation, image/video/news search, admin panel with business approval, tickets and CRM. Intent-aware ranking hard-excludes wrong categories (e.g. electricians for computer repair), counts/pagination are consistent, and the crawler now claims service/restaurant category pages first with queue visibility. Live check 27 Dec 2026: 3,473 indexed pages, 9,845 images, 146 videos, 38 news items, 0 businesses — no fake businesses or statistics; some service/restaurant queries are still honestly empty while the index grows. E-mail/SMS/messenger providers are not yet connected and are shown honestly. [Version history](history/README.md#kaavoosh)
 
 ![Kaavoosh mobile v0.8.0](images/kaavoosh-home-390-v080.svg)
 
-*Kaavoosh mobile home, v0.8.0 live.*
+*Kaavoosh mobile home (screenshot from v0.8.0; v0.9.6 live).*
 
 ![Kaavoosh tablet v0.8.0](images/kaavoosh-home-768-v080.svg)
 
