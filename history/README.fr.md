@@ -13,7 +13,7 @@ Les chiffres viennent de l’historique Git de chaque dépôt (état au 26 déce
 | [Produits NeoLivis](#produits-neolivis) | privé | 9 nov. 2026 | 14 | 1 | 16 thèmes et extensions |
 | [Goldphone / Neo Mobile](#goldphone--neo-mobile) | privé | 23 nov. 2026 | 33 | — | 1.0 |
 | [Neo Estate](#neo-estate) | privé | 27 nov. 2026 | 27 | — | installateur 0.5 |
-| [LikeServic Market](../portfolio/likeservic-market.fr.md) | privé | 1 janv. 2027 | 8 | — | 1.4.0 |
+| [LikeServic Market](../portfolio/likeservic-market.fr.md) | privé | 1 janv. 2027 | 11 | — | 1.5.0 |
 | [Ce profil](#ce-profil) | public | 8 nov. 2026 | 77 | — | — |
 
 ## NeoLivis Gym
@@ -118,7 +118,8 @@ Plateforme immobilière sur WordPress (Lausanne CHF, Montréal CAD ; 4 langues).
 
 | Date | Version | Nouveautés | Problèmes corrigés |
 |---|---|---|---|
-| 1 janv. 2027 | **1.4.0** | Odoo suit toute la vente : commande confirmée et stock réservé, stock diminué à la remise, facture créée ; le stock libre revient sur le site toutes les cinq minutes. Nouveau style inspiré des niches persanes, 141 produits détourés. Deuxième boutique fournie : Neo Bazar, avec son logo et ses emballages. | Deux adresses e-mail presque identiques pouvaient désigner le même client. Les produits non suivis par Odoo passaient en rupture. Le stock affiché ignorait les pièces réservées. Un écart de TVA pouvait entrer en comptabilité ; la commande reste désormais en devis. |
+| 1 janv. 2027 | **1.5.0** | Deux styles culturels, Iran et Afghanistan, à changer d’un clic. NeoLivis Bazar : une rue d’étals, de jour ou aux lanternes, des emballages à tourner, un coffret à composer. | Le style 1.4.0 disait trop peu de la culture de la boutique. Certains fonds n’apparaissaient qu’au défilement. |
+| 1 janv. 2027 | **1.4.0** | Odoo suit toute la vente : commande confirmée et stock réservé, stock diminué à la remise, facture créée ; le stock libre revient sur le site toutes les cinq minutes. Nouveau style inspiré des niches persanes, 141 produits détourés. Deuxième boutique fournie : NeoLivis Bazar, avec son logo et ses emballages. | Deux adresses e-mail presque identiques pouvaient désigner le même client. Les produits non suivis par Odoo passaient en rupture. Le stock affiché ignorait les pièces réservées. Un écart de TVA pouvait entrer en comptabilité ; la commande reste désormais en devis. |
 | 1 janv. 2027 | **1.3.0** | Chaque produit a sa forme (séché, frit, cuisiné…), son emballage et sa description en cinq langues ; filtre par forme ; bloc « À ne pas confondre ». | Des produits proches partageaient un panier et prêtaient à confusion ; noms en double. |
 | 1 janv. 2027 | **1.2.0** | Vraies photos de produits partout, cadrées une à une. | Les plats dessinés ne montraient pas le produit vendu ; photos portant la marque d’un autre commerce. |
 | 1 janv. 2027 | **1.1.0** | Tables de fête, « commander à nouveau », images de partage, générateur de publications et de flyer. | Pages lourdes ; cookies de suivi posés par défaut par le logiciel de boutique. |

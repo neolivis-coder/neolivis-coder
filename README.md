@@ -73,7 +73,7 @@ Each product is a theme (the look) plus a plugin (the features), editable in Ele
 | [LikeServic Restaurant](portfolio/restaurant.md) | QR table ordering, takeaway, bookings, kitchen tickets, waiting screen | Live at [Restaurant Karun](https://restaurant-karun.ch/) |
 | [LikeServic Gym Network](portfolio/gym-network.md) | A brand site plus one site per gym: memberships, classes, members | Live at [GoldGym](https://goldgym.ch/) |
 | [Goldphone / Neo Mobile](portfolio/mobile-store.md) | Phone shop: accessories by model, checked second-hand phones, repairs, trade-in; 5 languages | Demo ([mob.likenic.com](https://mob.likenic.com/)), first client Goldphone, Lausanne |
-| [LikeServic Market](portfolio/likeservic-market.md) | Grocery and speciality shop: 5 languages, Odoo stock and invoices, regular orders; with our own demo shop, Neo Bazar | Demo v1.4.0 |
+| [LikeServic Market](portfolio/likeservic-market.md) | Grocery and speciality shop: 5 languages, Odoo stock and invoices, regular orders; with our own demo shop, NeoLivis Bazar | Demo v1.5.0 |
 | [LikeServic Gift](portfolio/gift-shop.md) | Swiss souvenir shop: gift ideas, custom boxes, trade accounts, printable catalogue; 5 languages incl. Arabic | Demo v2.1 |
 | [LikeServic Pharmacy](portfolio/pharmacy.md) | Medicine search with confirmed stock, prescription upload, delivery | Demo |
 | [LikeServic Medic](portfolio/medical-practice.md) | Online booking, doctor directory, patient area, reminders | Demo |
@@ -123,14 +123,14 @@ Phone shops: accessories by model, checked used phones, repairs, trade-in; 5 lan
 
 ### LikeServic Market
 
-<img src="portfolio/images/market-desktop.webp" width="420" alt="LikeServic Market — Neo Bazar">
+<img src="portfolio/images/market-desktop.webp" width="420" alt="LikeServic Market — NeoLivis Bazar">
 
-Food and speciality shops: one product, two finished shops, Odoo stock and invoices; 5 languages. **Status:** Demo v1.4.0
+Food and speciality shops: one product, two finished shops, Odoo stock and invoices; 5 languages. **Status:** Demo v1.5.0
 
 | Theme / plugin | Version |
 |---|---|
-| Theme likeservic-market + neobazar | 1.4.0 |
-| Plugin likeservic-market | 1.4.0 |
+| Theme likeservic-market + neolivis-bazar | 1.5.0 |
+| Plugin likeservic-market | 1.5.0 |
 | Plugin likeservic-orders | 1.0.0 |
 
 ### LikeServic Gift
