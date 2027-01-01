@@ -73,7 +73,7 @@ Chaque produit se compose d’un thème (l’apparence) et d’une extension (le
 | [LikeServic Restaurant](portfolio/restaurant.fr.md) | Commande à table par QR, à l’emporter, réservations, bons de cuisine, écran d’attente | En ligne chez [Restaurant Karun](https://restaurant-karun.ch/) |
 | [LikeServic Gym Network](portfolio/gym-network.fr.md) | Un site de marque + un site par salle : abonnements, cours, membres | En ligne chez [GoldGym](https://goldgym.ch/) |
 | [Goldphone / Neo Mobile](portfolio/mobile-store.fr.md) | Téléphonie : accessoires par modèle, occasions contrôlées, réparations, reprise ; 5 langues | Démo ([mob.likenic.com](https://mob.likenic.com/)), premier client Goldphone, Lausanne |
-| [LikeServic Market](portfolio/likeservic-market.fr.md) | Épicerie et commerce spécialisé : 5 langues, stock et factures Odoo, commandes régulières ; deux boutiques finies, Ariana et Neo Bazar | Démo v1.4.0 |
+| [LikeServic Market](portfolio/likeservic-market.fr.md) | Épicerie et commerce spécialisé : 5 langues, stock et factures Odoo, commandes régulières ; avec notre boutique de démo, Neo Bazar | Démo v1.4.0 |
 | [LikeServic Gift](portfolio/gift-shop.fr.md) | Souvenirs suisses : idées cadeaux, coffrets sur mesure, comptes revendeurs, catalogue imprimable ; 5 langues dont l’arabe | Démo v2.1 |
 | [LikeServic Pharmacy](portfolio/pharmacy.fr.md) | Recherche de médicaments avec stock confirmé, envoi d’ordonnance, livraison | Démo |
 | [LikeServic Medic](portfolio/medical-practice.fr.md) | Rendez-vous en ligne, annuaire des médecins, espace patient, rappels | Démo |
@@ -123,13 +123,13 @@ Magasins de téléphonie : accessoires par modèle, occasions vérifiées, répa
 
 ### LikeServic Market
 
-<img src="portfolio/images/market-desktop.webp" width="420" alt="LikeServic Market — Neo Bazar"> <img src="portfolio/images/market-ariana-home.webp" width="420" alt="LikeServic Market — Ariana">
+<img src="portfolio/images/market-desktop.webp" width="420" alt="LikeServic Market — Neo Bazar">
 
 Épiceries et commerces spécialisés : un produit, deux boutiques finies, stock et factures Odoo ; 5 langues. **État :** Démo v1.4.0
 
 | Thème / extension | Version |
 |---|---|
-| Theme likeservic-market + ariana / neobazar | 1.4.0 |
+| Theme likeservic-market + neobazar | 1.4.0 |
 | Plugin likeservic-market | 1.4.0 |
 | Plugin likeservic-orders | 1.0.0 |
 

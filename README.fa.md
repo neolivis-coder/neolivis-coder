@@ -75,7 +75,7 @@
 | [LikeServic Restaurant](portfolio/restaurant.fa.md) | سفارش سر میز با QR، بیرون‌بر، رزرو، فیش آشپزخانه، صفحهٔ انتظار | فعال در [رستوران کارون](https://restaurant-karun.ch/) |
 | [LikeServic Gym Network](portfolio/gym-network.fa.md) | یک سایت برند و یک سایت برای هر باشگاه: اشتراک، کلاس، اعضا | فعال در [GoldGym](https://goldgym.ch/) |
 | [Goldphone / Neo Mobile](portfolio/mobile-store.fa.md) | فروشگاه موبایل: لوازم جانبی بر اساس مدل، گوشی کارکردهٔ بررسی‌شده، تعمیر، خرید گوشی از مشتری؛ ۵ زبان | نمایشی ([mob.likenic.com](https://mob.likenic.com/))، اولین مشتری Goldphone لوزان |
-| [LikeServic Market](portfolio/likeservic-market.fa.md) | فروشگاه مواد غذایی: ۵ زبان، موجودی و فاکتور Odoo، سفارش دوره‌ای؛ دو فروشگاه آماده، آریانا و Neo Bazar | نمایشی نسخهٔ ۱٫۴٫۰ |
+| [LikeServic Market](portfolio/likeservic-market.fa.md) | فروشگاه مواد غذایی: ۵ زبان، موجودی و فاکتور Odoo، سفارش دوره‌ای؛ با فروشگاه نمایشی خودمان، Neo Bazar | نمایشی نسخهٔ ۱٫۴٫۰ |
 | [LikeServic Gift](portfolio/gift-shop.fa.md) | سوغاتی سوئیس: ایدهٔ هدیه، جعبهٔ سفارشی، حساب عمده‌فروش، کاتالوگ چاپی؛ ۵ زبان همراه عربی | نمایشی نسخهٔ ۲٫۱ |
 | [LikeServic Pharmacy](portfolio/pharmacy.fa.md) | جستجوی دارو با موجودی تأییدشده، ارسال نسخه، ارسال دارو | نمایشی |
 | [LikeServic Medic](portfolio/medical-practice.fa.md) | نوبت‌دهی آنلاین، فهرست پزشکان، بخش بیمار، یادآوری | نمایشی |
@@ -125,13 +125,13 @@
 
 ### LikeServic Market
 
-<img src="portfolio/images/market-desktop.webp" width="420" alt="LikeServic Market — Neo Bazar"> <img src="portfolio/images/market-ariana-home.webp" width="420" alt="LikeServic Market — Ariana">
+<img src="portfolio/images/market-desktop.webp" width="420" alt="LikeServic Market — Neo Bazar">
 
 فروشگاه‌های مواد غذایی: یک محصول، دو فروشگاه آماده، موجودی و فاکتور Odoo؛ ۵ زبان. **وضعیت:** دمو نسخه ۱٫۴٫۰
 
 | قالب / افزونه | نسخه |
 |---|---|
-| Theme likeservic-market + ariana / neobazar | 1.4.0 |
+| Theme likeservic-market + neobazar | 1.4.0 |
 | Plugin likeservic-market | 1.4.0 |
 | Plugin likeservic-orders | 1.0.0 |
 
