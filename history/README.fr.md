@@ -13,7 +13,7 @@ Les chiffres viennent de l’historique Git de chaque dépôt (état au 26 déce
 | [Produits NeoLivis](#produits-neolivis) | privé | 9 nov. 2026 | 14 | 1 | 16 thèmes et extensions |
 | [Goldphone / Neo Mobile](#goldphone--neo-mobile) | privé | 23 nov. 2026 | 33 | — | 1.0 |
 | [Neo Estate](#neo-estate) | privé | 27 nov. 2026 | 27 | — | installateur 0.5 |
-| [LikeServic Market](../portfolio/likeservic-market.fr.md) | privé | 1 janv. 2027 | 11 | — | 1.5.0 |
+| [LikeServic Market](../portfolio/likeservic-market.fr.md) | privé | 1 janv. 2027 | 10 | — | 1.5.0 |
 | [Ce profil](#ce-profil) | public | 8 nov. 2026 | 77 | — | — |
 
 ## NeoLivis Gym

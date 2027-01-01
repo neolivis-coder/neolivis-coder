@@ -13,7 +13,7 @@ Figures come from the Git history of each repository (state 26 December 2026). D
 | [NeoLivis products](#neolivis-products) | private | 9 Nov 2026 | 14 | 1 | 16 themes and plugins |
 | [Goldphone / Neo Mobile](#goldphone--neo-mobile) | private | 23 Nov 2026 | 33 | — | 1.0 |
 | [Neo Estate](#neo-estate) | private | 27 Nov 2026 | 27 | — | installer 0.5 |
-| [LikeServic Market](../portfolio/likeservic-market.md) | private | 1 Jan 2027 | 11 | — | 1.5.0 |
+| [LikeServic Market](../portfolio/likeservic-market.md) | private | 1 Jan 2027 | 10 | — | 1.5.0 |
 | [This profile](#this-profile) | public | 8 Nov 2026 | 77 | — | — |
 
 ## NeoLivis Gym

@@ -15,7 +15,7 @@
 | [محصولات NeoLivis](#محصولات-neolivis) | خصوصی | ۹ نوامبر ۲۰۲۶ | ۱۴ | ۱ | ۱۶ قالب و افزونه |
 | [Goldphone / Neo Mobile](#goldphone--neo-mobile) | خصوصی | ۲۳ نوامبر ۲۰۲۶ | ۳۳ | — | ۱٫۰ |
 | [Neo Estate](#neo-estate) | خصوصی | ۲۷ نوامبر ۲۰۲۶ | ۲۷ | — | نصب‌کنندهٔ ۰٫۵ |
-| [LikeServic Market](../portfolio/likeservic-market.fa.md) | خصوصی | ۱ ژانویهٔ ۲۰۲۷ | ۱۱ | — | ۱٫۵٫۰ |
+| [LikeServic Market](../portfolio/likeservic-market.fa.md) | خصوصی | ۱ ژانویهٔ ۲۰۲۷ | ۱۰ | — | ۱٫۵٫۰ |
 | [همین صفحه](#همین-صفحه) | عمومی | ۸ نوامبر ۲۰۲۶ | ۷۷ | — | — |
 
 ## NeoLivis Gym
