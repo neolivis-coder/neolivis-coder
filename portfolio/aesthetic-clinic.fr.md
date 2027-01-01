@@ -7,7 +7,7 @@
 Le visiteur part de ce qui le gêne – rides, fatigue, chute de cheveux – et le site lui propose les traitements adaptés, puis l’amène vers un rendez-vous. Thème élégant et extension modulaire pour cabinet esthétique, thérapies naturelles ou pharmacie de conseil.
 
 **Démo en ligne:** https://beuti.likenic.com/  
-**Page produit sur NeoLivis:** https://neo.likenic.com/product/likeservic-medica/
+**Page produit sur NeoLivis:** https://neolivis.com/product/likeservic-medica/
 
 ## Captures d’écran
 

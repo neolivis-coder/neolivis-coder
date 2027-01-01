@@ -9,7 +9,7 @@
 بیماران شبانه‌روز آنلاین نوبت می‌گیرند، پزشک را بر اساس تخصص یا زبان انتخاب می‌کنند و یک روز قبل یادآور دریافت می‌کنند. سایت کامل مطب به پنج زبان، از جمله فارسی.
 
 **دموی آنلاین:** https://clinic.likenic.com/  
-**صفحهٔ محصول در NeoLivis:** https://neo.likenic.com/fa/product/likeservic-medic-fa/
+**صفحهٔ محصول در NeoLivis:** https://neolivis.com/fa/product/likeservic-medic-fa/
 
 ## تصاویر
 

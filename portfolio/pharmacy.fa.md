@@ -9,7 +9,7 @@
 مشتری پیش از آمدن به داروخانه می‌بیند دارو هست یا نه، عکس نسخه را می‌فرستد و تحویل حضوری یا ارسال به خانه را انتخاب می‌کند. قالب و افزونه برای داروخانه‌های مستقل، به چهار زبان.
 
 **دموی آنلاین:** https://pharm.likenic.com/  
-**صفحهٔ محصول در NeoLivis:** https://neo.likenic.com/fa/product/likeservic-pharmacy-fa/
+**صفحهٔ محصول در NeoLivis:** https://neolivis.com/fa/product/likeservic-pharmacy-fa/
 
 ## تصاویر
 

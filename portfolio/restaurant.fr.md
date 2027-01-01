@@ -7,7 +7,7 @@
 Le client scanne le QR code de sa table, choisit ses plats par numéro et photo, et la commande sort en cuisine sur un ticket. Réservation, vente à l’emporter et lien de livraison au même endroit. En ligne chez le Restaurant Karun.
 
 **Démo en ligne:** https://restaurant-karun.ch/  
-**Page produit sur NeoLivis:** https://neo.likenic.com/product/likeservic-restaurant/
+**Page produit sur NeoLivis:** https://neolivis.com/product/likeservic-restaurant/
 
 ## Captures d’écran
 

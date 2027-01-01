@@ -7,7 +7,7 @@
 Made for hair salons and barbers that take both appointments and walk-ins. Customers pick a service and a free time in three steps, or take a ticket and watch the queue on their phone. The salon runs everything from one simple agenda – by day, week or month.
 
 **Live demo:** on request (screenshots below)  
-**Product page on NeoLivis:** https://neo.likenic.com/en/product/likeservic-salon-en/
+**Product page on NeoLivis:** https://neolivis.com/en/product/likeservic-salon-en/
 
 ## Screenshots
 

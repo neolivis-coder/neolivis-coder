@@ -7,7 +7,7 @@
 Pour les salons de coiffure et barbiers, avec ou sans rendez-vous. Le client choisit sa prestation et un créneau libre en trois étapes, ou prend un ticket et suit l’attente sur son téléphone. Le salon gère tout depuis un agenda simple, au jour, à la semaine ou au mois.
 
 **Démo en ligne:** sur demande (captures ci-dessous)  
-**Page produit sur NeoLivis:** https://neo.likenic.com/product/likeservic-salon/
+**Page produit sur NeoLivis:** https://neolivis.com/product/likeservic-salon/
 
 ## Captures d’écran
 

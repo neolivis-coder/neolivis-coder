@@ -7,7 +7,7 @@
 Pour une chaîne de salles de fitness : un site de marque qui présente toutes les salles, et un site pour chaque salle qui gère ses propres abonnements, cours et membres. En service chez GoldGym, cinq salles dans le canton de Vaud.
 
 **Démo en ligne:** https://goldgym.ch/  
-**Page produit sur NeoLivis:** https://neo.likenic.com/product/likeservic-gym-network/
+**Page produit sur NeoLivis:** https://neolivis.com/product/likeservic-gym-network/
 
 ## Captures d’écran
 

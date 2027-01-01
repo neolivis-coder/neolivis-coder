@@ -4,7 +4,7 @@
 
 Ingénieur informatique et développeur web dans le canton de Vaud, en Suisse. Je conçois et développe de bout en bout des **logiciels métier, un moteur de recherche et des plateformes web** : idée produit, modèle de données, sécurité, interface multilingue, tests, mise en ligne et suivi.
 
-**NeoLivis** · produits et projets web — [neo.likenic.com](https://neo.likenic.com/) · **LikeServic** · services informatiques et numériques en Europe — [likeservic.com](https://likeservic.com/) · **LikeNic** · hébergement, domaines et serveurs — [likenic.com](https://likenic.com/)
+**NeoLivis** · produits et projets web — [neolivis.com](https://neolivis.com/) · **LikeServic** · services informatiques et numériques en Europe — [likeservic.com](https://likeservic.com/) · **LikeNic** · hébergement, domaines et serveurs — [likenic.com](https://likenic.com/)
 
 > Le code des produits commerciaux reste privé ; chaque installation est configurée pour le client. Les parties publiques (ce profil, les visites guidées, le site Femme·Vie·Liberté) sont ouvertes.
 
@@ -80,7 +80,7 @@ Chaque produit se compose d’un thème (l’apparence) et d’une extension (le
 | [Sense Med](portfolio/surgery-practice.fr.md) | Cabinets de chirurgie : spécialités, parcours patient, rendez-vous | Démo |
 | [LikeServic Salon](portfolio/barbershop.fr.md) | Coiffeurs et barbiers : réservation, file d’attente en direct, liste d’attente | En développement |
 | [NEO Market](https://shop.likenic.com/) | Épicerie persane en ligne, commandes B2B pour restaurants, fret Iran → Suisse | En cours |
-| [NeoLivis](https://neo.likenic.com/) | Notre site : 6 langues, démo en direct, catalogue, annuaire d’experts, offres d’emploi, chat intégré | En ligne (site de développement) |
+| [NeoLivis](https://neolivis.com/) | Notre site : 6 langues, démo en direct, catalogue, annuaire d’experts, offres d’emploi, chat intégré | En ligne (site de développement) |
 
 
 ## Catalogue WordPress complet — chaque thème et extension
@@ -275,7 +275,7 @@ Site de la marque de services IT et digitaux en Europe. **Statut:** En ligne
 <a href="https://beuti.likenic.com/"><img src="images/beauty-desktop.webp" width="250" alt="Clinique esthétique (démo)"></a>
 <a href="https://med.likenic.com/"><img src="images/med-desktop.webp" width="250" alt="Chirurgie (démo)"></a>
 <a href="https://shop.likenic.com/"><img src="images/store-desktop.webp" width="250" alt="NEO Market (démo)"></a>
-<a href="https://neo.likenic.com/"><img src="images/neolivis-desktop.webp" width="250" alt="NeoLivis"></a>
+<a href="https://neolivis.com/"><img src="images/neolivis-desktop.webp" width="250" alt="NeoLivis"></a>
 <a href="https://likeservic.com/"><img src="images/likeservic-desktop.webp" width="250" alt="LikeServic"></a>
 
 Restaurant Karun et GoldGym sont des sites clients en ligne. Les autres sites sont des démos aux noms, adresses et personnes fictifs.

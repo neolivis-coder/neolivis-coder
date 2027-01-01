@@ -7,7 +7,7 @@
 Un site pour cabinet de chirurgie qui explique les interventions simplement, montre le parcours du patient de la consultation au suivi, et met la prise de rendez-vous partout. Trois styles au choix, quatre langues.
 
 **Démo en ligne:** https://med.likenic.com/  
-**Page produit sur NeoLivis:** https://neo.likenic.com/product/sense-med/
+**Page produit sur NeoLivis:** https://neolivis.com/product/sense-med/
 
 ## Captures d’écran
 

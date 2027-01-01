@@ -7,7 +7,7 @@
 Customers check that a medicine is available before they set off, send their prescription as a photo and pick collection or delivery. A theme and plugin made for independent pharmacies, in four languages.
 
 **Live demo:** https://pharm.likenic.com/  
-**Product page on NeoLivis:** https://neo.likenic.com/en/product/likeservic-pharmacy-en/
+**Product page on NeoLivis:** https://neolivis.com/en/product/likeservic-pharmacy-en/
 
 ## Screenshots
 

@@ -9,7 +9,7 @@
 مهمان کد QR روی میز را اسکن می‌کند، غذا را با شماره و عکس انتخاب می‌کند و سفارش به‌صورت فیش در آشپزخانه چاپ می‌شود. رزرو، بیرون‌بر و لینک ارسال در یک جا. در رستوران کارون در حال استفاده است.
 
 **دموی آنلاین:** https://restaurant-karun.ch/  
-**صفحهٔ محصول در NeoLivis:** https://neo.likenic.com/fa/product/likeservic-restaurant-fa/
+**صفحهٔ محصول در NeoLivis:** https://neolivis.com/fa/product/likeservic-restaurant-fa/
 
 ## تصاویر
 

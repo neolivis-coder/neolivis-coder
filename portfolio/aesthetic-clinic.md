@@ -7,7 +7,7 @@
 Visitors start from what bothers them – wrinkles, tiredness, hair loss – and the site suggests the right treatments, then leads them to an appointment request. An elegant theme and a modular plugin for aesthetic clinics, natural therapies and advice-led pharmacies.
 
 **Live demo:** https://beuti.likenic.com/  
-**Product page on NeoLivis:** https://neo.likenic.com/en/product/likeservic-medica-en/
+**Product page on NeoLivis:** https://neolivis.com/en/product/likeservic-medica-en/
 
 ## Screenshots
 

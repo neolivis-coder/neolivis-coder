@@ -7,7 +7,7 @@
 For fitness chains: a brand site that presents every gym, plus a site for each gym that runs its own memberships, classes and members. Running at GoldGym, five gyms in the canton of Vaud.
 
 **Live demo:** https://goldgym.ch/  
-**Product page on NeoLivis:** https://neo.likenic.com/en/product/likeservic-gym-network-en/
+**Product page on NeoLivis:** https://neolivis.com/en/product/likeservic-gym-network-en/
 
 ## Screenshots
 

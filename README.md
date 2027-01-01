@@ -4,7 +4,7 @@
 
 IT engineer and web developer in the canton of Vaud, Switzerland. I design and build **business software, a search engine and web platforms** end to end: product idea, data model, security, multilingual interface, tests, deployment and support.
 
-**NeoLivis** · products and web projects — [neo.likenic.com](https://neo.likenic.com/) · **LikeServic** · IT and digital services in Europe — [likeservic.com](https://likeservic.com/) · **LikeNic** · hosting, domains and servers — [likenic.com](https://likenic.com/)
+**NeoLivis** · products and web projects — [neolivis.com](https://neolivis.com/) · **LikeServic** · IT and digital services in Europe — [likeservic.com](https://likeservic.com/) · **LikeNic** · hosting, domains and servers — [likenic.com](https://likenic.com/)
 
 > Source code of commercial products stays private; each installation is set up for the client. The public parts (this profile, the guided tours, the Woman·Life·Freedom site) are open.
 
@@ -80,7 +80,7 @@ Each product is a theme (the look) plus a plugin (the features), editable in Ele
 | [Sense Med](portfolio/surgery-practice.md) | Surgery practices: specialties, patient journey, appointments | Demo |
 | [LikeServic Salon](portfolio/barbershop.md) | Hair and barber shops: booking, live queue, waiting list | In development |
 | [NEO Market](https://shop.likenic.com/) | Persian grocery online, B2B orders for restaurants, freight Iran → Switzerland | In progress |
-| [NeoLivis](https://neo.likenic.com/) | Our studio site: 6 languages, live demo builder, catalogue, expert directory, job board, own chat | Live (development site) |
+| [NeoLivis](https://neolivis.com/) | Our studio site: 6 languages, live demo builder, catalogue, expert directory, job board, own chat | Live (development site) |
 
 
 ## Complete WordPress catalogue — every theme and plugin
@@ -275,7 +275,7 @@ IT and digital services brand site in Europe. **Status:** Live
 <a href="https://beuti.likenic.com/"><img src="images/beauty-desktop.webp" width="250" alt="Aesthetic clinic (demo)"></a>
 <a href="https://med.likenic.com/"><img src="images/med-desktop.webp" width="250" alt="Surgery practice (demo)"></a>
 <a href="https://shop.likenic.com/"><img src="images/store-desktop.webp" width="250" alt="NEO Market (demo)"></a>
-<a href="https://neo.likenic.com/"><img src="images/neolivis-desktop.webp" width="250" alt="NeoLivis"></a>
+<a href="https://neolivis.com/"><img src="images/neolivis-desktop.webp" width="250" alt="NeoLivis"></a>
 <a href="https://likeservic.com/"><img src="images/likeservic-desktop.webp" width="250" alt="LikeServic"></a>
 
 Restaurant Karun and GoldGym are live client sites. The other sites are demos with fictitious names, addresses and people.

@@ -7,7 +7,7 @@
 Guests scan the QR code on their table, choose dishes by number and photo, and the order prints in the kitchen. Bookings, takeaway and your delivery link in one place. Running at Restaurant Karun.
 
 **Live demo:** https://restaurant-karun.ch/  
-**Product page on NeoLivis:** https://neo.likenic.com/en/product/likeservic-restaurant-en/
+**Product page on NeoLivis:** https://neolivis.com/en/product/likeservic-restaurant-en/
 
 ## Screenshots
 

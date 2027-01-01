@@ -7,7 +7,7 @@
 Patients book online day or night, choose a doctor by speciality or by the language they speak, and get a reminder the day before. A complete practice website in five languages, including Persian.
 
 **Live demo:** https://clinic.likenic.com/  
-**Product page on NeoLivis:** https://neo.likenic.com/en/product/likeservic-medic-en/
+**Product page on NeoLivis:** https://neolivis.com/en/product/likeservic-medic-en/
 
 ## Screenshots
 

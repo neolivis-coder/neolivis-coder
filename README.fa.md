@@ -6,7 +6,7 @@
 
 مهندس فناوری اطلاعات و توسعه‌دهندهٔ وب در کانتون وو، سوئیس. **نرم‌افزار کسب‌وکار، موتور جستجو و پلتفرم وب** را از صفر تا پایان طراحی و می‌سازم: ایدهٔ محصول، مدل داده، امنیت، رابط چندزبانه، آزمایش، راه‌اندازی و پشتیبانی.
 
-**NeoLivis** · محصولات و پروژه‌های وب — [neo.likenic.com](https://neo.likenic.com/) · **LikeServic** · خدمات فناوری و دیجیتال در اروپا — [likeservic.com](https://likeservic.com/) · **LikeNic** · میزبانی، دامنه و سرور — [likenic.com](https://likenic.com/)
+**NeoLivis** · محصولات و پروژه‌های وب — [neolivis.com](https://neolivis.com/) · **LikeServic** · خدمات فناوری و دیجیتال در اروپا — [likeservic.com](https://likeservic.com/) · **LikeNic** · میزبانی، دامنه و سرور — [likenic.com](https://likenic.com/)
 
 > کد محصولات تجاری خصوصی است و هر نصب برای همان مشتری انجام می‌شود. بخش‌های عمومی (همین صفحه، معرفی تصویری محصولات، سایت زن·زندگی·آزادی) باز هستند.
 
@@ -82,7 +82,7 @@
 | [Sense Med](portfolio/surgery-practice.fa.md) | مطب جراحی: تخصص‌ها، مسیر بیمار، نوبت | نمایشی |
 | [LikeServic Salon](portfolio/barbershop.fa.md) | آرایشگاه: رزرو، صف زنده، فهرست انتظار | در حال ساخت |
 | [NEO Market](https://shop.likenic.com/) | فروشگاه آنلاین مواد غذایی ایرانی، سفارش عمده برای رستوران‌ها، بار ایران ← سوئیس | در جریان |
-| [NeoLivis](https://neo.likenic.com/) | سایت خودمان: ۶ زبان، نمایش زندهٔ طراحی، کاتالوگ، فهرست متخصصان، آگهی شغلی، چت داخلی | فعال (سایت توسعه) |
+| [NeoLivis](https://neolivis.com/) | سایت خودمان: ۶ زبان، نمایش زندهٔ طراحی، کاتالوگ، فهرست متخصصان، آگهی شغلی، چت داخلی | فعال (سایت توسعه) |
 
 
 ## کاتالوگ کامل وردپرسی — تک‌تک قالب‌ها و افزونه‌ها
@@ -277,7 +277,7 @@
 <a href="https://beuti.likenic.com/"><img src="images/beauty-desktop.webp" width="250" alt="کلینیک زیبایی (نمایشی)"></a>
 <a href="https://med.likenic.com/"><img src="images/med-desktop.webp" width="250" alt="مطب جراحی (نمایشی)"></a>
 <a href="https://shop.likenic.com/"><img src="images/store-desktop.webp" width="250" alt="NEO Market (نمایشی)"></a>
-<a href="https://neo.likenic.com/"><img src="images/neolivis-desktop.webp" width="250" alt="NeoLivis"></a>
+<a href="https://neolivis.com/"><img src="images/neolivis-desktop.webp" width="250" alt="NeoLivis"></a>
 <a href="https://likeservic.com/"><img src="images/likeservic-desktop.webp" width="250" alt="LikeServic"></a>
 
 رستوران کارون و GoldGym سایت‌های واقعی مشتری هستند. بقیه نسخه‌های نمایشی با نام، نشانی و افراد ساختگی‌اند.

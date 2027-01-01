@@ -7,7 +7,7 @@
 A website for surgical practices that explains procedures in plain words, shows the patient journey from first visit to aftercare, and keeps the booking button within reach. Three styles to choose from, four languages.
 
 **Live demo:** https://med.likenic.com/  
-**Product page on NeoLivis:** https://neo.likenic.com/en/product/sense-med-en/
+**Product page on NeoLivis:** https://neolivis.com/en/product/sense-med-en/
 
 ## Screenshots
 

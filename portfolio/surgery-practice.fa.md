@@ -9,7 +9,7 @@
 سایتی برای مطب جراحی که عمل‌ها را ساده توضیح می‌دهد، مسیر بیمار را از ویزیت اول تا مراقبت بعدی نشان می‌دهد و دکمهٔ نوبت را همیشه در دسترس نگه می‌دارد. سه سبک طراحی، چهار زبان.
 
 **دموی آنلاین:** https://med.likenic.com/  
-**صفحهٔ محصول در NeoLivis:** https://neo.likenic.com/fa/product/sense-med-fa/
+**صفحهٔ محصول در NeoLivis:** https://neolivis.com/fa/product/sense-med-fa/
 
 ## تصاویر
 

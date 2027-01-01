@@ -7,7 +7,7 @@
 Vos patients réservent en ligne jour et nuit, choisissent un médecin selon la spécialité ou la langue parlée, et reçoivent un rappel la veille. Un site de cabinet complet, en cinq langues dont le persan.
 
 **Démo en ligne:** https://clinic.likenic.com/  
-**Page produit sur NeoLivis:** https://neo.likenic.com/product/likeservic-medic/
+**Page produit sur NeoLivis:** https://neolivis.com/product/likeservic-medic/
 
 ## Captures d’écran
 

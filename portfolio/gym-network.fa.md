@@ -9,7 +9,7 @@
 برای زنجیرهٔ باشگاه‌های بدنسازی: یک سایت برند که همهٔ باشگاه‌ها را معرفی می‌کند، و برای هر باشگاه یک سایت جدا با اشتراک‌ها، کلاس‌ها و اعضای خودش. در GoldGym با پنج باشگاه در کانتون وو فعال است.
 
 **دموی آنلاین:** https://goldgym.ch/  
-**صفحهٔ محصول در NeoLivis:** https://neo.likenic.com/fa/product/likeservic-gym-network-fa/
+**صفحهٔ محصول در NeoLivis:** https://neolivis.com/fa/product/likeservic-gym-network-fa/
 
 ## تصاویر
 

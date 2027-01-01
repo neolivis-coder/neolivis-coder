@@ -7,7 +7,7 @@
 Votre client vérifie qu’un médicament est disponible avant de se déplacer, envoie son ordonnance en photo et choisit retrait ou livraison. Thème et extension pensés pour une pharmacie indépendante, en quatre langues.
 
 **Démo en ligne:** https://pharm.likenic.com/  
-**Page produit sur NeoLivis:** https://neo.likenic.com/product/likeservic-pharmacy/
+**Page produit sur NeoLivis:** https://neolivis.com/product/likeservic-pharmacy/
 
 ## Captures d’écran
 
