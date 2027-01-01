@@ -79,6 +79,14 @@ French, German, Italian and English, each with its own texts and search terms.
 
 <img src="images/pharm-f-de.webp" width="260" alt="Four languages">
 
+## Versions: what changed, what was fixed
+
+| Date | Version | New | Problems fixed |
+|---|---|---|---|
+| 26 Dec 2026 | **1.5.0** | Version in use. Earlier changes were not kept version by version; the table is complete from here on. | — |
+
+_Every update is added to this table._
+
 ---
 
 Source code is private: every installation is set up for the client. Ask for access to the code if you are evaluating my work.

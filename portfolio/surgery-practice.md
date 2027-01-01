@@ -73,6 +73,14 @@ A bottom bar with home, specialties, booking, team and contact.
 
 <img src="images/med-f-mobile.webp" width="260" alt="App-like navigation on the phone">
 
+## Versions: what changed, what was fixed
+
+| Date | Version | New | Problems fixed |
+|---|---|---|---|
+| 26 Dec 2026 | **1.0.4** | Version in use. Earlier changes were not kept version by version; the table is complete from here on. | — |
+
+_Every update is added to this table._
+
 ---
 
 Source code is private: every installation is set up for the client. Ask for access to the code if you are evaluating my work.

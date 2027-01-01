@@ -79,6 +79,14 @@ Une barre en bas avec le bouton de commande au centre, à côté de la carte, de
 
 <img src="images/karun-f-mobile.webp" width="260" alt="Navigation sur téléphone">
 
+## Versions : nouveautés et corrections
+
+| Date | Version | Nouveautés | Problèmes corrigés |
+|---|---|---|---|
+| 26 déc. 2026 | **1.3.3** | Version en service. Les changements antérieurs n’ont pas été notés version par version ; le tableau est complet à partir d’ici. | — |
+
+_Chaque mise à jour est ajoutée à ce tableau._
+
 ---
 
 Le code source est privé : chaque installation est faite pour le client. Demandez un accès au code si vous évaluez mon travail.

@@ -102,6 +102,16 @@ Français, allemand, anglais, italien et arabe, chacune écrite pour ses lecteur
 
 <img src="images/gift-f-arabic.webp" width="260" alt="Cinq langues, dont l’arabe de droite à gauche">
 
+## Versions : nouveautés et corrections
+
+| Date | Version | Nouveautés | Problèmes corrigés |
+|---|---|---|---|
+| 29 nov. 2026 | **2.1.0** | Coffrets, barre de livraison offerte, suggestions au panier, comptes revendeurs avec prix pro et commande rapide, paiement sur facture, catalogue imprimable, flux Google Merchant. | — |
+| 19 nov. 2026 | **2.0.4** | Refonte « Swiss Premium ». | Logo sous l’icône des favoris sur petit écran ; chat hors de l’écran ; formulaires illisibles en mode sombre. |
+| 19 nov. 2026 | **1.1.5** | Cache de page, descriptions des produits, données SEO. | Titres et fil d’Ariane dans la mauvaise langue ; imports d’images échoués. |
+
+_Chaque mise à jour est ajoutée à ce tableau._
+
 ---
 
 Le code source est privé : chaque installation est faite pour le client. Demandez un accès au code si vous évaluez mon travail.

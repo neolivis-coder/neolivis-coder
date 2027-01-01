@@ -67,6 +67,14 @@ Plan, price and club are picked on the same card, then straight to checkout.
 
 <img src="images/goldgym-f-cart.webp" width="260" alt="Choosing a plan on the phone">
 
+## Versions: what changed, what was fixed
+
+| Date | Version | New | Problems fixed |
+|---|---|---|---|
+| 26 Dec 2026 | **live** | Version in use. Earlier changes were not kept version by version; the table is complete from here on. | — |
+
+_Every update is added to this table._
+
 ---
 
 Source code is private: every installation is set up for the client. Ask for access to the code if you are evaluating my work.

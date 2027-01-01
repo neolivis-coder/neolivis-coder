@@ -84,6 +84,17 @@ Two cards per row, category shortcuts under the search, and a bottom bar to Home
 
 <img src="images/mob-f-models-m.webp" width="260" alt="Made for the phone">
 
+## Versions: what changed, what was fixed
+
+| Date | Version | New | Problems fixed |
+|---|---|---|---|
+| 29 Nov 2026 | **1.0.0** | Trust bar, repair table per model with time and warranty, repair certificate, six guides in five languages. | — |
+| 25 Nov 2026 | **skin 3** | Third look “aurora”, scroll-driven phone section. | — |
+| 24 Nov 2026 | **skin 2** | Demo installer, trade-in photos, stock per shop, look “nova”. | — |
+| 23 Nov 2026 | **first** | Core plugin and theme, 367 phone models, repair prices. | A single item could be sold twice at the same moment; stock is now locked. |
+
+_Every update is added to this table._
+
 ---
 
 Source code is private: every installation is set up for the client. Ask for access to the code if you are evaluating my work.

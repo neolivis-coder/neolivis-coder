@@ -13,6 +13,7 @@ Figures come from the Git history of each repository (state 26 December 2026). D
 | [NeoLivis products](#neolivis-products) | private | 9 Nov 2026 | 14 | 1 | 16 themes and plugins |
 | [Goldphone / Neo Mobile](#goldphone--neo-mobile) | private | 23 Nov 2026 | 33 | — | 1.0 |
 | [Neo Estate](#neo-estate) | private | 27 Nov 2026 | 27 | — | installer 0.5 |
+| [LikeServic Market](../portfolio/likeservic-market.md) | private | 1 Jan 2027 | 8 | — | 1.4.0 |
 | [This profile](#this-profile) | public | 8 Nov 2026 | 77 | — | — |
 
 ## NeoLivis Gym
@@ -112,6 +113,18 @@ Real-estate platform on WordPress (Lausanne CHF, Montréal CAD; 4 languages).
 | 27 Nov 2026 | **0.1.0** | Platform core: listing → moderation → search → messages; stays; deployment to real.likenic.com |
 | 28 Nov 2026 | installer 0.3 – 0.4, 0.2.0 | One package per module, automatic deployment for cPanel, building-works module, trust figures, 4-point verification, structured data |
 | 29 Nov 2026 | installer 0.5 | Tenant file, neighbourhood pages in four languages |
+
+## LikeServic Market
+
+| Date | Version | New | Problems fixed |
+|---|---|---|---|
+| 1 Jan 2027 | **1.4.0** | Odoo runs the whole sale: order confirmed and stock reserved, stock reduced on collection, invoice created; free stock returns to the site every five minutes. New Ariana look built on Persian wall niches, 141 products cut out of their background. Second shop included: Neo Bazar, with its own logo and packaging. | Two near-identical e-mail addresses could be matched to one customer. Products Odoo does not count showed as sold out. Shown stock ignored reserved pieces. A tax mismatch could reach the accounts; such an order now stays a quotation. |
+| 1 Jan 2027 | **1.3.0** | Every product has its own form (dried, fried, cooked…), packaging and description in five languages; filter by form; a “not to be confused with” block. | Similar products shared one basket and could be mistaken for each other; duplicate names. |
+| 1 Jan 2027 | **1.2.0** | Real product photos everywhere, with per-product framing. | Drawn dishes did not show what is actually sold; photos carrying another shop’s mark. |
+| 1 Jan 2027 | **1.1.0** | Festive tables, “order again”, share images, post and flyer generator. | Heavy pages; tracking cookies set by default by the shop software. |
+| 1 Jan 2027 | **1.0.0** | First version: own theme and plugins, five languages, 219 products, regular and special orders, trade accounts, chat, installable app, licence per domain. | — |
+
+_Every update is added to this table._
 
 ## This profile
 

@@ -73,6 +73,14 @@ Une barre en bas avec accueil, spécialités, rendez-vous, équipe et contact.
 
 <img src="images/med-f-mobile.webp" width="260" alt="Navigation d’application sur téléphone">
 
+## Versions : nouveautés et corrections
+
+| Date | Version | Nouveautés | Problèmes corrigés |
+|---|---|---|---|
+| 26 déc. 2026 | **1.0.4** | Version en service. Les changements antérieurs n’ont pas été notés version par version ; le tableau est complet à partir d’ici. | — |
+
+_Chaque mise à jour est ajoutée à ce tableau._
+
 ---
 
 Le code source est privé : chaque installation est faite pour le client. Demandez un accès au code si vous évaluez mon travail.

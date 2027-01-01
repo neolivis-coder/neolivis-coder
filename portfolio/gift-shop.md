@@ -102,6 +102,16 @@ French, German, English, Italian and Arabic, each written for its readers; the A
 
 <img src="images/gift-f-arabic.webp" width="260" alt="Five languages, Arabic right to left">
 
+## Versions: what changed, what was fixed
+
+| Date | Version | New | Problems fixed |
+|---|---|---|---|
+| 29 Nov 2026 | **2.1.0** | Gift packs, free-delivery bar, cart suggestions, trade accounts with trade prices and quick order, invoice payment, printable catalogue, Google Merchant feed. | — |
+| 19 Nov 2026 | **2.0.4** | “Swiss Premium” redesign. | Logo under the wishlist icon on narrow phones; chat panel leaving the screen; unreadable dark-mode forms. |
+| 19 Nov 2026 | **1.1.5** | Page cache, product descriptions, SEO data. | Shop titles and breadcrumb ignored the visitor’s language; failed image imports. |
+
+_Every update is added to this table._
+
 ---
 
 Source code is private: every installation is set up for the client. Ask for access to the code if you are evaluating my work.

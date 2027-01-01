@@ -55,3 +55,14 @@ Toute l’interface existe en français, anglais, allemand et persan ; les texte
 
 ## Sous le capot
 WordPress + Elementor, thème sur mesure, une extension Core de thème indépendante et un module par domaine (annonces, recherche, séjours, agences, travaux, règles locales…), chacun activable sans code. Changer de thème ne perd aucune donnée. Règles locales (garantie, frais d’agence…) avec source officielle et relecture humaine avant application. Aucun paiement en ligne dans cette démo.
+
+## Versions : nouveautés et corrections
+
+| Date | Version | Nouveautés | Problèmes corrigés |
+|---|---|---|---|
+| 29 nov. 2026 | **0.5** | Dossier de locataire, pages de quartier en quatre langues. | — |
+| 28 nov. 2026 | **0.3 – 0.4** | Un paquet par module, travaux, chiffres de confiance, vérification en 4 points. | — |
+| 27 nov. 2026 | **0.1.0** | Annonces, modération, recherche, messages et séjours. | — |
+
+_Chaque mise à jour est ajoutée à ce tableau._
+

@@ -85,6 +85,14 @@ Fixed “Appointment” and “Call” buttons at the bottom and a chat button t
 
 <img src="images/beauty-f-mobile.webp" width="260" alt="Phone layout">
 
+## Versions: what changed, what was fixed
+
+| Date | Version | New | Problems fixed |
+|---|---|---|---|
+| 26 Dec 2026 | **1.7.1** | Version in use. Earlier changes were not kept version by version; the table is complete from here on. | — |
+
+_Every update is added to this table._
+
 ---
 
 Source code is private: every installation is set up for the client. Ask for access to the code if you are evaluating my work.

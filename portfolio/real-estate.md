@@ -24,3 +24,14 @@ _Screens from the live demo; listings, names and photos are fictitious (illustra
 7. **Persian too, right to left** — every screen in FR, EN, DE and Persian, written for each language.<br><img src="images/estate-f-fa.webp" width="720" alt="">
 
 Under the hood: WordPress + Elementor, custom theme, independent theme-core plugin and one module per domain, each switchable without code; switching theme loses no data; local rules applied only after human review of an official source; no online payment in this demo.
+
+## Versions: what changed, what was fixed
+
+| Date | Version | New | Problems fixed |
+|---|---|---|---|
+| 29 Nov 2026 | **0.5** | Tenant file, neighbourhood pages in four languages. | — |
+| 28 Nov 2026 | **0.3 – 0.4** | One package per module, building works, trust figures, 4-point verification. | — |
+| 27 Nov 2026 | **0.1.0** | Listing, moderation, search, messages and short stays. | — |
+
+_Every update is added to this table._
+

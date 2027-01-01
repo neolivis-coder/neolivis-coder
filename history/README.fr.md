@@ -13,6 +13,7 @@ Les chiffres viennent de l’historique Git de chaque dépôt (état au 26 déce
 | [Produits NeoLivis](#produits-neolivis) | privé | 9 nov. 2026 | 14 | 1 | 16 thèmes et extensions |
 | [Goldphone / Neo Mobile](#goldphone--neo-mobile) | privé | 23 nov. 2026 | 33 | — | 1.0 |
 | [Neo Estate](#neo-estate) | privé | 27 nov. 2026 | 27 | — | installateur 0.5 |
+| [LikeServic Market](../portfolio/likeservic-market.fr.md) | privé | 1 janv. 2027 | 8 | — | 1.4.0 |
 | [Ce profil](#ce-profil) | public | 8 nov. 2026 | 77 | — | — |
 
 ## NeoLivis Gym
@@ -112,6 +113,18 @@ Plateforme immobilière sur WordPress (Lausanne CHF, Montréal CAD ; 4 langues).
 | 27 nov. 2026 | **0.1.0** | Cœur de la plateforme : annonce → modération → recherche → messages ; séjours ; mise en ligne sur real.likenic.com |
 | 28 nov. 2026 | installateur 0.3 – 0.4, 0.2.0 | Un paquet par module, déploiement automatique pour cPanel, module travaux, chiffres de confiance, vérification en 4 points, données structurées |
 | 29 nov. 2026 | installateur 0.5 | Dossier locataire, pages de quartier en quatre langues |
+
+## LikeServic Market
+
+| Date | Version | Nouveautés | Problèmes corrigés |
+|---|---|---|---|
+| 1 janv. 2027 | **1.4.0** | Odoo suit toute la vente : commande confirmée et stock réservé, stock diminué à la remise, facture créée ; le stock libre revient sur le site toutes les cinq minutes. Nouveau style Ariana inspiré des niches persanes, 141 produits détourés. Deuxième boutique fournie : Neo Bazar, avec son logo et ses emballages. | Deux adresses e-mail presque identiques pouvaient désigner le même client. Les produits non suivis par Odoo passaient en rupture. Le stock affiché ignorait les pièces réservées. Un écart de TVA pouvait entrer en comptabilité ; la commande reste désormais en devis. |
+| 1 janv. 2027 | **1.3.0** | Chaque produit a sa forme (séché, frit, cuisiné…), son emballage et sa description en cinq langues ; filtre par forme ; bloc « À ne pas confondre ». | Des produits proches partageaient un panier et prêtaient à confusion ; noms en double. |
+| 1 janv. 2027 | **1.2.0** | Vraies photos de produits partout, cadrées une à une. | Les plats dessinés ne montraient pas le produit vendu ; photos portant la marque d’un autre commerce. |
+| 1 janv. 2027 | **1.1.0** | Tables de fête, « commander à nouveau », images de partage, générateur de publications et de flyer. | Pages lourdes ; cookies de suivi posés par défaut par le logiciel de boutique. |
+| 1 janv. 2027 | **1.0.0** | Première version : thème et extensions propres, cinq langues, 219 produits, commandes régulières et spéciales, comptes pros, chat, application installable, licence par domaine. | — |
+
+_Chaque mise à jour est ajoutée à ce tableau._
 
 ## Ce profil
 

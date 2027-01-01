@@ -73,6 +73,21 @@ Une petite boutique WooCommerce : le client réserve ses produits en ligne et le
 
 <img src="images/salon-f-shop.webp" width="720" alt="Des produits, payés au salon">
 
+## Versions : nouveautés et corrections
+
+| Date | Version | Nouveautés | Problèmes corrigés |
+|---|---|---|---|
+| 18 nov. 2026 | **0.11.1** | Mode vitrine : WhatsApp au lieu de la réservation en ligne. | — |
+| 18 nov. 2026 | **0.10.1** | Application d’équipe avec alertes ; réservation en premier sur mobile. | — |
+| 18 nov. 2026 | **0.9.0** | Réglage de la clientèle (hommes, femmes, enfants). | — |
+| 18 nov. 2026 | **0.8.2** | — | La page d’accueil mobile glissait sur le côté. |
+| 18 nov. 2026 | **0.8.0** | Vue mensuelle, carte de fidélité, chat, blog. | La page de blog traduite s’ouvrait comme une page simple. |
+| 18 nov. 2026 | **0.7.0** | Rappels par e-mail, vue hebdomadaire à glisser-déposer, boutique en anglais et en allemand. | Mauvais lien vers l’agenda dans l’e-mail du salon. |
+| 18 nov. 2026 | **0.6.0** | Comptes clients, liste d’attente avec offres de 10 minutes. | Une même heure pouvait apparaître deux fois. |
+| 17 nov. 2026 | **0.1 – 0.5** | Moteur de réservation, agenda, FR/EN/DE, application installable, file en direct, design noir et or. | Sur mobile, le bouton WhatsApp couvrait « Continuer ». |
+
+_Chaque mise à jour est ajoutée à ce tableau._
+
 ---
 
 Le code source est privé : chaque installation est faite pour le client. Demandez un accès au code si vous évaluez mon travail.

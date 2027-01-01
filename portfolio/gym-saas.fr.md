@@ -228,6 +228,18 @@ Une visite commentée avec une voix naturelle (français, anglais, persan, chacu
 | **Encaisser le paiement** | **Entrée autorisée à l’accueil** |
 | <img src="images/neogym-t-payment-fr.webp" width="360" alt="Enregistrer un paiement"> | <img src="images/neogym-t-checkin-fr.webp" width="360" alt="Accueil"> |
 
+## Versions : nouveautés et corrections
+
+| Date | Version | Nouveautés | Problèmes corrigés |
+|---|---|---|---|
+| 26 déc. 2026 | **0.15 + CRM 2** | CRM commercial de la plateforme : étapes, responsables, tâches, rapport. | Carte d’accueil fausse après le dernier essai ; essai absent de la liste de vente ; pages d’erreur sans retour. |
+| 24 déc. 2026 | **0.15.0** | Invitations, renouvellement autonome, demandes d’aide, notifications ; CRM du club. | — |
+| 24 déc. 2026 | **0.13 – 0.14** | Tests automatiques allégés. | Constats d’un contrôle indépendant : appareils, droits d’abonnement, facturation annuelle, galerie, carte de membre. |
+| 23 déc. 2026 | **0.12** | Périodes comptables, site du produit. | Points relevés lors de trois recettes. |
+| 20 déc. 2026 | **0.9 – 0.11** | Contrats, rappels, relevés bancaires, packs par pays. | — |
+
+_Chaque mise à jour est ajoutée à ce tableau._
+
 ---
 
 Le code source est privé ; démonstration guidée sur demande.

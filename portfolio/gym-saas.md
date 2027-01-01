@@ -228,6 +228,18 @@ A narrated walkthrough with a natural voice (English, French, Persian, each film
 | **Record the payment** | **Entry allowed at the desk** |
 | <img src="images/neogym-t-payment.webp" width="360" alt="Record payment"> | <img src="images/neogym-t-checkin.webp" width="360" alt="Check-in desk"> |
 
+## Versions: what changed, what was fixed
+
+| Date | Version | New | Problems fixed |
+|---|---|---|---|
+| 26 Dec 2026 | **0.15 + CRM 2** | Sales CRM for the platform: stages, owners, tasks, report. | Desk card wrong after the last trial entry; trial missing from the sale list; error pages without a way back. |
+| 24 Dec 2026 | **0.15.0** | Invitations, self-renewal, support requests, notifications; club CRM. | — |
+| 24 Dec 2026 | **0.13 – 0.14** | Leaner automatic tests. | Findings of an independent retest: devices, membership eligibility, annual billing, gallery, member card. |
+| 23 Dec 2026 | **0.12** | Accounting periods, product website. | Points from three acceptance rounds. |
+| 20 Dec 2026 | **0.9 – 0.11** | Contracts, dunning, bank statements, country packs. | — |
+
+_Every update is added to this table._
+
 ---
 
 Source code is private; guided demo on request.

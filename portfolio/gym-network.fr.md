@@ -67,6 +67,14 @@ Formule, prix et club se choisissent sur la même carte, puis direction le paiem
 
 <img src="images/goldgym-f-cart.webp" width="260" alt="Choisir sa formule sur téléphone">
 
+## Versions : nouveautés et corrections
+
+| Date | Version | Nouveautés | Problèmes corrigés |
+|---|---|---|---|
+| 26 déc. 2026 | **live** | Version en service. Les changements antérieurs n’ont pas été notés version par version ; le tableau est complet à partir d’ici. | — |
+
+_Chaque mise à jour est ajoutée à ce tableau._
+
 ---
 
 Le code source est privé : chaque installation est faite pour le client. Demandez un accès au code si vous évaluez mon travail.

@@ -84,6 +84,17 @@ Deux cartes par ligne, les catégories sous la recherche et une barre en bas ver
 
 <img src="images/mob-f-models-m.webp" width="260" alt="Pensé pour le téléphone">
 
+## Versions : nouveautés et corrections
+
+| Date | Version | Nouveautés | Problèmes corrigés |
+|---|---|---|---|
+| 29 nov. 2026 | **1.0.0** | Barre de confiance, tableau de réparation par modèle avec durée et garantie, certificat, six guides en cinq langues. | — |
+| 25 nov. 2026 | **skin 3** | Troisième style « aurora », section animée au défilement. | — |
+| 24 nov. 2026 | **skin 2** | Installateur de démo, photos de reprise, stock par magasin, style « nova ». | — |
+| 23 nov. 2026 | **first** | Extension et thème, 367 modèles, prix des réparations. | Un article unique pouvait être vendu deux fois au même instant ; le stock est verrouillé. |
+
+_Chaque mise à jour est ajoutée à ce tableau._
+
 ---
 
 Le code source est privé : chaque installation est faite pour le client. Demandez un accès au code si vous évaluez mon travail.

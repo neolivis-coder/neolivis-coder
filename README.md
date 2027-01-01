@@ -73,6 +73,7 @@ Each product is a theme (the look) plus a plugin (the features), editable in Ele
 | [LikeServic Restaurant](portfolio/restaurant.md) | QR table ordering, takeaway, bookings, kitchen tickets, waiting screen | Live at [Restaurant Karun](https://restaurant-karun.ch/) |
 | [LikeServic Gym Network](portfolio/gym-network.md) | A brand site plus one site per gym: memberships, classes, members | Live at [GoldGym](https://goldgym.ch/) |
 | [Goldphone / Neo Mobile](portfolio/mobile-store.md) | Phone shop: accessories by model, checked second-hand phones, repairs, trade-in; 5 languages | Demo ([mob.likenic.com](https://mob.likenic.com/)), first client Goldphone, Lausanne |
+| [LikeServic Market](portfolio/likeservic-market.md) | Grocery and speciality shop: 5 languages, Odoo stock and invoices, regular orders; two finished shops, Ariana and Neo Bazar | Demo v1.4.0 |
 | [LikeServic Gift](portfolio/gift-shop.md) | Swiss souvenir shop: gift ideas, custom boxes, trade accounts, printable catalogue; 5 languages incl. Arabic | Demo v2.1 |
 | [LikeServic Pharmacy](portfolio/pharmacy.md) | Medicine search with confirmed stock, prescription upload, delivery | Demo |
 | [LikeServic Medic](portfolio/medical-practice.md) | Online booking, doctor directory, patient area, reminders | Demo |
@@ -119,6 +120,18 @@ Phone shops: accessories by model, checked used phones, repairs, trade-in; 5 lan
 | Theme goldphone + goldphone-child | 1.0.0 |
 | Plugin gp-core / Neo Mobile Core | 1.0.0 |
 | Mobile Retail theme + core (staging line) | — |
+
+### LikeServic Market
+
+<img src="portfolio/images/market-desktop.webp" width="420" alt="LikeServic Market — Neo Bazar"> <img src="portfolio/images/market-ariana-home.webp" width="420" alt="LikeServic Market — Ariana">
+
+Food and speciality shops: one product, two finished shops, Odoo stock and invoices; 5 languages. **Status:** Demo v1.4.0
+
+| Theme / plugin | Version |
+|---|---|
+| Theme likeservic-market + ariana / neobazar | 1.4.0 |
+| Plugin likeservic-market | 1.4.0 |
+| Plugin likeservic-orders | 1.0.0 |
 
 ### LikeServic Gift
 
@@ -188,7 +201,7 @@ Hair and barber shops: booking, live queue, waiting list, agenda. **Status:** In
 
 ### NEO Market / NEO Store
 
-<img src="portfolio/images/store-desktop.webp" width="420" alt="NEO Market / NEO Store — real screenshot">
+<img src="images/store-desktop.webp" width="420" alt="NEO Market / NEO Store — real screenshot">
 
 Persian grocery, B2B orders, Iran→Switzerland freight. **Status:** In progress
 
@@ -236,7 +249,7 @@ Real estate: verified listings, rentals, sales, short stays, works on quote. **S
 
 ### NeoLivis platform
 
-<img src="portfolio/images/neolivis-desktop.webp" width="420" alt="NeoLivis platform — real screenshot">
+<img src="images/neolivis-desktop.webp" width="420" alt="NeoLivis platform — real screenshot">
 
 Studio site: catalogue, demo builder, experts, jobs, chat, licensing; 6 languages. **Status:** Live development site
 
@@ -255,7 +268,7 @@ Studio site: catalogue, demo builder, experts, jobs, chat, licensing; 6 language
 
 ### LikeServic website
 
-<img src="portfolio/images/likeservic-desktop.webp" width="420" alt="LikeServic website — real screenshot">
+<img src="images/likeservic-desktop.webp" width="420" alt="LikeServic website — real screenshot">
 
 IT and digital services brand site in Europe. **Status:** Live
 

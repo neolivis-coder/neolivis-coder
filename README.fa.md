@@ -75,6 +75,7 @@
 | [LikeServic Restaurant](portfolio/restaurant.fa.md) | سفارش سر میز با QR، بیرون‌بر، رزرو، فیش آشپزخانه، صفحهٔ انتظار | فعال در [رستوران کارون](https://restaurant-karun.ch/) |
 | [LikeServic Gym Network](portfolio/gym-network.fa.md) | یک سایت برند و یک سایت برای هر باشگاه: اشتراک، کلاس، اعضا | فعال در [GoldGym](https://goldgym.ch/) |
 | [Goldphone / Neo Mobile](portfolio/mobile-store.fa.md) | فروشگاه موبایل: لوازم جانبی بر اساس مدل، گوشی کارکردهٔ بررسی‌شده، تعمیر، خرید گوشی از مشتری؛ ۵ زبان | نمایشی ([mob.likenic.com](https://mob.likenic.com/))، اولین مشتری Goldphone لوزان |
+| [LikeServic Market](portfolio/likeservic-market.fa.md) | فروشگاه مواد غذایی: ۵ زبان، موجودی و فاکتور Odoo، سفارش دوره‌ای؛ دو فروشگاه آماده، آریانا و Neo Bazar | نمایشی نسخهٔ ۱٫۴٫۰ |
 | [LikeServic Gift](portfolio/gift-shop.fa.md) | سوغاتی سوئیس: ایدهٔ هدیه، جعبهٔ سفارشی، حساب عمده‌فروش، کاتالوگ چاپی؛ ۵ زبان همراه عربی | نمایشی نسخهٔ ۲٫۱ |
 | [LikeServic Pharmacy](portfolio/pharmacy.fa.md) | جستجوی دارو با موجودی تأییدشده، ارسال نسخه، ارسال دارو | نمایشی |
 | [LikeServic Medic](portfolio/medical-practice.fa.md) | نوبت‌دهی آنلاین، فهرست پزشکان، بخش بیمار، یادآوری | نمایشی |
@@ -121,6 +122,18 @@
 | Theme goldphone + goldphone-child | 1.0.0 |
 | Plugin gp-core / Neo Mobile Core | 1.0.0 |
 | Mobile Retail theme + core (staging line) | — |
+
+### LikeServic Market
+
+<img src="portfolio/images/market-desktop.webp" width="420" alt="LikeServic Market — Neo Bazar"> <img src="portfolio/images/market-ariana-home.webp" width="420" alt="LikeServic Market — Ariana">
+
+فروشگاه‌های مواد غذایی: یک محصول، دو فروشگاه آماده، موجودی و فاکتور Odoo؛ ۵ زبان. **وضعیت:** دمو نسخه ۱٫۴٫۰
+
+| قالب / افزونه | نسخه |
+|---|---|
+| Theme likeservic-market + ariana / neobazar | 1.4.0 |
+| Plugin likeservic-market | 1.4.0 |
+| Plugin likeservic-orders | 1.0.0 |
 
 ### LikeServic Gift
 
@@ -190,7 +203,7 @@
 
 ### NEO Market / NEO Store
 
-<img src="portfolio/images/store-desktop.webp" width="420" alt="NEO Market / NEO Store — real screenshot">
+<img src="images/store-desktop.webp" width="420" alt="NEO Market / NEO Store — real screenshot">
 
 خواربار فارسی، سفارش تجاری و بار ایران به سوئیس. **وضعیت:** در حال انجام
 
@@ -238,7 +251,7 @@
 
 ### NeoLivis platform
 
-<img src="portfolio/images/neolivis-desktop.webp" width="420" alt="NeoLivis platform — real screenshot">
+<img src="images/neolivis-desktop.webp" width="420" alt="NeoLivis platform — real screenshot">
 
 سایت استودیو: کاتالوگ، سازنده دمو، متخصصان، شغل، چت و لایسنس؛ ۶ زبان. **وضعیت:** سایت توسعه زنده
 
@@ -257,7 +270,7 @@
 
 ### LikeServic website
 
-<img src="portfolio/images/likeservic-desktop.webp" width="420" alt="LikeServic website — real screenshot">
+<img src="images/likeservic-desktop.webp" width="420" alt="LikeServic website — real screenshot">
 
 سایت برند خدمات آی‌تی و دیجیتال در اروپا. **وضعیت:** زنده
 

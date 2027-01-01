@@ -79,6 +79,14 @@ Français, allemand, italien et anglais, chacune avec ses propres textes et term
 
 <img src="images/pharm-f-de.webp" width="260" alt="Quatre langues">
 
+## Versions : nouveautés et corrections
+
+| Date | Version | Nouveautés | Problèmes corrigés |
+|---|---|---|---|
+| 26 déc. 2026 | **1.5.0** | Version en service. Les changements antérieurs n’ont pas été notés version par version ; le tableau est complet à partir d’ici. | — |
+
+_Chaque mise à jour est ajoutée à ce tableau._
+
 ---
 
 Le code source est privé : chaque installation est faite pour le client. Demandez un accès au code si vous évaluez mon travail.

@@ -73,6 +73,21 @@ A small WooCommerce shop: the customer reserves products online and pays for the
 
 <img src="images/salon-f-shop.webp" width="720" alt="Products, paid in the salon">
 
+## Versions: what changed, what was fixed
+
+| Date | Version | New | Problems fixed |
+|---|---|---|---|
+| 18 Nov 2026 | **0.11.1** | Showcase mode: WhatsApp instead of online booking. | — |
+| 18 Nov 2026 | **0.10.1** | Team app with push alerts; booking first on phones. | — |
+| 18 Nov 2026 | **0.9.0** | Salon audience setting (men, women, children). | — |
+| 18 Nov 2026 | **0.8.2** | — | The mobile home page could be dragged sideways. |
+| 18 Nov 2026 | **0.8.0** | Month view, loyalty card, site chat, blog. | Translated blog page opened as an ordinary page. |
+| 18 Nov 2026 | **0.7.0** | E-mail reminders, week view with drag and drop, shop in English and German. | Wrong agenda link in the salon’s e-mail. |
+| 18 Nov 2026 | **0.6.0** | Customer accounts, waiting list with 10-minute offers. | The same time could be listed twice. |
+| 17 Nov 2026 | **0.1 – 0.5** | Booking engine, agenda, FR/EN/DE, installable app, live queue, black and gold design. | On phones the WhatsApp button covered “Continue”. |
+
+_Every update is added to this table._
+
 ---
 
 Source code is private: every installation is set up for the client. Ask for access to the code if you are evaluating my work.

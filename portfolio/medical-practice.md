@@ -91,6 +91,14 @@ On the phone, two fixed buttons at the bottom: call the practice or book an appo
 
 <img src="images/clinic-f-mobile.webp" width="260" alt="Call or book from any page">
 
+## Versions: what changed, what was fixed
+
+| Date | Version | New | Problems fixed |
+|---|---|---|---|
+| 26 Dec 2026 | **1.4.0** | Version in use. Earlier changes were not kept version by version; the table is complete from here on. | — |
+
+_Every update is added to this table._
+
 ---
 
 Source code is private: every installation is set up for the client. Ask for access to the code if you are evaluating my work.
